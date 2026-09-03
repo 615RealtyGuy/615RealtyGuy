@@ -2,7 +2,7 @@
 layout: listing
 
 # active | pending | sold
-status: active
+status: sold
 
 # ─── Identity / address ──────────────────────────────────────────────────
 slug: 6513-n-mount-pleasant-greenbrier-tn
@@ -16,9 +16,9 @@ county: "Robertson"
 subdivision: "Spring View Acres"
 
 # ─── Numbers ─────────────────────────────────────────────────────────────
-price: 419900
-price_display: "$419,900"
-price_sub: "$242 / sqft · 1.24 wooded acres"
+price: 390000                       # closed price
+price_display: "$390,000"
+price_sub: "Sold · listed at $419,900 · $225 / sqft"
 beds: 2
 baths: 2
 sqft: "1,734"
@@ -36,8 +36,8 @@ lat: 36.462139
 lng: -86.737762
 
 # ─── SEO / AEO ───────────────────────────────────────────────────────────
-seo_title: "6513 N Mount Pleasant Rd, Greenbrier TN — Brick Ranch on 1.24 Wooded Acres"
-seo_description: "All-brick ranch on a private 1.24-acre wooded lot in Greenbrier, TN, minutes from White House. 2 bed plus a flex room, 2 bath, 1,734 sqft, full basement, no HOA. $419,900."
+seo_title: "6513 N Mount Pleasant Rd, Greenbrier TN — Sold, Brick Ranch on 1.24 Wooded Acres"
+seo_description: "Sold for $390,000 by SixOneFive: an all-brick ranch on a private 1.24-acre wooded lot in Greenbrier, TN, minutes from White House. 2 bed plus a flex room, 2 bath, 1,734 sqft, full basement, no HOA."
 
 # ─── Agents (rail) ───────────────────────────────────────────────────────
 agents:
@@ -93,6 +93,10 @@ area_page: "/greenbrier-tn-real-estate.html"
 
 # ─── FAQ (drives the FAQPage schema) ─────────────────────────────────────
 faq:
+  - q: "Is 6513 N Mount Pleasant Rd still for sale?"
+    a: "No — this home has sold. If you're after something similar in Greenbrier or White House, reach out and I'll send comparable acreage homes as they come available."
+  - q: "What did 6513 N Mount Pleasant Rd sell for?"
+    a: "It sold for $390,000, listed at $419,900. Wondering what your own place would bring in this market? Ask me for a no-pressure valuation."
   - q: "How big is the lot, and is it private?"
     a: "1.24 acres — sloped, wooded, and private, with a tree-lined backdrop behind the covered deck. No homes on top of you."
   - q: "Is there an HOA?"

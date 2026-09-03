@@ -2,7 +2,7 @@
 layout: listing
 
 # active | pending | sold | coming_soon
-status: active
+status: sold
 
 slug: 319-cherry-ln-white-house-tn
 address: "319 Cherry Lane"
@@ -15,9 +15,9 @@ county: "Robertson"
 subdivision: "Orchard Park"
 
 # ─── Numbers ─────────────────────────────────────────────────────────────
-price: 519900
-price_display: "$519,900"
-price_sub: "$221 / sqft · 0.68 acre · no HOA"
+price: 515000                     # closed price
+price_display: "$515,000"
+price_sub: "Sold · listed at $519,900 · $219 / sqft"
 beds: 3
 baths: 2
 sqft: "2,350"
@@ -34,8 +34,8 @@ lat: 36.461002
 lng: -86.669469
 
 # ─── SEO / AEO ───────────────────────────────────────────────────────────
-seo_title: "319 Cherry Ln, White House TN — All-Brick Home on 0.68 Acre"
-seo_description: "In White House's Orchard Park: an all-brick 3 bed, 2 bath, 2,350 sqft home on 0.68 acre with a bonus room, screened porch, she-shed, and no HOA. $519,900."
+seo_title: "319 Cherry Ln, White House TN — Sold, All-Brick Home on 0.68 Acre"
+seo_description: "Sold for $515,000 by SixOneFive: an all-brick 3 bed, 2 bath, 2,350 sqft home on 0.68 acre in White House's Orchard Park — bonus room, screened porch, she-shed, no HOA."
 
 # ─── Agent (rail) ────────────────────────────────────────────────────────
 agents:
@@ -46,8 +46,8 @@ agents:
     initials: "JC"
     photo: "/market_widget/Headshot.png"
 
-# (Resale — no builder incentive. A home warranty is being offered to the
-#  buyer; mentioned in the narrative + FAQ rather than as an incentive ticket.)
+# (Resale — no builder incentive. Sold; the incentive ticket is hidden by the
+#  layout for sold listings anyway.)
 
 # ─── Narrative (rewritten from the PDF facts — never copy MLS remarks) ────
 narrative:
@@ -56,7 +56,7 @@ narrative:
   paragraphs:
     - "In the established Orchard Park neighborhood: an all-brick home with 2,350 square feet of move-in-ready space on a roomy 0.68-acre lot — and no HOA. Lovingly kept by its original owners, it shows in excellent shape throughout, with a bonus room over the garage that's ready to be a playroom, office, or media room."
     - "Recent updates do the heavy lifting: a renovated kitchen and two full baths redone with tile showers. All kitchen appliances plus the washer and dryer convey, so it's truly move-in ready. Out back, a screened-in porch is built for relaxing or entertaining, and a detached \"she-shed\" adds flexible space for a studio, hobby room, or extra storage."
-    - "A finished two-car garage, a gas fireplace, and fiber internet round it out — all in the White House Heritage school zone, minutes from town and an easy I-65 commute. Ask about the home warranty being offered to the new owners."
+    - "A finished two-car garage, a gas fireplace, and fiber internet round it out — all in the White House Heritage school zone, minutes from town and an easy I-65 commute. It sold in 2026 to buyers who wanted exactly that combination."
 
 specs:
   - { label: "Construction",  value: "All brick" }
@@ -84,8 +84,8 @@ area_page: "/white-house-tn-real-estate.html"
 
 # ─── FAQ (drives the FAQPage schema) ─────────────────────────────────────
 faq:
-  - q: "Can I tour 319 Cherry Lane?"
-    a: "Yes — it's active and available to show now. Reach out and we'll line up a private showing at a time that works for you."
+  - q: "Is 319 Cherry Lane still for sale?"
+    a: "No — this home has sold. If you're looking for something similar in White House, reach out and I'll send comparable homes as they come available."
   - q: "Is there an HOA?"
     a: "No HOA — no monthly dues or association restrictions on this 0.68-acre lot."
   - q: "What updates have been made?"
@@ -94,8 +94,8 @@ faq:
     a: "The bonus room sits over the garage — ideal as a playroom, office, or media room. The detached she-shed out back is flexible space for a studio, hobby room, or extra storage."
   - q: "What schools is this home zoned for?"
     a: "It's in the White House Heritage school zone — Robert F. Woodall Elementary, White House Heritage Middle, and White House Heritage High. Always verify zoning directly with Robertson County Schools before closing."
-  - q: "Is a home warranty included?"
-    a: "A home warranty is being offered to the new owners. Ask for the current terms."
+  - q: "What did 319 Cherry Lane sell for?"
+    a: "It sold for $515,000, listed at $519,900. Curious what that means for your home in White House? Ask me for a no-pressure valuation."
 
 # ─── Photos ──────────────────────────────────────────────────────────────
 # Coming soon — professional photos arrive on the 6/15 list date. Until a hero
