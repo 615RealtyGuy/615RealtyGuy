@@ -245,4 +245,6 @@ You can [book a consult](https://calendly.com/615realtyguy), reach me at (615) 4
 
 ---
 
+*Since publishing this, I was asked to weigh in on the same subject for Redfin's national blog. My comments on builder incentives and preferred-lender math are in [How to Negotiate on a New Construction Home: Price & Incentives](https://www.redfin.com/blog/negotiating-on-new-construction-home/).*
+
 *Sources: [NAR Consumer Guide to Written Buyer Agreements](https://www.nar.realtor/the-facts/written-buyer-agreements), [Tennessee Code § 62-13-405](https://www.tn.gov/commerce/regboards/trec/laws-rules.html) on agency disclosure, [Greater Nashville REALTORS® Market Data Monthly](https://www.greaternashvillerealtors.org/market-data-monthly/), [Realtor.com — Buying New Construction](https://www.realtor.com/advice/buy/should-i-use-buyers-agent-for-new-construction/), [Zillow — Working with a Builder's Agent](https://www.zillow.com/learn/working-with-a-builders-real-estate-agent/), [FRED — Building Permits, Nashville-Davidson–Murfreesboro–Franklin MSA](https://fred.stlouisfed.org/series/NASH947BPPRIV).*
