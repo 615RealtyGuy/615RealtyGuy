@@ -1,0 +1,2347 @@
+{
+ "generated": "2026-12-09T18:49:07.218Z",
+ "display": {
+  "asOf": "Dec 9, 2026",
+  "start": "Jun 15, 2026",
+  "rateNow": "7.21%",
+  "rateNowDate": "Dec 3, 2026",
+  "rateStart": "6.47%",
+  "rateChange": "+0.74 pts",
+  "priceIndex": "98.7",
+  "priceIndexChange": "-1.3%",
+  "incentiveRecent": "$43,631",
+  "incentiveJune": "$27,456",
+  "incentiveChange": "+59%",
+  "available": "40",
+  "availableBase": "64",
+  "availableChange": "-38%",
+  "liveFrom": "Aug 20, 2026"
+ },
+ "startDate": "2026-06-15",
+ "liveFrom": "2026-08-20",
+ "ratesSource": {
+  "url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
+  "note": "fetched"
+ },
+ "headline": {
+  "asOf": "2026-12-09",
+  "priceIndex": 98.67,
+  "priceIndexChangePct": -1.3,
+  "priceIndex4wChange": -0.5,
+  "incentiveAvgRecent": 43631,
+  "incentiveAvgJune": 27456,
+  "incentiveChangePct": 59,
+  "available": 40,
+  "availableLiveBase": 64,
+  "availableChangePct": -38,
+  "moveInReady": 16,
+  "rateNow": 7.21,
+  "rateNowDate": "2026-12-03",
+  "rateStart": 6.47,
+  "rateChangeBp": 74,
+  "ratePeak": 7.4,
+  "ratePeakDate": "2026-10-08",
+  "cutsTotal": 43,
+  "raisesTotal": 28,
+  "cutsLast2Weeks": 2,
+  "raisesLast2Weeks": 1
+ },
+ "daily": [
+  {
+   "d": "2026-06-15",
+   "communities": 23,
+   "priceIndex": 100,
+   "available": 59,
+   "moveInReady": 9,
+   "incentiveAvg": 25392,
+   "incentiveCommunities": 6
+  },
+  {
+   "d": "2026-06-16",
+   "communities": 23,
+   "priceIndex": 100,
+   "available": 59,
+   "moveInReady": 9,
+   "incentiveAvg": 25892,
+   "incentiveCommunities": 6
+  },
+  {
+   "d": "2026-06-17",
+   "communities": 23,
+   "priceIndex": 100,
+   "available": 59,
+   "moveInReady": 9,
+   "incentiveAvg": 25892,
+   "incentiveCommunities": 6
+  },
+  {
+   "d": "2026-06-18",
+   "communities": 23,
+   "priceIndex": 100,
+   "available": 59,
+   "moveInReady": 9,
+   "incentiveAvg": 25892,
+   "incentiveCommunities": 6
+  },
+  {
+   "d": "2026-06-19",
+   "communities": 23,
+   "priceIndex": 100,
+   "available": 59,
+   "moveInReady": 9,
+   "incentiveAvg": 25892,
+   "incentiveCommunities": 6
+  },
+  {
+   "d": "2026-06-20",
+   "communities": 23,
+   "priceIndex": 100,
+   "available": 59,
+   "moveInReady": 9,
+   "incentiveAvg": 25892,
+   "incentiveCommunities": 6
+  },
+  {
+   "d": "2026-06-21",
+   "communities": 23,
+   "priceIndex": 100,
+   "available": 60,
+   "moveInReady": 9,
+   "incentiveAvg": 25892,
+   "incentiveCommunities": 6
+  },
+  {
+   "d": "2026-06-22",
+   "communities": 23,
+   "priceIndex": 100,
+   "available": 60,
+   "moveInReady": 9,
+   "incentiveAvg": 25892,
+   "incentiveCommunities": 6
+  },
+  {
+   "d": "2026-06-23",
+   "communities": 23,
+   "priceIndex": 99.71,
+   "available": 61,
+   "moveInReady": 10,
+   "incentiveAvg": 30058,
+   "incentiveCommunities": 6
+  },
+  {
+   "d": "2026-06-24",
+   "communities": 23,
+   "priceIndex": 99.71,
+   "available": 61,
+   "moveInReady": 10,
+   "incentiveAvg": 30058,
+   "incentiveCommunities": 6
+  },
+  {
+   "d": "2026-06-25",
+   "communities": 23,
+   "priceIndex": 99.71,
+   "available": 60,
+   "moveInReady": 9,
+   "incentiveAvg": 30058,
+   "incentiveCommunities": 6
+  },
+  {
+   "d": "2026-06-26",
+   "communities": 23,
+   "priceIndex": 99.71,
+   "available": 60,
+   "moveInReady": 9,
+   "incentiveAvg": 30058,
+   "incentiveCommunities": 6
+  },
+  {
+   "d": "2026-06-30",
+   "communities": 23,
+   "priceIndex": 99.71,
+   "available": 61,
+   "moveInReady": 10,
+   "incentiveAvg": 30058,
+   "incentiveCommunities": 6
+  },
+  {
+   "d": "2026-07-01",
+   "communities": 23,
+   "priceIndex": 99.32,
+   "available": 63,
+   "moveInReady": 10,
+   "incentiveAvg": 30058,
+   "incentiveCommunities": 6
+  },
+  {
+   "d": "2026-07-02",
+   "communities": 23,
+   "priceIndex": 99.27,
+   "available": 63,
+   "moveInReady": 10,
+   "incentiveAvg": 30058,
+   "incentiveCommunities": 6
+  },
+  {
+   "d": "2026-07-03",
+   "communities": 23,
+   "priceIndex": 99.27,
+   "available": 64,
+   "moveInReady": 11,
+   "incentiveAvg": 30058,
+   "incentiveCommunities": 6
+  },
+  {
+   "d": "2026-07-04",
+   "communities": 23,
+   "priceIndex": 99.27,
+   "available": 63,
+   "moveInReady": 10,
+   "incentiveAvg": 30058,
+   "incentiveCommunities": 6
+  },
+  {
+   "d": "2026-07-05",
+   "communities": 23,
+   "priceIndex": 99.27,
+   "available": 63,
+   "moveInReady": 10,
+   "incentiveAvg": 30058,
+   "incentiveCommunities": 6
+  },
+  {
+   "d": "2026-07-06",
+   "communities": 23,
+   "priceIndex": 99.27,
+   "available": 63,
+   "moveInReady": 10,
+   "incentiveAvg": 30058,
+   "incentiveCommunities": 6
+  },
+  {
+   "d": "2026-07-07",
+   "communities": 23,
+   "priceIndex": 99.27,
+   "available": 63,
+   "moveInReady": 10,
+   "incentiveAvg": 32558,
+   "incentiveCommunities": 6
+  },
+  {
+   "d": "2026-07-08",
+   "communities": 22,
+   "priceIndex": 99.21,
+   "available": 63,
+   "moveInReady": 10,
+   "incentiveAvg": 32558,
+   "incentiveCommunities": 6
+  },
+  {
+   "d": "2026-07-09",
+   "communities": 22,
+   "priceIndex": 99.21,
+   "available": 64,
+   "moveInReady": 11,
+   "incentiveAvg": 32558,
+   "incentiveCommunities": 6
+  },
+  {
+   "d": "2026-07-10",
+   "communities": 22,
+   "priceIndex": 99.21,
+   "available": 62,
+   "moveInReady": 10,
+   "incentiveAvg": 30058,
+   "incentiveCommunities": 6
+  },
+  {
+   "d": "2026-07-11",
+   "communities": 22,
+   "priceIndex": 99.21,
+   "available": 62,
+   "moveInReady": 10,
+   "incentiveAvg": 30058,
+   "incentiveCommunities": 6
+  },
+  {
+   "d": "2026-07-12",
+   "communities": 22,
+   "priceIndex": 99.21,
+   "available": 63,
+   "moveInReady": 11,
+   "incentiveAvg": 30058,
+   "incentiveCommunities": 6
+  },
+  {
+   "d": "2026-07-13",
+   "communities": 22,
+   "priceIndex": 99.21,
+   "available": 63,
+   "moveInReady": 11,
+   "incentiveAvg": 30058,
+   "incentiveCommunities": 6
+  },
+  {
+   "d": "2026-07-14",
+   "communities": 22,
+   "priceIndex": 99.21,
+   "available": 64,
+   "moveInReady": 10,
+   "incentiveAvg": 30058,
+   "incentiveCommunities": 6
+  },
+  {
+   "d": "2026-07-21",
+   "communities": 22,
+   "priceIndex": 99.28,
+   "available": 67,
+   "moveInReady": 7,
+   "incentiveAvg": 29325,
+   "incentiveCommunities": 6
+  },
+  {
+   "d": "2026-07-22",
+   "communities": 22,
+   "priceIndex": 99.28,
+   "available": 67,
+   "moveInReady": 7,
+   "incentiveAvg": 29325,
+   "incentiveCommunities": 6
+  },
+  {
+   "d": "2026-07-23",
+   "communities": 22,
+   "priceIndex": 99.28,
+   "available": 69,
+   "moveInReady": 7,
+   "incentiveAvg": 29325,
+   "incentiveCommunities": 6
+  },
+  {
+   "d": "2026-07-24",
+   "communities": 22,
+   "priceIndex": 99.28,
+   "available": 69,
+   "moveInReady": 7,
+   "incentiveAvg": 29325,
+   "incentiveCommunities": 6
+  },
+  {
+   "d": "2026-07-25",
+   "communities": 22,
+   "priceIndex": 99.28,
+   "available": 69,
+   "moveInReady": 7,
+   "incentiveAvg": 29325,
+   "incentiveCommunities": 6
+  },
+  {
+   "d": "2026-07-26",
+   "communities": 22,
+   "priceIndex": 99.28,
+   "available": 69,
+   "moveInReady": 7,
+   "incentiveAvg": 29325,
+   "incentiveCommunities": 6
+  },
+  {
+   "d": "2026-07-27",
+   "communities": 22,
+   "priceIndex": 99.28,
+   "available": 65,
+   "moveInReady": 7,
+   "incentiveAvg": 29325,
+   "incentiveCommunities": 6
+  },
+  {
+   "d": "2026-07-28",
+   "communities": 22,
+   "priceIndex": 99.28,
+   "available": 65,
+   "moveInReady": 7,
+   "incentiveAvg": 29325,
+   "incentiveCommunities": 6
+  },
+  {
+   "d": "2026-07-29",
+   "communities": 22,
+   "priceIndex": 99.41,
+   "available": 67,
+   "moveInReady": 7,
+   "incentiveAvg": 29325,
+   "incentiveCommunities": 6
+  },
+  {
+   "d": "2026-07-30",
+   "communities": 22,
+   "priceIndex": 99.41,
+   "available": 67,
+   "moveInReady": 7,
+   "incentiveAvg": 29325,
+   "incentiveCommunities": 6
+  },
+  {
+   "d": "2026-07-31",
+   "communities": 22,
+   "priceIndex": 99.41,
+   "available": 67,
+   "moveInReady": 7,
+   "incentiveAvg": 29325,
+   "incentiveCommunities": 6
+  },
+  {
+   "d": "2026-08-01",
+   "communities": 22,
+   "priceIndex": 99.41,
+   "available": 67,
+   "moveInReady": 7,
+   "incentiveAvg": 29325,
+   "incentiveCommunities": 6
+  },
+  {
+   "d": "2026-08-02",
+   "communities": 22,
+   "priceIndex": 99.41,
+   "available": 67,
+   "moveInReady": 7,
+   "incentiveAvg": 29325,
+   "incentiveCommunities": 6
+  },
+  {
+   "d": "2026-08-03",
+   "communities": 22,
+   "priceIndex": 99.41,
+   "available": 66,
+   "moveInReady": 6,
+   "incentiveAvg": 28790,
+   "incentiveCommunities": 5
+  },
+  {
+   "d": "2026-08-04",
+   "communities": 22,
+   "priceIndex": 99.41,
+   "available": 64,
+   "moveInReady": 6,
+   "incentiveAvg": 28790,
+   "incentiveCommunities": 5
+  },
+  {
+   "d": "2026-08-05",
+   "communities": 22,
+   "priceIndex": 99.41,
+   "available": 64,
+   "moveInReady": 6,
+   "incentiveAvg": 28790,
+   "incentiveCommunities": 5
+  },
+  {
+   "d": "2026-08-06",
+   "communities": 22,
+   "priceIndex": 99.41,
+   "available": 68,
+   "moveInReady": 6,
+   "incentiveAvg": 28790,
+   "incentiveCommunities": 5
+  },
+  {
+   "d": "2026-08-07",
+   "communities": 18,
+   "priceIndex": 99.32,
+   "available": 67,
+   "moveInReady": 5,
+   "incentiveAvg": 30088,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-08-08",
+   "communities": 18,
+   "priceIndex": 99.32,
+   "available": 67,
+   "moveInReady": 5,
+   "incentiveAvg": 30088,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-08-09",
+   "communities": 18,
+   "priceIndex": 99.32,
+   "available": 67,
+   "moveInReady": 5,
+   "incentiveAvg": 30088,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-08-10",
+   "communities": 18,
+   "priceIndex": 99.32,
+   "available": 67,
+   "moveInReady": 5,
+   "incentiveAvg": 30088,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-08-11",
+   "communities": 18,
+   "priceIndex": 99.32,
+   "available": 69,
+   "moveInReady": 5,
+   "incentiveAvg": 30088,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-08-13",
+   "communities": 18,
+   "priceIndex": 99.36,
+   "available": 69,
+   "moveInReady": 5,
+   "incentiveAvg": 30088,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-08-14",
+   "communities": 18,
+   "priceIndex": 99.36,
+   "available": 69,
+   "moveInReady": 5,
+   "incentiveAvg": 30088,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-08-15",
+   "communities": 18,
+   "priceIndex": 99.36,
+   "available": 69,
+   "moveInReady": 5,
+   "incentiveAvg": 30088,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-08-16",
+   "communities": 18,
+   "priceIndex": 99.36,
+   "available": 69,
+   "moveInReady": 5,
+   "incentiveAvg": 30088,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-08-17",
+   "communities": 18,
+   "priceIndex": 99.36,
+   "available": 67,
+   "moveInReady": 5,
+   "incentiveAvg": 30088,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-08-18",
+   "communities": 18,
+   "priceIndex": 99.36,
+   "available": 67,
+   "moveInReady": 5,
+   "incentiveAvg": 30088,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-08-19",
+   "communities": 22,
+   "priceIndex": 99.5,
+   "available": 62,
+   "moveInReady": 14,
+   "incentiveAvg": 28140,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-08-20",
+   "communities": 22,
+   "priceIndex": 99.5,
+   "available": 64,
+   "moveInReady": 14,
+   "incentiveAvg": 28140,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-08-21",
+   "communities": 18,
+   "priceIndex": 99.3,
+   "available": 61,
+   "moveInReady": 12,
+   "incentiveAvg": 36187,
+   "incentiveCommunities": 3
+  },
+  {
+   "d": "2026-08-22",
+   "communities": 21,
+   "priceIndex": 99.52,
+   "available": 62,
+   "moveInReady": 14,
+   "incentiveAvg": 33500,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-08-23",
+   "communities": 21,
+   "priceIndex": 99.52,
+   "available": 64,
+   "moveInReady": 14,
+   "incentiveAvg": 34390,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-08-26",
+   "communities": 21,
+   "priceIndex": 99.58,
+   "available": 67,
+   "moveInReady": 15,
+   "incentiveAvg": 34390,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-08-27",
+   "communities": 21,
+   "priceIndex": 99.48,
+   "available": 65,
+   "moveInReady": 15,
+   "incentiveAvg": 34890,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-08-28",
+   "communities": 21,
+   "priceIndex": 99.48,
+   "available": 66,
+   "moveInReady": 17,
+   "incentiveAvg": 34890,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-08-29",
+   "communities": 21,
+   "priceIndex": 99.51,
+   "available": 65,
+   "moveInReady": 17,
+   "incentiveAvg": 34890,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-08-30",
+   "communities": 21,
+   "priceIndex": 99.51,
+   "available": 64,
+   "moveInReady": 16,
+   "incentiveAvg": 34890,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-08-31",
+   "communities": 21,
+   "priceIndex": 99.51,
+   "available": 63,
+   "moveInReady": 15,
+   "incentiveAvg": 33390,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-09-01",
+   "communities": 21,
+   "priceIndex": 99.51,
+   "available": 62,
+   "moveInReady": 16,
+   "incentiveAvg": 33390,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-09-02",
+   "communities": 21,
+   "priceIndex": 99.51,
+   "available": 61,
+   "moveInReady": 16,
+   "incentiveAvg": 33390,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-09-03",
+   "communities": 21,
+   "priceIndex": 99.64,
+   "available": 59,
+   "moveInReady": 14,
+   "incentiveAvg": 33390,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-09-04",
+   "communities": 21,
+   "priceIndex": 99.05,
+   "available": 60,
+   "moveInReady": 15,
+   "incentiveAvg": 42215,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-09-05",
+   "communities": 21,
+   "priceIndex": 98.93,
+   "available": 62,
+   "moveInReady": 15,
+   "incentiveAvg": 42215,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-09-06",
+   "communities": 21,
+   "priceIndex": 98.93,
+   "available": 62,
+   "moveInReady": 15,
+   "incentiveAvg": 42215,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-09-07",
+   "communities": 21,
+   "priceIndex": 98.93,
+   "available": 62,
+   "moveInReady": 15,
+   "incentiveAvg": 42215,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-09-08",
+   "communities": 21,
+   "priceIndex": 98.93,
+   "available": 64,
+   "moveInReady": 15,
+   "incentiveAvg": 42215,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-09-10",
+   "communities": 22,
+   "priceIndex": 99.02,
+   "available": 63,
+   "moveInReady": 17,
+   "incentiveAvg": 43215,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-09-11",
+   "communities": 22,
+   "priceIndex": 98.72,
+   "available": 65,
+   "moveInReady": 17,
+   "incentiveAvg": 53287,
+   "incentiveCommunities": 3
+  },
+  {
+   "d": "2026-09-12",
+   "communities": 22,
+   "priceIndex": 99.05,
+   "available": 62,
+   "moveInReady": 17,
+   "incentiveAvg": 52100,
+   "incentiveCommunities": 3
+  },
+  {
+   "d": "2026-09-13",
+   "communities": 22,
+   "priceIndex": 99.05,
+   "available": 63,
+   "moveInReady": 17,
+   "incentiveAvg": 53287,
+   "incentiveCommunities": 3
+  },
+  {
+   "d": "2026-09-14",
+   "communities": 22,
+   "priceIndex": 99.05,
+   "available": 62,
+   "moveInReady": 17,
+   "incentiveAvg": 53287,
+   "incentiveCommunities": 3
+  },
+  {
+   "d": "2026-09-22",
+   "communities": 22,
+   "priceIndex": 99.45,
+   "available": 61,
+   "moveInReady": 18,
+   "incentiveAvg": 46400,
+   "incentiveCommunities": 2
+  },
+  {
+   "d": "2026-09-23",
+   "communities": 22,
+   "priceIndex": 99.45,
+   "available": 62,
+   "moveInReady": 20,
+   "incentiveAvg": 46400,
+   "incentiveCommunities": 2
+  },
+  {
+   "d": "2026-09-24",
+   "communities": 22,
+   "priceIndex": 99.31,
+   "available": 60,
+   "moveInReady": 15,
+   "incentiveAvg": 51400,
+   "incentiveCommunities": 2
+  },
+  {
+   "d": "2026-09-25",
+   "communities": 22,
+   "priceIndex": 99.66,
+   "available": 62,
+   "moveInReady": 15,
+   "incentiveAvg": 51400,
+   "incentiveCommunities": 2
+  },
+  {
+   "d": "2026-09-26",
+   "communities": 22,
+   "priceIndex": 99.66,
+   "available": 62,
+   "moveInReady": 14,
+   "incentiveAvg": 27950,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-09-27",
+   "communities": 22,
+   "priceIndex": 99.66,
+   "available": 60,
+   "moveInReady": 14,
+   "incentiveAvg": 27950,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-09-28",
+   "communities": 22,
+   "priceIndex": 99.66,
+   "available": 60,
+   "moveInReady": 14,
+   "incentiveAvg": 27950,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-09-29",
+   "communities": 22,
+   "priceIndex": 99.66,
+   "available": 60,
+   "moveInReady": 14,
+   "incentiveAvg": 27950,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-09-30",
+   "communities": 22,
+   "priceIndex": 100.43,
+   "available": 61,
+   "moveInReady": 17,
+   "incentiveAvg": 27950,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-10-01",
+   "communities": 22,
+   "priceIndex": 100.22,
+   "available": 59,
+   "moveInReady": 24,
+   "incentiveAvg": 33933,
+   "incentiveCommunities": 3
+  },
+  {
+   "d": "2026-10-02",
+   "communities": 22,
+   "priceIndex": 100.22,
+   "available": 60,
+   "moveInReady": 25,
+   "incentiveAvg": 33933,
+   "incentiveCommunities": 3
+  },
+  {
+   "d": "2026-10-03",
+   "communities": 22,
+   "priceIndex": 100.22,
+   "available": 61,
+   "moveInReady": 25,
+   "incentiveAvg": 36633,
+   "incentiveCommunities": 3
+  },
+  {
+   "d": "2026-10-04",
+   "communities": 22,
+   "priceIndex": 100.22,
+   "available": 59,
+   "moveInReady": 25,
+   "incentiveAvg": 36633,
+   "incentiveCommunities": 3
+  },
+  {
+   "d": "2026-10-05",
+   "communities": 22,
+   "priceIndex": 100.22,
+   "available": 61,
+   "moveInReady": 25,
+   "incentiveAvg": 36633,
+   "incentiveCommunities": 3
+  },
+  {
+   "d": "2026-10-06",
+   "communities": 22,
+   "priceIndex": 100.22,
+   "available": 61,
+   "moveInReady": 25,
+   "incentiveAvg": 36633,
+   "incentiveCommunities": 3
+  },
+  {
+   "d": "2026-10-07",
+   "communities": 22,
+   "priceIndex": 100.22,
+   "available": 62,
+   "moveInReady": 25,
+   "incentiveAvg": 36633,
+   "incentiveCommunities": 3
+  },
+  {
+   "d": "2026-10-08",
+   "communities": 22,
+   "priceIndex": 99.16,
+   "available": 63,
+   "moveInReady": 26,
+   "incentiveAvg": 36933,
+   "incentiveCommunities": 3
+  },
+  {
+   "d": "2026-10-09",
+   "communities": 22,
+   "priceIndex": 99.16,
+   "available": 63,
+   "moveInReady": 26,
+   "incentiveAvg": 36933,
+   "incentiveCommunities": 3
+  },
+  {
+   "d": "2026-10-10",
+   "communities": 22,
+   "priceIndex": 98.73,
+   "available": 62,
+   "moveInReady": 26,
+   "incentiveAvg": 36933,
+   "incentiveCommunities": 3
+  },
+  {
+   "d": "2026-10-11",
+   "communities": 22,
+   "priceIndex": 98.73,
+   "available": 65,
+   "moveInReady": 26,
+   "incentiveAvg": 36933,
+   "incentiveCommunities": 3
+  },
+  {
+   "d": "2026-10-12",
+   "communities": 22,
+   "priceIndex": 98.73,
+   "available": 65,
+   "moveInReady": 26,
+   "incentiveAvg": 36933,
+   "incentiveCommunities": 3
+  },
+  {
+   "d": "2026-10-13",
+   "communities": 22,
+   "priceIndex": 99.64,
+   "available": 59,
+   "moveInReady": 23,
+   "incentiveAvg": 32133,
+   "incentiveCommunities": 3
+  },
+  {
+   "d": "2026-10-17",
+   "communities": 22,
+   "priceIndex": 99.64,
+   "available": 57,
+   "moveInReady": 22,
+   "incentiveAvg": 32133,
+   "incentiveCommunities": 3
+  },
+  {
+   "d": "2026-10-18",
+   "communities": 22,
+   "priceIndex": 99.64,
+   "available": 57,
+   "moveInReady": 22,
+   "incentiveAvg": 32133,
+   "incentiveCommunities": 3
+  },
+  {
+   "d": "2026-10-19",
+   "communities": 22,
+   "priceIndex": 99.64,
+   "available": 57,
+   "moveInReady": 22,
+   "incentiveAvg": 40800,
+   "incentiveCommunities": 3
+  },
+  {
+   "d": "2026-10-20",
+   "communities": 22,
+   "priceIndex": 98.92,
+   "available": 54,
+   "moveInReady": 21,
+   "incentiveAvg": 44133,
+   "incentiveCommunities": 3
+  },
+  {
+   "d": "2026-10-21",
+   "communities": 22,
+   "priceIndex": 98.99,
+   "available": 53,
+   "moveInReady": 20,
+   "incentiveAvg": 44133,
+   "incentiveCommunities": 3
+  },
+  {
+   "d": "2026-10-22",
+   "communities": 22,
+   "priceIndex": 98.99,
+   "available": 52,
+   "moveInReady": 19,
+   "incentiveAvg": 44133,
+   "incentiveCommunities": 3
+  },
+  {
+   "d": "2026-10-23",
+   "communities": 22,
+   "priceIndex": 98.99,
+   "available": 53,
+   "moveInReady": 20,
+   "incentiveAvg": 44133,
+   "incentiveCommunities": 3
+  },
+  {
+   "d": "2026-10-24",
+   "communities": 22,
+   "priceIndex": 98.84,
+   "available": 53,
+   "moveInReady": 20,
+   "incentiveAvg": 44133,
+   "incentiveCommunities": 3
+  },
+  {
+   "d": "2026-10-25",
+   "communities": 22,
+   "priceIndex": 98.84,
+   "available": 51,
+   "moveInReady": 20,
+   "incentiveAvg": 44133,
+   "incentiveCommunities": 3
+  },
+  {
+   "d": "2026-10-26",
+   "communities": 22,
+   "priceIndex": 98.84,
+   "available": 49,
+   "moveInReady": 19,
+   "incentiveAvg": 44133,
+   "incentiveCommunities": 3
+  },
+  {
+   "d": "2026-10-27",
+   "communities": 22,
+   "priceIndex": 99.95,
+   "available": 48,
+   "moveInReady": 18,
+   "incentiveAvg": 44133,
+   "incentiveCommunities": 3
+  },
+  {
+   "d": "2026-10-28",
+   "communities": 22,
+   "priceIndex": 99.95,
+   "available": 49,
+   "moveInReady": 19,
+   "incentiveAvg": 44133,
+   "incentiveCommunities": 3
+  },
+  {
+   "d": "2026-10-29",
+   "communities": 21,
+   "priceIndex": 99.23,
+   "available": 48,
+   "moveInReady": 19,
+   "incentiveAvg": 44133,
+   "incentiveCommunities": 3
+  },
+  {
+   "d": "2026-10-30",
+   "communities": 21,
+   "priceIndex": 98.96,
+   "available": 48,
+   "moveInReady": 19,
+   "incentiveAvg": 46333,
+   "incentiveCommunities": 3
+  },
+  {
+   "d": "2026-10-31",
+   "communities": 21,
+   "priceIndex": 98.96,
+   "available": 49,
+   "moveInReady": 20,
+   "incentiveAvg": 46333,
+   "incentiveCommunities": 3
+  },
+  {
+   "d": "2026-11-01",
+   "communities": 21,
+   "priceIndex": 99.37,
+   "available": 49,
+   "moveInReady": 20,
+   "incentiveAvg": 42499,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-11-02",
+   "communities": 21,
+   "priceIndex": 99.37,
+   "available": 49,
+   "moveInReady": 20,
+   "incentiveAvg": 42499,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-11-03",
+   "communities": 21,
+   "priceIndex": 99.37,
+   "available": 48,
+   "moveInReady": 20,
+   "incentiveAvg": 42499,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-11-04",
+   "communities": 21,
+   "priceIndex": 99.37,
+   "available": 47,
+   "moveInReady": 19,
+   "incentiveAvg": 42499,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-11-05",
+   "communities": 21,
+   "priceIndex": 99.32,
+   "available": 47,
+   "moveInReady": 19,
+   "incentiveAvg": 42499,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-11-06",
+   "communities": 21,
+   "priceIndex": 99.32,
+   "available": 48,
+   "moveInReady": 19,
+   "incentiveAvg": 42499,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-11-07",
+   "communities": 21,
+   "priceIndex": 99.2,
+   "available": 48,
+   "moveInReady": 19,
+   "incentiveAvg": 42499,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-11-08",
+   "communities": 21,
+   "priceIndex": 99.2,
+   "available": 48,
+   "moveInReady": 19,
+   "incentiveAvg": 42499,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-11-09",
+   "communities": 21,
+   "priceIndex": 98.66,
+   "available": 49,
+   "moveInReady": 20,
+   "incentiveAvg": 48500,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-11-10",
+   "communities": 21,
+   "priceIndex": 99.2,
+   "available": 46,
+   "moveInReady": 18,
+   "incentiveAvg": 39248,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-11-11",
+   "communities": 21,
+   "priceIndex": 99.2,
+   "available": 45,
+   "moveInReady": 18,
+   "incentiveAvg": 39248,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-11-13",
+   "communities": 21,
+   "priceIndex": 99.2,
+   "available": 44,
+   "moveInReady": 10,
+   "incentiveAvg": 39248,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-11-14",
+   "communities": 20,
+   "priceIndex": 99.08,
+   "available": 44,
+   "moveInReady": 10,
+   "incentiveAvg": 39248,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-11-15",
+   "communities": 20,
+   "priceIndex": 99.08,
+   "available": 44,
+   "moveInReady": 10,
+   "incentiveAvg": 39248,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-11-16",
+   "communities": 20,
+   "priceIndex": 99.08,
+   "available": 44,
+   "moveInReady": 10,
+   "incentiveAvg": 39248,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-11-17",
+   "communities": 20,
+   "priceIndex": 99.08,
+   "available": 46,
+   "moveInReady": 10,
+   "incentiveAvg": 39248,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-11-18",
+   "communities": 20,
+   "priceIndex": 99.08,
+   "available": 42,
+   "moveInReady": 10,
+   "incentiveAvg": 39248,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-11-19",
+   "communities": 21,
+   "priceIndex": 99.19,
+   "available": 45,
+   "moveInReady": 10,
+   "incentiveAvg": 39273,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-11-20",
+   "communities": 21,
+   "priceIndex": 98.74,
+   "available": 49,
+   "moveInReady": 10,
+   "incentiveAvg": 39773,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-11-21",
+   "communities": 20,
+   "priceIndex": 98.54,
+   "available": 46,
+   "moveInReady": 10,
+   "incentiveAvg": 39773,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-11-22",
+   "communities": 20,
+   "priceIndex": 98.54,
+   "available": 46,
+   "moveInReady": 10,
+   "incentiveAvg": 39773,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-11-23",
+   "communities": 20,
+   "priceIndex": 98.54,
+   "available": 46,
+   "moveInReady": 10,
+   "incentiveAvg": 39773,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-11-24",
+   "communities": 20,
+   "priceIndex": 97.97,
+   "available": 45,
+   "moveInReady": 12,
+   "incentiveAvg": 45774,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-11-25",
+   "communities": 20,
+   "priceIndex": 97.97,
+   "available": 45,
+   "moveInReady": 12,
+   "incentiveAvg": 45774,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-11-26",
+   "communities": 20,
+   "priceIndex": 97.97,
+   "available": 46,
+   "moveInReady": 13,
+   "incentiveAvg": 45774,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-11-27",
+   "communities": 20,
+   "priceIndex": 97.97,
+   "available": 44,
+   "moveInReady": 13,
+   "incentiveAvg": 45774,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-11-28",
+   "communities": 20,
+   "priceIndex": 97.97,
+   "available": 44,
+   "moveInReady": 13,
+   "incentiveAvg": 45774,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-11-29",
+   "communities": 20,
+   "priceIndex": 97.97,
+   "available": 44,
+   "moveInReady": 13,
+   "incentiveAvg": 45774,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-11-30",
+   "communities": 20,
+   "priceIndex": 97.97,
+   "available": 44,
+   "moveInReady": 13,
+   "incentiveAvg": 45774,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-12-01",
+   "communities": 20,
+   "priceIndex": 97.89,
+   "available": 44,
+   "moveInReady": 15,
+   "incentiveAvg": 45774,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-12-02",
+   "communities": 20,
+   "priceIndex": 98.06,
+   "available": 43,
+   "moveInReady": 14,
+   "incentiveAvg": 45774,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-12-03",
+   "communities": 20,
+   "priceIndex": 98.06,
+   "available": 41,
+   "moveInReady": 14,
+   "incentiveAvg": 45774,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-12-04",
+   "communities": 20,
+   "priceIndex": 98.69,
+   "available": 40,
+   "moveInReady": 14,
+   "incentiveAvg": 39773,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-12-05",
+   "communities": 20,
+   "priceIndex": 98.77,
+   "available": 40,
+   "moveInReady": 14,
+   "incentiveAvg": 39773,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-12-06",
+   "communities": 20,
+   "priceIndex": 98.77,
+   "available": 39,
+   "moveInReady": 13,
+   "incentiveAvg": 39773,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-12-07",
+   "communities": 20,
+   "priceIndex": 98.77,
+   "available": 39,
+   "moveInReady": 15,
+   "incentiveAvg": 39773,
+   "incentiveCommunities": 4
+  },
+  {
+   "d": "2026-12-09",
+   "communities": 21,
+   "priceIndex": 98.67,
+   "available": 40,
+   "moveInReady": 16,
+   "incentiveAvg": 39773,
+   "incentiveCommunities": 4
+  }
+ ],
+ "rates": [
+  {
+   "d": "2026-06-18",
+   "rate": 6.47
+  },
+  {
+   "d": "2026-06-25",
+   "rate": 6.49
+  },
+  {
+   "d": "2026-07-02",
+   "rate": 6.43
+  },
+  {
+   "d": "2026-07-09",
+   "rate": 6.49
+  },
+  {
+   "d": "2026-07-16",
+   "rate": 6.55
+  },
+  {
+   "d": "2026-07-23",
+   "rate": 6.58
+  },
+  {
+   "d": "2026-07-30",
+   "rate": 6.66
+  },
+  {
+   "d": "2026-08-06",
+   "rate": 6.69
+  },
+  {
+   "d": "2026-08-13",
+   "rate": 6.67
+  },
+  {
+   "d": "2026-08-20",
+   "rate": 6.65
+  },
+  {
+   "d": "2026-08-27",
+   "rate": 6.66
+  },
+  {
+   "d": "2026-09-03",
+   "rate": 6.71
+  },
+  {
+   "d": "2026-09-10",
+   "rate": 6.76
+  },
+  {
+   "d": "2026-09-17",
+   "rate": 6.95
+  },
+  {
+   "d": "2026-09-24",
+   "rate": 7.03
+  },
+  {
+   "d": "2026-10-01",
+   "rate": 7.28
+  },
+  {
+   "d": "2026-10-08",
+   "rate": 7.4
+  },
+  {
+   "d": "2026-10-15",
+   "rate": 7.4
+  },
+  {
+   "d": "2026-10-22",
+   "rate": 7.32
+  },
+  {
+   "d": "2026-10-29",
+   "rate": 7.24
+  },
+  {
+   "d": "2026-11-05",
+   "rate": 7.18
+  },
+  {
+   "d": "2026-11-12",
+   "rate": 7.11
+  },
+  {
+   "d": "2026-11-19",
+   "rate": 7.28
+  },
+  {
+   "d": "2026-11-25",
+   "rate": 7.21
+  },
+  {
+   "d": "2026-12-03",
+   "rate": 7.21
+  }
+ ],
+ "weekly": [
+  {
+   "week": "2026-06-15",
+   "cuts": 1,
+   "raises": 0,
+   "incentivesAdded": 3,
+   "incentivesPulled": 0,
+   "inventoryUp": 1,
+   "inventoryDown": 0
+  },
+  {
+   "week": "2026-06-22",
+   "cuts": 1,
+   "raises": 0,
+   "incentivesAdded": 1,
+   "incentivesPulled": 0,
+   "inventoryUp": 2,
+   "inventoryDown": 1
+  },
+  {
+   "week": "2026-06-29",
+   "cuts": 2,
+   "raises": 0,
+   "incentivesAdded": 0,
+   "incentivesPulled": 0,
+   "inventoryUp": 5,
+   "inventoryDown": 1
+  },
+  {
+   "week": "2026-07-06",
+   "cuts": 1,
+   "raises": 1,
+   "incentivesAdded": 1,
+   "incentivesPulled": 1,
+   "inventoryUp": 4,
+   "inventoryDown": 2
+  },
+  {
+   "week": "2026-07-13",
+   "cuts": 0,
+   "raises": 0,
+   "incentivesAdded": 0,
+   "incentivesPulled": 0,
+   "inventoryUp": 1,
+   "inventoryDown": 1
+  },
+  {
+   "week": "2026-07-20",
+   "cuts": 4,
+   "raises": 1,
+   "incentivesAdded": 1,
+   "incentivesPulled": 1,
+   "inventoryUp": 3,
+   "inventoryDown": 1
+  },
+  {
+   "week": "2026-07-27",
+   "cuts": 1,
+   "raises": 2,
+   "incentivesAdded": 0,
+   "incentivesPulled": 0,
+   "inventoryUp": 2,
+   "inventoryDown": 2
+  },
+  {
+   "week": "2026-08-03",
+   "cuts": 0,
+   "raises": 1,
+   "incentivesAdded": 0,
+   "incentivesPulled": 2,
+   "inventoryUp": 2,
+   "inventoryDown": 3
+  },
+  {
+   "week": "2026-08-10",
+   "cuts": 1,
+   "raises": 1,
+   "incentivesAdded": 0,
+   "incentivesPulled": 0,
+   "inventoryUp": 2,
+   "inventoryDown": 0
+  },
+  {
+   "week": "2026-08-17",
+   "cuts": 1,
+   "raises": 0,
+   "incentivesAdded": 2,
+   "incentivesPulled": 0,
+   "inventoryUp": 4,
+   "inventoryDown": 3
+  },
+  {
+   "week": "2026-08-24",
+   "cuts": 1,
+   "raises": 2,
+   "incentivesAdded": 4,
+   "incentivesPulled": 3,
+   "inventoryUp": 7,
+   "inventoryDown": 5
+  },
+  {
+   "week": "2026-08-31",
+   "cuts": 3,
+   "raises": 1,
+   "incentivesAdded": 15,
+   "incentivesPulled": 12,
+   "inventoryUp": 5,
+   "inventoryDown": 6
+  },
+  {
+   "week": "2026-09-07",
+   "cuts": 1,
+   "raises": 3,
+   "incentivesAdded": 4,
+   "incentivesPulled": 3,
+   "inventoryUp": 5,
+   "inventoryDown": 3
+  },
+  {
+   "week": "2026-09-14",
+   "cuts": 0,
+   "raises": 0,
+   "incentivesAdded": 0,
+   "incentivesPulled": 1,
+   "inventoryUp": 0,
+   "inventoryDown": 1
+  },
+  {
+   "week": "2026-09-21",
+   "cuts": 3,
+   "raises": 5,
+   "incentivesAdded": 15,
+   "incentivesPulled": 12,
+   "inventoryUp": 11,
+   "inventoryDown": 8
+  },
+  {
+   "week": "2026-09-28",
+   "cuts": 2,
+   "raises": 1,
+   "incentivesAdded": 15,
+   "incentivesPulled": 16,
+   "inventoryUp": 10,
+   "inventoryDown": 5
+  },
+  {
+   "week": "2026-10-05",
+   "cuts": 5,
+   "raises": 0,
+   "incentivesAdded": 11,
+   "incentivesPulled": 11,
+   "inventoryUp": 8,
+   "inventoryDown": 1
+  },
+  {
+   "week": "2026-10-12",
+   "cuts": 1,
+   "raises": 2,
+   "incentivesAdded": 2,
+   "incentivesPulled": 5,
+   "inventoryUp": 0,
+   "inventoryDown": 6
+  },
+  {
+   "week": "2026-10-19",
+   "cuts": 6,
+   "raises": 2,
+   "incentivesAdded": 2,
+   "incentivesPulled": 0,
+   "inventoryUp": 3,
+   "inventoryDown": 8
+  },
+  {
+   "week": "2026-10-26",
+   "cuts": 1,
+   "raises": 2,
+   "incentivesAdded": 9,
+   "incentivesPulled": 8,
+   "inventoryUp": 6,
+   "inventoryDown": 4
+  },
+  {
+   "week": "2026-11-02",
+   "cuts": 2,
+   "raises": 1,
+   "incentivesAdded": 2,
+   "incentivesPulled": 1,
+   "inventoryUp": 2,
+   "inventoryDown": 3
+  },
+  {
+   "week": "2026-11-09",
+   "cuts": 2,
+   "raises": 1,
+   "incentivesAdded": 1,
+   "incentivesPulled": 4,
+   "inventoryUp": 3,
+   "inventoryDown": 5
+  },
+  {
+   "week": "2026-11-16",
+   "cuts": 2,
+   "raises": 1,
+   "incentivesAdded": 12,
+   "incentivesPulled": 10,
+   "inventoryUp": 7,
+   "inventoryDown": 5
+  },
+  {
+   "week": "2026-11-30",
+   "cuts": 0,
+   "raises": 1,
+   "incentivesAdded": 5,
+   "incentivesPulled": 5,
+   "inventoryUp": 0,
+   "inventoryDown": 1
+  },
+  {
+   "week": "2026-12-07",
+   "cuts": 2,
+   "raises": 0,
+   "incentivesAdded": 0,
+   "incentivesPulled": 0,
+   "inventoryUp": 4,
+   "inventoryDown": 2
+  }
+ ],
+ "builders": [
+  {
+   "builder": "Ryan Homes",
+   "cuts": 18,
+   "cutDollars": 142000,
+   "raises": 15,
+   "incentivesAdded": 0,
+   "incentivesPulled": 0,
+   "cutDollarsText": "$142,000"
+  },
+  {
+   "builder": "Smith Douglas Homes",
+   "cuts": 9,
+   "cutDollars": 127780,
+   "raises": 2,
+   "incentivesAdded": 0,
+   "incentivesPulled": 0,
+   "cutDollarsText": "$127,780"
+  },
+  {
+   "builder": "Lennar",
+   "cuts": 8,
+   "cutDollars": 245000,
+   "raises": 4,
+   "incentivesAdded": 13,
+   "incentivesPulled": 8,
+   "cutDollarsText": "$245,000"
+  },
+  {
+   "builder": "Goodall Homes",
+   "cuts": 7,
+   "cutDollars": 100445,
+   "raises": 6,
+   "incentivesAdded": 83,
+   "incentivesPulled": 78,
+   "cutDollarsText": "$100,445"
+  },
+  {
+   "builder": "LGI Homes",
+   "cuts": 1,
+   "cutDollars": 6000,
+   "raises": 1,
+   "incentivesAdded": 0,
+   "incentivesPulled": 0,
+   "cutDollarsText": "$6,000"
+  },
+  {
+   "builder": "Davidson Homes",
+   "cuts": 0,
+   "cutDollars": 0,
+   "raises": 0,
+   "incentivesAdded": 9,
+   "incentivesPulled": 8,
+   "cutDollarsText": "$0"
+  },
+  {
+   "builder": "D.R. Horton (Freedom Homes)",
+   "cuts": 0,
+   "cutDollars": 0,
+   "raises": 0,
+   "incentivesAdded": 0,
+   "incentivesPulled": 1,
+   "cutDollarsText": "$0"
+  }
+ ],
+ "communities": [
+  {
+   "name": "Winston Place",
+   "builder": "Smith Douglas Homes",
+   "city": "Gallatin",
+   "status": "Closeout",
+   "firstSeen": "2026-06-15",
+   "firstPrice": 374990,
+   "latestPrice": 299990,
+   "changePct": -20,
+   "available": 5,
+   "incentive": null,
+   "firstPriceText": "$374,990",
+   "latestPriceText": "$299,990",
+   "changeText": "-20.0%",
+   "incentiveText": "—",
+   "firstSeenText": "Jun 15, 2026"
+  },
+  {
+   "name": "Bethel Ridge Single-Family Homes",
+   "builder": "Ryan Homes",
+   "city": "Goodlettsville",
+   "status": "Now Selling",
+   "firstSeen": "2026-06-15",
+   "firstPrice": 352990,
+   "latestPrice": 329990,
+   "changePct": -6.5,
+   "available": 1,
+   "incentive": null,
+   "firstPriceText": "$352,990",
+   "latestPriceText": "$329,990",
+   "changeText": "-6.5%",
+   "incentiveText": "—",
+   "firstSeenText": "Jun 15, 2026"
+  },
+  {
+   "name": "Crutcher Station",
+   "builder": "Ryan Homes",
+   "city": "Hendersonville",
+   "status": "Now Selling",
+   "firstSeen": "2026-06-15",
+   "firstPrice": 569990,
+   "latestPrice": 544990,
+   "changePct": -4.4,
+   "available": 0,
+   "incentive": null,
+   "firstPriceText": "$569,990",
+   "latestPriceText": "$544,990",
+   "changeText": "-4.4%",
+   "incentiveText": "—",
+   "firstSeenText": "Jun 15, 2026"
+  },
+  {
+   "name": "Moss Farm",
+   "builder": "Goodall Homes",
+   "city": "White House",
+   "status": "Active",
+   "firstSeen": "2026-06-15",
+   "firstPrice": 444102,
+   "latestPrice": 424914,
+   "changePct": -4.3,
+   "available": 6,
+   "incentive": 52000,
+   "firstPriceText": "$444,102",
+   "latestPriceText": "$424,914",
+   "changeText": "-4.3%",
+   "incentiveText": "$52,000",
+   "firstSeenText": "Jun 15, 2026"
+  },
+  {
+   "name": "Laurelwood Park",
+   "builder": "Smith Douglas Homes",
+   "city": "Gallatin",
+   "status": "Active",
+   "firstSeen": "2026-07-21",
+   "firstPrice": 309990,
+   "latestPrice": 299990,
+   "changePct": -3.2,
+   "available": 5,
+   "incentive": null,
+   "firstPriceText": "$309,990",
+   "latestPriceText": "$299,990",
+   "changeText": "-3.2%",
+   "incentiveText": "—",
+   "firstSeenText": "Jul 21, 2026"
+  },
+  {
+   "name": "McCain's Station Townhomes",
+   "builder": "Ryan Homes",
+   "city": "Gallatin",
+   "status": "Now Selling",
+   "firstSeen": "2026-06-15",
+   "firstPrice": 289990,
+   "latestPrice": 281990,
+   "changePct": -2.8,
+   "available": 0,
+   "incentive": null,
+   "firstPriceText": "$289,990",
+   "latestPriceText": "$281,990",
+   "changeText": "-2.8%",
+   "incentiveText": "—",
+   "firstSeenText": "Jun 15, 2026"
+  },
+  {
+   "name": "Bethel Ridge Townhomes",
+   "builder": "Ryan Homes",
+   "city": "Goodlettsville",
+   "status": "Now Selling",
+   "firstSeen": "2026-06-15",
+   "firstPrice": 264990,
+   "latestPrice": 257990,
+   "changePct": -2.6,
+   "available": 1,
+   "incentive": null,
+   "firstPriceText": "$264,990",
+   "latestPriceText": "$257,990",
+   "changeText": "-2.6%",
+   "incentiveText": "—",
+   "firstSeenText": "Jun 15, 2026"
+  },
+  {
+   "name": "Highland Park Condos",
+   "builder": "Ryan Homes",
+   "city": "White House",
+   "status": "Now Selling",
+   "firstSeen": "2026-06-15",
+   "firstPrice": 204990,
+   "latestPrice": 199990,
+   "changePct": -2.4,
+   "available": 1,
+   "incentive": null,
+   "firstPriceText": "$204,990",
+   "latestPriceText": "$199,990",
+   "changeText": "-2.4%",
+   "incentiveText": "—",
+   "firstSeenText": "Jun 15, 2026"
+  },
+  {
+   "name": "Windsong Townhomes",
+   "builder": "Ryan Homes",
+   "city": "Gallatin",
+   "status": "Now Selling",
+   "firstSeen": "2026-06-15",
+   "firstPrice": 269990,
+   "latestPrice": 264990,
+   "changePct": -1.9,
+   "available": 2,
+   "incentive": null,
+   "firstPriceText": "$269,990",
+   "latestPriceText": "$264,990",
+   "changeText": "-1.9%",
+   "incentiveText": "—",
+   "firstSeenText": "Jun 15, 2026"
+  },
+  {
+   "name": "Cedarside Townhomes at Dry Creek",
+   "builder": "Ryan Homes",
+   "city": "Goodlettsville",
+   "status": "Now Selling",
+   "firstSeen": "2026-06-15",
+   "firstPrice": 289990,
+   "latestPrice": 284990,
+   "changePct": -1.7,
+   "available": 2,
+   "incentive": null,
+   "firstPriceText": "$289,990",
+   "latestPriceText": "$284,990",
+   "changeText": "-1.7%",
+   "incentiveText": "—",
+   "firstSeenText": "Jun 15, 2026"
+  },
+  {
+   "name": "Avery Trace",
+   "builder": "Lennar",
+   "city": "Gallatin",
+   "status": "Now Selling",
+   "firstSeen": "2026-06-15",
+   "firstPrice": 424990,
+   "latestPrice": 419990,
+   "changePct": -1.2,
+   "available": 1,
+   "incentive": 35995,
+   "firstPriceText": "$424,990",
+   "latestPriceText": "$419,990",
+   "changeText": "-1.2%",
+   "incentiveText": "$35,995",
+   "firstSeenText": "Jun 15, 2026"
+  },
+  {
+   "name": "Calista Farms",
+   "builder": "Davidson Homes",
+   "city": "White House",
+   "status": "New Phase",
+   "firstSeen": "2026-06-15",
+   "firstPrice": 336900,
+   "latestPrice": 336900,
+   "changePct": 0,
+   "available": 1,
+   "incentive": null,
+   "firstPriceText": "$336,900",
+   "latestPriceText": "$336,900",
+   "changeText": "0.0%",
+   "incentiveText": "—",
+   "firstSeenText": "Jun 15, 2026"
+  },
+  {
+   "name": "Springbrook Reserve",
+   "builder": "LGI Homes",
+   "city": "White House",
+   "status": "Move-in Ready",
+   "firstSeen": "2026-08-19",
+   "firstPrice": 459900,
+   "latestPrice": 459900,
+   "changePct": 0,
+   "available": 0,
+   "incentive": null,
+   "firstPriceText": "$459,900",
+   "latestPriceText": "$459,900",
+   "changeText": "0.0%",
+   "incentiveText": "—",
+   "firstSeenText": "Aug 19, 2026"
+  },
+  {
+   "name": "Hickory Knoll",
+   "builder": "LGI Homes",
+   "city": "Hendersonville",
+   "status": "Active",
+   "firstSeen": "2026-08-19",
+   "firstPrice": 499900,
+   "latestPrice": 499900,
+   "changePct": 0,
+   "available": 0,
+   "incentive": null,
+   "firstPriceText": "$499,900",
+   "latestPriceText": "$499,900",
+   "changeText": "0.0%",
+   "incentiveText": "—",
+   "firstSeenText": "Aug 19, 2026"
+  },
+  {
+   "name": "Legacy Farms",
+   "builder": "D.R. Horton (Freedom Homes)",
+   "city": "White House",
+   "status": "Now Selling",
+   "firstSeen": "2026-06-15",
+   "firstPrice": 339990,
+   "latestPrice": 340990,
+   "changePct": 0.3,
+   "available": 0,
+   "incentive": null,
+   "firstPriceText": "$339,990",
+   "latestPriceText": "$340,990",
+   "changeText": "+0.3%",
+   "incentiveText": "—",
+   "firstSeenText": "Jun 15, 2026"
+  },
+  {
+   "name": "The Retreat at Bridle Creek",
+   "builder": "Ryan Homes",
+   "city": "White House",
+   "status": "Now Selling",
+   "firstSeen": "2026-06-15",
+   "firstPrice": 409990,
+   "latestPrice": 424990,
+   "changePct": 3.7,
+   "available": 1,
+   "incentive": null,
+   "firstPriceText": "$409,990",
+   "latestPriceText": "$424,990",
+   "changeText": "+3.7%",
+   "incentiveText": "—",
+   "firstSeenText": "Jun 15, 2026"
+  },
+  {
+   "name": "Dorris Farm at Willow Springs",
+   "builder": "Goodall Homes",
+   "city": "White House",
+   "status": "Active",
+   "firstSeen": "2026-08-19",
+   "firstPrice": 411640,
+   "latestPrice": 435719,
+   "changePct": 5.8,
+   "available": 12,
+   "incentive": 40100,
+   "firstPriceText": "$411,640",
+   "latestPriceText": "$435,719",
+   "changeText": "+5.8%",
+   "incentiveText": "$40,100",
+   "firstSeenText": "Aug 19, 2026"
+  },
+  {
+   "name": "Blackwood Farms",
+   "builder": "Lennar",
+   "city": "Springfield",
+   "status": "Now Selling",
+   "firstSeen": "2026-09-25",
+   "firstPrice": 414990,
+   "latestPrice": 462990,
+   "changePct": 11.6,
+   "available": 2,
+   "incentive": 30995,
+   "firstPriceText": "$414,990",
+   "latestPriceText": "$462,990",
+   "changeText": "+11.6%",
+   "incentiveText": "$30,995",
+   "firstSeenText": "Sep 25, 2026"
+  },
+  {
+   "name": "Caldwell Place",
+   "builder": "Lennar",
+   "city": "Gallatin",
+   "status": "Coming Soon",
+   "firstSeen": null,
+   "firstPrice": null,
+   "latestPrice": null,
+   "changePct": null,
+   "available": 0,
+   "incentive": null,
+   "firstPriceText": "—",
+   "latestPriceText": "—",
+   "changeText": "—",
+   "incentiveText": "—",
+   "firstSeenText": "—"
+  },
+  {
+   "name": "Langford Farms",
+   "builder": "Goodall Homes",
+   "city": "Gallatin",
+   "status": "Coming Soon",
+   "firstSeen": null,
+   "firstPrice": null,
+   "latestPrice": null,
+   "changePct": null,
+   "available": 0,
+   "incentive": null,
+   "firstPriceText": "—",
+   "latestPriceText": "—",
+   "changeText": "—",
+   "incentiveText": "—",
+   "firstSeenText": "—"
+  },
+  {
+   "name": "Kensington Downs Single Family",
+   "builder": "Goodall Homes",
+   "city": "Gallatin",
+   "status": "Coming Soon",
+   "firstSeen": null,
+   "firstPrice": null,
+   "latestPrice": null,
+   "changePct": null,
+   "available": 0,
+   "incentive": null,
+   "firstPriceText": "—",
+   "latestPriceText": "—",
+   "changeText": "—",
+   "incentiveText": "—",
+   "firstSeenText": "—"
+  }
+ ],
+ "recent": [
+  {
+   "date": "2026-12-09",
+   "builder": "Ryan Homes",
+   "community": "Cedarside Townhomes at Dry Creek",
+   "type": "inventory_up",
+   "summary": "1 more home available (1 → 2)",
+   "dateText": "Dec 9, 2026"
+  },
+  {
+   "date": "2026-12-09",
+   "builder": "Ryan Homes",
+   "community": "Crutcher Station",
+   "type": "inventory_down",
+   "summary": "1 fewer home available (1 → 0)",
+   "dateText": "Dec 9, 2026"
+  },
+  {
+   "date": "2026-12-09",
+   "builder": "Ryan Homes",
+   "community": "Crutcher Station",
+   "type": "price_drop",
+   "summary": "Starting price dropped $11,000 ($555,990 → $544,990)",
+   "dateText": "Dec 9, 2026"
+  },
+  {
+   "date": "2026-12-09",
+   "builder": "Ryan Homes",
+   "community": "Bethel Ridge Townhomes",
+   "type": "inventory_down",
+   "summary": "1 fewer home available (2 → 1)",
+   "dateText": "Dec 9, 2026"
+  },
+  {
+   "date": "2026-12-09",
+   "builder": "Ryan Homes",
+   "community": "Bethel Ridge Single-Family Homes",
+   "type": "price_ceiling_change",
+   "summary": "Top of range fell ($380,990 → $377,990)",
+   "dateText": "Dec 9, 2026"
+  },
+  {
+   "date": "2026-12-09",
+   "builder": "Ryan Homes",
+   "community": "Bethel Ridge Single-Family Homes",
+   "type": "price_drop",
+   "summary": "Starting price dropped $3,000 ($332,990 → $329,990)",
+   "dateText": "Dec 9, 2026"
+  },
+  {
+   "date": "2026-12-09",
+   "builder": "Ryan Homes",
+   "community": "The Retreat at Bridle Creek",
+   "type": "inventory_up",
+   "summary": "1 more home available (0 → 1)",
+   "dateText": "Dec 9, 2026"
+  },
+  {
+   "date": "2026-12-09",
+   "builder": "Goodall Homes",
+   "community": "Dorris Farm at Willow Springs",
+   "type": "new_move_in_ready",
+   "summary": "1 new move-in-ready home(s) (6 → 7)",
+   "dateText": "Dec 9, 2026"
+  },
+  {
+   "date": "2026-12-07",
+   "builder": "Goodall Homes",
+   "community": "Dorris Farm at Willow Springs",
+   "type": "new_move_in_ready",
+   "summary": "2 new move-in-ready home(s) (4 → 6)",
+   "dateText": "Dec 7, 2026"
+  },
+  {
+   "date": "2026-12-06",
+   "builder": "Lennar",
+   "community": "Avery Trace",
+   "type": "inventory_down",
+   "summary": "1 fewer home available (2 → 1)",
+   "dateText": "Dec 6, 2026"
+  },
+  {
+   "date": "2026-12-06",
+   "builder": "Lennar",
+   "community": "Avery Trace",
+   "type": "price_ceiling_change",
+   "summary": "Top of range fell ($439,990 → $429,990)",
+   "dateText": "Dec 6, 2026"
+  },
+  {
+   "date": "2026-12-05",
+   "builder": "Ryan Homes",
+   "community": "The Retreat at Bridle Creek",
+   "type": "price_increase",
+   "summary": "Starting price rose $5,000 ($419,990 → $424,990)",
+   "dateText": "Dec 5, 2026"
+  },
+  {
+   "date": "2026-12-05",
+   "builder": "Goodall Homes",
+   "community": "Moss Farm",
+   "type": "incentive_removed",
+   "summary": "Incentive ended: “NEW FLOORPLAN!!”",
+   "dateText": "Dec 5, 2026"
+  },
+  {
+   "date": "2026-12-05",
+   "builder": "Goodall Homes",
+   "community": "Moss Farm",
+   "type": "incentive_removed",
+   "summary": "Incentive ended: “Special Price!! — Reduced by $15k + $15k Closing Costs!!*”",
+   "dateText": "Dec 5, 2026"
+  },
+  {
+   "date": "2026-12-05",
+   "builder": "Goodall Homes",
+   "community": "Moss Farm",
+   "type": "incentive_removed",
+   "summary": "Incentive ended: “+ $15K Closing Costs!”",
+   "dateText": "Dec 5, 2026"
+  }
+ ],
+ "health": {
+  "nightsCaptured": 153,
+  "calendarDays": 178,
+  "missedLast30": 2,
+  "lastNight": "2026-12-09",
+  "adapters": [
+   {
+    "id": "goodall",
+    "status": "ok",
+    "error": null
+   },
+   {
+    "id": "davidson",
+    "status": "ok",
+    "error": null
+   },
+   {
+    "id": "drhorton",
+    "status": "ok",
+    "error": null
+   },
+   {
+    "id": "lgi",
+    "status": "ok",
+    "error": null
+   },
+   {
+    "id": "ryan",
+    "status": "ok",
+    "error": null
+   },
+   {
+    "id": "lennar",
+    "status": "ok",
+    "error": null
+   },
+   {
+    "id": "smithdouglas",
+    "status": "ok",
+    "error": null
+   }
+  ],
+  "brokenAdapters": []
+ }
+}

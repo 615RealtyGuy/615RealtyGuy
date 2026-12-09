@@ -1,0 +1,64 @@
+# Weekly explainers for /new-construction-trends/. Rewritten each week by the update job
+# (Claude) and reviewed in its pull request before merge.
+# Rules for whoever writes this file:
+#   - Every number must come from _data/builder_trends.json (mostly its `headline` block)
+#     or from an event in _data/builder_trends_macro.yml. Never introduce a new figure.
+#   - Plain language for buyers and sellers, 2–4 sentences per section. Explain what the
+#     chart shows *right now* and why it moved; no hype, no "buy now" pressure.
+#   - Facts only about builders: say what their websites show, never speculate about a
+#     builder's finances or motives as fact. No school ratings, no neighborhood character.
+#   - Markdown links allowed (sources), nothing else.
+week_of: 2026-12-09
+headline: "Builders north of Nashville are holding list prices and leaning on incentives as mortgage rates sit above 7%."
+summary: >-
+  Since mid-June the 30-year mortgage rate has climbed from 6.47% to 7.21%, and local
+  builders have responded mostly with bigger incentives rather than lower sticker prices.
+  Like-for-like starting prices are down only 1.3%, while the average advertised incentive is
+  up about 59%. At the same time, the number of homes builders are advertising as available
+  has fallen 38% since late August. Fewer new homes are being started and the existing ones
+  are being sold down.
+sections:
+  rates: >-
+    The 30-year fixed rate averaged 7.21% the week of Dec 3, up 0.74 points from mid-June and
+    just below its 2026 high of 7.40% in early October. Rates crossed 7% in late September,
+    shortly after the Federal Reserve's first rate hike since 2023, as the oil shock from the
+    US–Iran conflict kept inflation elevated. For buyers, that means a noticeably higher
+    monthly payment on the same loan amount than in June.
+  price_index: >-
+    This index tracks each community's advertised starting price against its own first
+    reading, so new or closed-out communities don't distort it. It stands at 98.7, meaning
+    starting prices are about 1.3% lower than in mid-June. It slipped half a point over the
+    last four weeks. That's a slow drift, not a price war: cuts are mostly modest and made one
+    community at a time.
+  incentives: >-
+    The average "deepest advertised incentive" (the biggest price reduction or closing-cost
+    offer a builder lists in a community) has averaged about $43,600 over the last two weeks,
+    up from about $27,500 in June. This is where most of the discounting is happening.
+    Incentives such as closing-cost credits and rate buydowns lower a buyer's payment without
+    changing the list price that appraisers and neighbors see. Only some builders advertise a
+    dollar amount, so treat this as a direction, not a precise figure.
+  inventory: >-
+    Builders are advertising 40 homes for sale across the communities tracked here, down from
+    64 in late August, when every builder's data first came in live. Sixteen of those are
+    move-in-ready or nearly so. The drop comes mostly from homes selling without being
+    replaced, which suggests builders are starting fewer new homes going into winter.
+  moves: >-
+    Each bar counts how many times a builder raised or cut a community's starting price, or
+    added or pulled an incentive, in a given week. Price cuts were heaviest from late September
+    through mid-November, the same stretch when rates were at their highest. The last two
+    weeks were quiet, with 2 cuts and 1 increase. Incentive changes are noisy because some
+    builders rotate their promotions every few days.
+  builders: >-
+    Since June the tracked builders have cut starting prices 43 times and raised them 28 times.
+    Ryan Homes has made the most small, steady list-price cuts. Smith Douglas has cut the
+    deepest, at its Winston Place closeout in Gallatin. Goodall and Lennar rely more on
+    advertised incentives than on list-price changes.
+  communities: >-
+    The table compares each community's advertised starting price today with the first price
+    we recorded. A lower starting price can also mean the cheapest remaining home changed,
+    not just a price cut, so always confirm the specific home with the builder.
+outlook: >-
+  Coming up: the Fed's December decision, November inflation (Dec 10), builder confidence
+  (Dec 16) and new-home sales (Dec 23). If rates ease, expect builders to trim incentives
+  before they raise list prices. If they stay above 7%, expect incentives to stay large
+  through the spring selling season.
