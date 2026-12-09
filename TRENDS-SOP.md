@@ -23,7 +23,12 @@ This file is that task's instructions. Edit it here to change what the task does
 2. **Regenerate the numbers.** From the `builder-index` checkout, run:
    `node scripts/trends.mjs --out <this repo>/_data/builder_trends.json`.
    - It fetches mortgage rates from `fred-proxy.615realtyguy.workers.dev/mortgage`.
-   - If it prints `rates kept from previous run`, mention that in the PR.
+   - If it prints `rates kept from previous run`, mention that in the PR. `from nightly cache`
+     is normal (the cloud sandbox can't reach the worker); flag it only if the saved date is
+     more than 7 days old.
+   - Builder sentiment (NAHB HMI) comes from `builder-index/data/macro/hmi.json`, refreshed
+     nightly. NAHB releases mid-month; if `hmi.release` in the output is more than 45 days
+     behind today, list it under data problems.
 3. **Macro events.** Search for anything since the last event in `builder_trends_macro.yml`
    that moves mortgage rates, buyer demand or builder costs, for example:
    - Fed decisions, CPI and jobs reports with notable surprises
