@@ -71,9 +71,8 @@ This file is that task's instructions. Edit it here to change what the task does
   disclaimers.
 - **Never push to `main`.** Always open a PR.
 
-## Going live (John only)
-The page is unpublished (noindex, not in the sitemap, not linked) until the broker approves.
-To launch:
-1. Set `noindex: false`.
-2. Delete the `sitemap: false` line.
-3. Link the page from the nav or blog.
+## Visibility (John only)
+The page is public: indexed by search engines, listed in the sitemap, and linked from the
+site nav as "New Construction". Everything in the weekly PR goes in front of the public once
+merged, so hold the guardrails above to that standard.
+To hide it again: set `noindex: true` and add `sitemap: false` to the front matter.
