@@ -1,0 +1,424 @@
+---
+layout: null
+permalink: /new-construction-trends/
+title: "New-Construction Trends North of Nashville — Weekly Update | 615 Realty Guy"
+description: "Weekly tracker of new-construction prices, builder incentives and inventory in White House, Gallatin, Hendersonville, Goodlettsville, Springfield and Portland, TN, set against mortgage rates and the wider economy."
+# Unpublished until the broker approves: noindex + kept out of the sitemap + not linked
+# from any page. To launch: set noindex to false, delete the `sitemap: false` line, and
+# link the page from the nav/blog.
+noindex: true
+sitemap: false
+---
+{%- assign T = site.data.builder_trends -%}
+{%- assign D = T.display -%}
+{%- assign N = site.data.builder_trends_notes -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{ page.title }}</title>
+<meta name="description" content="{{ page.description }}">
+{%- if page.noindex %}
+<meta name="robots" content="noindex,nofollow">
+{%- endif %}
+<link rel="canonical" href="https://615realtyguy.com/new-construction-trends/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="615 Realty Guy">
+<meta property="og:title" content="{{ page.title }}">
+<meta property="og:description" content="{{ N.headline }}">
+<meta property="og:url" content="https://615realtyguy.com/new-construction-trends/">
+<meta property="og:image" content="https://615realtyguy.com/images/og-main.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root { --ink:#000; --ink-2:#0d0c09; --panel:#1a160c80; --gold:#d2b56c; --gold-soft:#feee9f; --gold-deep:#c9a84c; --cream:#F2EDE1; --cream-dim:#B7AE9B; --line:#3A3322; --line-soft:#2C2718; --blue:#7fb2c9; --rust:#d1785a; --green:#8fbf86; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:var(--ink); color:var(--cream); font-family:'Inter',sans-serif; line-height:1.6; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:1120px; margin:0 auto; padding:0 24px; }
+  img { display:block; max-width:100%; }
+  a { color:var(--gold); text-decoration:none; }
+  a:hover { color:var(--gold-soft); }
+  .banner { text-align:center; padding:10px 0 0; }
+  .banner img { height:30px; display:inline-block; opacity:0.85; }
+  .topbar { position:sticky; top:0; z-index:50; background:color-mix(in srgb,var(--ink) 90%,transparent); backdrop-filter:blur(12px); border-bottom:1px solid var(--line-soft); }
+  .topbar-inner { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:12px 0; }
+  .topbar-logo img { height:42px; }
+  .topbar-right { display:flex; align-items:center; gap:18px; flex-wrap:wrap; }
+  .topbar-nav { color:var(--cream-dim); font-size:0.85rem; font-weight:500; }
+  .eyebrow { font-family:'JetBrains Mono',monospace; font-size:0.68rem; letter-spacing:0.16em; text-transform:uppercase; color:var(--gold); margin-bottom:12px; }
+  .page-head { padding:48px 0 8px; }
+  .page-head h1 { font-family:'Fraunces',serif; font-weight:500; font-size:clamp(2rem,4.6vw,3rem); line-height:1.1; }
+  .dek { font-family:'Fraunces',serif; font-size:clamp(1.15rem,2.2vw,1.4rem); color:var(--gold-soft); margin-top:14px; max-width:46ch; line-height:1.35; }
+  .stamp { font-family:'JetBrains Mono',monospace; font-size:0.72rem; color:var(--cream-dim); margin-top:14px; letter-spacing:0.04em; }
+  .summary { color:var(--cream); margin-top:18px; max-width:70ch; font-size:1.02rem; }
+  .kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:14px; margin:36px 0 8px; }
+  .kpi { background:var(--panel); border:1px solid var(--line-soft); border-radius:4px; padding:18px 20px; }
+  .kpi-label { font-family:'JetBrains Mono',monospace; font-size:0.64rem; letter-spacing:0.12em; text-transform:uppercase; color:var(--cream-dim); }
+  .kpi-val { font-family:'Fraunces',serif; font-weight:500; font-size:2rem; color:var(--gold); margin:6px 0 2px; font-variant-numeric:tabular-nums; }
+  .kpi-sub { font-size:0.8rem; color:var(--cream-dim); }
+  .kpi-sub b { color:var(--cream); font-weight:500; }
+  .section { margin-top:56px; }
+  .section h2 { font-family:'Fraunces',serif; font-weight:500; font-size:1.6rem; line-height:1.2; }
+  .section .explain { color:var(--cream); max-width:70ch; margin-top:10px; }
+  .section .explain p + p { margin-top:10px; }
+  .chart-card { background:var(--panel); border:1px solid var(--line-soft); border-radius:4px; padding:18px 18px 10px; margin-top:18px; position:relative; }
+  .chart { position:relative; width:100%; min-height:200px; }
+  .chart svg { display:block; overflow:visible; }
+  .chart text { font-family:'JetBrains Mono',monospace; font-size:10.5px; fill:var(--cream-dim); }
+  .legend { display:flex; gap:18px; flex-wrap:wrap; font-size:0.78rem; color:var(--cream-dim); margin-bottom:8px; }
+  .sw { display:inline-block; width:10px; height:10px; border-radius:2px; margin-right:7px; vertical-align:-1px; }
+  .tip { position:absolute; pointer-events:none; background:#0d0c09f2; border:1px solid var(--line); border-radius:3px; padding:7px 10px; font-size:0.76rem; color:var(--cream); white-space:nowrap; z-index:5; box-shadow:0 6px 24px #0008; }
+  .tip .muted { color:var(--cream-dim); }
+  .note { font-size:0.78rem; color:var(--cream-dim); margin-top:8px; max-width:80ch; }
+  .events { margin-top:14px; padding-left:1.4em; font-size:0.84rem; color:var(--cream-dim); }
+  .events li { margin:3px 0; }
+  .events b { color:var(--cream); font-weight:500; }
+  .two { display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:18px; }
+  .tbl-wrap { overflow-x:auto; margin-top:18px; border:1px solid var(--line-soft); border-radius:4px; }
+  table { border-collapse:collapse; width:100%; font-size:0.84rem; font-variant-numeric:tabular-nums; }
+  th, td { text-align:left; padding:9px 12px; border-bottom:1px solid var(--line-soft); white-space:nowrap; }
+  th { font-family:'JetBrains Mono',monospace; font-size:0.64rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--cream-dim); font-weight:500; background:#0d0c09; }
+  td.num, th.num { text-align:right; }
+  td.down { color:var(--green); } td.up { color:var(--rust); }
+  td.wrap-cell { white-space:normal; min-width:260px; }
+  .outlook { background:var(--panel); border:1px solid var(--gold-deep); border-radius:4px; padding:22px 24px; margin-top:56px; }
+  .outlook h2 { font-family:'Fraunces',serif; font-weight:500; font-size:1.3rem; margin-bottom:8px; }
+  .method { margin-top:48px; font-size:0.8rem; color:var(--cream-dim); }
+  .method summary { cursor:pointer; color:var(--gold); font-family:'JetBrains Mono',monospace; font-size:0.7rem; letter-spacing:0.1em; text-transform:uppercase; }
+  .method p { margin-top:10px; max-width:80ch; }
+  .cta { margin-top:40px; display:flex; gap:16px; align-items:center; flex-wrap:wrap; }
+  .btn { display:inline-block; background:var(--gold); color:var(--ink); font-weight:600; padding:12px 20px; border-radius:3px; font-size:0.9rem; }
+  .btn:hover { background:var(--gold-soft); color:var(--ink); }
+  footer { border-top:1px solid var(--line); padding:40px 0 56px; margin-top:64px; }
+  .foot-firm b { font-family:'Fraunces',serif; font-weight:600; }
+  .foot-firm b span { color:var(--gold); }
+  .foot-firm p { font-size:0.74rem; color:var(--cream-dim); max-width:72ch; margin-top:8px; line-height:1.7; }
+</style>
+</head>
+<body>
+
+<div class="banner">
+  <a href="https://sixonefive.homes" target="_blank" rel="noopener"><img src="https://i.imgur.com/XLvCp6R.png" alt="SixOneFive Real Estate Advisors"></a>
+</div>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="topbar-logo" href="/"><img src="https://i.imgur.com/Mue4Nnr.png" alt="615 Realty Guy"></a>
+    <div class="topbar-right">
+      <a class="topbar-nav" href="/">Home</a>
+      <a class="topbar-nav" href="/listings/">Listings</a>
+      <a class="topbar-nav" href="/blog/">Blog</a>
+      <a class="topbar-nav" href="/about.html">About</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="page-head">
+    <div class="eyebrow">New construction · Weekly update</div>
+    <h1>New-construction trends north of Nashville</h1>
+    <p class="dek">{{ N.headline }}</p>
+    <p class="stamp">Week of {{ D.asOf }} · {{ T.health.nightsCaptured }} nightly reads of builder websites since {{ D.start }} · White House, Gallatin, Hendersonville, Goodlettsville, Springfield &amp; Portland</p>
+    <div class="summary">{{ N.summary | markdownify }}</div>
+  </div>
+
+  <section class="kpis" aria-label="This week at a glance">
+    <div class="kpi">
+      <div class="kpi-label">30-yr mortgage rate</div>
+      <div class="kpi-val">{{ D.rateNow }}</div>
+      <div class="kpi-sub"><b>{{ D.rateChange }}</b> since mid-June · week of {{ D.rateNowDate }}</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Starting-price index</div>
+      <div class="kpi-val">{{ D.priceIndex }}</div>
+      <div class="kpi-sub"><b>{{ D.priceIndexChange }}</b> vs. mid-June (= 100)</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Avg. advertised incentive</div>
+      <div class="kpi-val">{{ D.incentiveRecent }}</div>
+      <div class="kpi-sub"><b>{{ D.incentiveChange }}</b> vs. {{ D.incentiveJune }} in June</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Homes advertised for sale</div>
+      <div class="kpi-val">{{ D.available }}</div>
+      <div class="kpi-sub"><b>{{ D.availableChange }}</b> vs. {{ D.availableBase }} on {{ D.liveFrom }}</div>
+    </div>
+  </section>
+
+  <section class="section" id="rates">
+    <div class="eyebrow">The backdrop</div>
+    <h2>Mortgage rates and the economy</h2>
+    <div class="explain">{{ N.sections.rates | markdownify }}</div>
+    <div class="chart-card">
+      <div class="chart" data-chart="rates" role="img" aria-label="Weekly 30-year fixed mortgage rate since June 2026"></div>
+      <ol class="events">
+        {%- for e in site.data.builder_trends_macro %}
+        <li><b>{{ e.date | date: "%b %-d" }}:</b> {{ e.label }} · <a href="{{ e.source }}" target="_blank" rel="noopener">source</a></li>
+        {%- endfor %}
+      </ol>
+      <p class="note">Freddie Mac weekly survey via <a href="{{ T.ratesSource.url }}" target="_blank" rel="noopener">FRED</a>. Numbered lines mark the events above; they appear on every chart on this page so you can line up timing.</p>
+    </div>
+  </section>
+
+  <section class="section" id="prices">
+    <div class="eyebrow">Local builders</div>
+    <h2>Starting prices</h2>
+    <div class="explain">{{ N.sections.price_index | markdownify }}</div>
+    <div class="chart-card">
+      <div class="chart" data-chart="price" role="img" aria-label="Like-for-like starting-price index, mid-June equals 100"></div>
+    </div>
+  </section>
+
+  <section class="section" id="incentives">
+    <h2>Incentives</h2>
+    <div class="explain">{{ N.sections.incentives | markdownify }}</div>
+    <div class="chart-card">
+      <div class="chart" data-chart="incentives" role="img" aria-label="Average deepest advertised incentive across communities that list one"></div>
+    </div>
+  </section>
+
+  <section class="section" id="inventory">
+    <h2>Homes for sale</h2>
+    <div class="explain">{{ N.sections.inventory | markdownify }}</div>
+    <div class="chart-card">
+      <div class="legend"><span><i class="sw" style="background:var(--gold)"></i>All advertised homes</span><span><i class="sw" style="background:var(--blue)"></i>Move-in-ready</span></div>
+      <div class="chart" data-chart="inventory" role="img" aria-label="Homes builders advertise as available, and move-in-ready homes"></div>
+      <p class="note">Some builders' data was a fixed snapshot before {{ D.liveFrom }} (shaded), so comparisons start there.</p>
+    </div>
+  </section>
+
+  <section class="section" id="moves">
+    <h2>What builders changed each week</h2>
+    <div class="explain">{{ N.sections.moves | markdownify }}</div>
+    <div class="two">
+      <div class="chart-card">
+        <div class="legend"><span><i class="sw" style="background:var(--rust)"></i>Price increases (up)</span><span><i class="sw" style="background:var(--green)"></i>Price cuts (down)</span></div>
+        <div class="chart" data-chart="pricemoves" role="img" aria-label="Weekly count of starting-price increases and cuts"></div>
+      </div>
+      <div class="chart-card">
+        <div class="legend"><span><i class="sw" style="background:var(--gold)"></i>Incentives added (up)</span><span><i class="sw" style="background:var(--cream-dim)"></i>Incentives pulled (down)</span></div>
+        <div class="chart" data-chart="incmoves" role="img" aria-label="Weekly count of incentives added and pulled"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="builders">
+    <h2>By builder</h2>
+    <div class="explain">{{ N.sections.builders | markdownify }}</div>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>Builder</th><th class="num">Price cuts</th><th class="num">Total cut</th><th class="num">Price increases</th><th class="num">Incentives added</th><th class="num">Incentives pulled</th></tr></thead>
+        <tbody>
+          {%- for b in T.builders %}
+          <tr><td>{{ b.builder }}</td><td class="num">{{ b.cuts }}</td><td class="num">{{ b.cutDollarsText }}</td><td class="num">{{ b.raises }}</td><td class="num">{{ b.incentivesAdded }}</td><td class="num">{{ b.incentivesPulled }}</td></tr>
+          {%- endfor %}
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Counts since {{ D.start }}. Some builders swap promotions every few days, which inflates their incentive counts.</p>
+  </section>
+
+  <section class="section" id="communities">
+    <h2>Community by community</h2>
+    <div class="explain">{{ N.sections.communities | markdownify }}</div>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>Community</th><th>Builder</th><th>City</th><th>Status</th><th class="num">First seen</th><th class="num">Then</th><th class="num">Now</th><th class="num">Change</th><th class="num">For sale</th><th class="num">Incentive</th></tr></thead>
+        <tbody>
+          {%- for c in T.communities %}
+          <tr><td>{{ c.name }}</td><td>{{ c.builder }}</td><td>{{ c.city }}</td><td>{{ c.status }}</td><td class="num">{{ c.firstSeenText }}</td><td class="num">{{ c.firstPriceText }}</td><td class="num">{{ c.latestPriceText }}</td><td class="num{% if c.changePct < 0 %} down{% elsif c.changePct > 0 %} up{% endif %}">{{ c.changeText }}</td><td class="num">{{ c.available }}</td><td class="num">{{ c.incentiveText }}</td></tr>
+          {%- endfor %}
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Advertised starting prices as published on each builder's website on {{ D.asOf }}. Prices, incentives and availability change often; verify with the builder before making decisions.</p>
+  </section>
+
+  <section class="section" id="recent">
+    <h2>Latest changes we spotted</h2>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>Date</th><th>Builder</th><th>Community</th><th>Change</th></tr></thead>
+        <tbody>
+          {%- for r in T.recent %}
+          <tr><td>{{ r.dateText }}</td><td>{{ r.builder }}</td><td>{{ r.community }}</td><td class="wrap-cell">{{ r.summary }}</td></tr>
+          {%- endfor %}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="outlook" id="outlook">
+    <h2>What to watch next</h2>
+    {{ N.outlook | markdownify }}
+  </section>
+
+  <div class="cta">
+    <a class="btn" href="mailto:615realtyguy@gmail.com?subject=New%20construction%20question">Ask me about a new-construction community</a>
+    <span class="note">Buying new? The builder's on-site sales team works for the builder. I can work for you. Call <a href="tel:6154911638">(615) 491-1638</a>.</span>
+  </div>
+
+  <details class="method">
+    <summary>How this is measured</summary>
+    <p>Every night a script reads the public websites of {{ T.health.adapters.size }} builders (Goodall, Davidson, D.R. Horton, LGI, Ryan, Lennar and Smith Douglas) for the communities around White House, Gallatin, Hendersonville, Goodlettsville, Springfield and Portland, and records advertised starting prices, homes for sale and advertised incentives. It has read {{ T.health.nightsCaptured }} of the last {{ T.health.calendarDays }} nights.</p>
+    <p><b>Starting-price index:</b> each community's advertised starting price divided by its own first recorded price, averaged across communities after dropping the single highest and lowest each night, with mid-June = 100. "Coming soon" teaser prices and placeholder prices are excluded. <b>Incentive:</b> the largest dollar reduction or credit a builder advertises in a community, averaged across communities that publish one. <b>Mortgage rate:</b> Freddie Mac's weekly 30-year fixed average.</p>
+    <p>Figures describe what builders advertise, not closed sales. This page is for general information and is not an appraisal, an offer or financial advice. Updated weekly; numbers are recomputed from the raw record each time.</p>
+  </details>
+</main>
+
+<footer>
+  <div class="wrap foot-firm">
+    <b>SixOneFive <span>Real Estate Advisors</span></b>
+    <p>John Crowder, Realtor® and Affiliate Broker · (615) 200-0278 · White House, Tennessee · Equal Housing Opportunity. Builder information is taken from builders' public websites, believed accurate but not guaranteed; buyers should verify all details with the builder.</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var T = {{ T | jsonify }};
+  var EV = {{ site.data.builder_trends_macro | jsonify }};
+  var C = { gold: '#d2b56c', blue: '#7fb2c9', rust: '#d1785a', green: '#8fbf86', dim: '#B7AE9B', grid: '#2C2718', axis: '#3A3322' };
+  var NS = 'http://www.w3.org/2000/svg';
+  var day = function (s) { return new Date(s + 'T12:00:00Z').getTime(); };
+  var X0 = day(T.startDate), X1 = day(T.daily[T.daily.length - 1].d);
+  var MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  var fmtD = function (t) { var d = new Date(t); return MON[d.getUTCMonth()] + ' ' + d.getUTCDate(); };
+  var usd = function (v) { return '$' + Math.round(v).toLocaleString('en-US'); };
+  var events = (EV || []).map(function (e, i) { return { n: i + 1, t: day(String(e.date).slice(0, 10)), label: e.label }; });
+
+  function el(name, attrs, parent) {
+    var n = document.createElementNS(NS, name);
+    for (var k in attrs) n.setAttribute(k, attrs[k]);
+    if (parent) parent.appendChild(n);
+    return n;
+  }
+  function text(parent, x, y, s, anchor) {
+    var t = el('text', { x: x, y: y, 'text-anchor': anchor || 'start' }, parent);
+    t.textContent = s; return t;
+  }
+  function niceTicks(lo, hi, n) {
+    var span = hi - lo || 1, step = Math.pow(10, Math.floor(Math.log10(span / n)));
+    var err = span / n / step; step *= err >= 7.5 ? 10 : err >= 3.5 ? 5 : err >= 1.5 ? 2 : 1;
+    var out = []; for (var v = Math.ceil(lo / step) * step; v <= hi + 1e-9; v += step) out.push(+v.toFixed(6));
+    return { ticks: out, lo: Math.floor(lo / step) * step, hi: Math.ceil(hi / step) * step };
+  }
+  function tipBox(box) { var d = document.createElement('div'); d.className = 'tip'; d.hidden = true; box.appendChild(d); return d; }
+  function showTip(tip, lines, x, y, W) {
+    tip.replaceChildren();
+    lines.forEach(function (l, i) { var d = document.createElement('div'); if (i === 0 || l.muted) d.className = 'muted'; d.textContent = l.s || l; tip.appendChild(d); });
+    tip.hidden = false;
+    var w = tip.offsetWidth, left = x + 14; if (left + w > W) left = x - w - 14; if (left < 0) left = 0;
+    tip.style.left = left + 'px'; tip.style.top = y + 'px';
+  }
+
+  // Line chart. series: [{name, color, pts:[[t, v]], dots}]
+  function line(box, series, o) {
+    box.replaceChildren();
+    var W = box.clientWidth, H = o.h || 220;
+    var vals = []; series.forEach(function (s) { s.pts.forEach(function (p) { vals.push(p[1]); }); });
+    var lo = o.zero ? 0 : Math.min.apply(null, vals), hi = Math.max.apply(null, vals);
+    if (o.ref != null) { lo = Math.min(lo, o.ref); hi = Math.max(hi, o.ref); }
+    var pad = o.zero ? 0 : (hi - lo) * 0.1;
+    var nt = niceTicks(lo - pad, hi + pad, 4);
+    var svg = el('svg', { width: W, height: H }, box);
+    var probe = el('g', {}, svg), mw = 0;
+    nt.ticks.forEach(function (t) { mw = Math.max(mw, text(probe, 0, 0, o.fmt(t)).getComputedTextLength()); });
+    svg.removeChild(probe);
+    var M = { t: o.nums ? 20 : 8, r: 8, b: 22, l: Math.ceil(mw) + 10 };
+    var x = function (t) { return M.l + (t - X0) / (X1 - X0) * (W - M.l - M.r); };
+    var y = function (v) { return H - M.b - (v - nt.lo) / (nt.hi - nt.lo) * (H - M.t - M.b); };
+    if (o.shadeUntil) el('rect', { x: x(X0), y: M.t, width: Math.max(0, x(o.shadeUntil) - x(X0)), height: H - M.t - M.b, fill: '#B7AE9B', opacity: 0.07 }, svg);
+    nt.ticks.forEach(function (t) {
+      el('line', { x1: M.l, x2: W - M.r, y1: y(t), y2: y(t), stroke: C.grid }, svg);
+      text(svg, M.l - 6, y(t) + 3.5, o.fmt(t), 'end');
+    });
+    for (var m = new Date(X0); m.getTime() <= X1; m = new Date(Date.UTC(m.getUTCFullYear(), m.getUTCMonth() + 1, 1))) {
+      var mt = Date.UTC(m.getUTCFullYear(), m.getUTCMonth(), 1); if (mt < X0) continue;
+      if (W < 480 && m.getUTCMonth() % 2) continue;
+      text(svg, x(mt), H - 6, MON[m.getUTCMonth()], 'middle');
+    }
+    if (o.ref != null) el('line', { x1: M.l, x2: W - M.r, y1: y(o.ref), y2: y(o.ref), stroke: C.dim, 'stroke-dasharray': '4 4', opacity: 0.6 }, svg);
+    events.forEach(function (e) {
+      if (e.t < X0 || e.t > X1) return;
+      el('line', { x1: x(e.t), x2: x(e.t), y1: M.t, y2: H - M.b, stroke: C.dim, 'stroke-dasharray': '2 4', opacity: 0.45 }, svg);
+      if (o.nums) text(svg, x(e.t), 11, String(e.n), 'middle');
+    });
+    series.forEach(function (s) {
+      var d = s.pts.map(function (p, i) { return (i ? 'L' : 'M') + x(p[0]).toFixed(1) + ',' + y(p[1]).toFixed(1); }).join('');
+      el('path', { d: d, fill: 'none', stroke: s.color, 'stroke-width': 2, 'stroke-linejoin': 'round' }, svg);
+      if (s.dots) s.pts.forEach(function (p) { el('circle', { cx: x(p[0]), cy: y(p[1]), r: 3, fill: s.color }, svg); });
+    });
+    var tip = tipBox(box);
+    var hl = el('line', { y1: M.t, y2: H - M.b, stroke: C.dim, opacity: 0 }, svg);
+    var hit = el('rect', { x: M.l, y: 0, width: W - M.l - M.r, height: H, fill: 'transparent' }, svg);
+    var base = series[0].pts;
+    function move(ev) {
+      var r = svg.getBoundingClientRect(), cx = (ev.touches ? ev.touches[0].clientX : ev.clientX) - r.left;
+      var tv = X0 + (cx - M.l) / (W - M.l - M.r) * (X1 - X0), best = 0;
+      base.forEach(function (p, i) { if (Math.abs(p[0] - tv) < Math.abs(base[best][0] - tv)) best = i; });
+      var pt = base[best][0];
+      hl.setAttribute('x1', x(pt)); hl.setAttribute('x2', x(pt)); hl.setAttribute('opacity', 0.6);
+      var lines = [fmtD(pt) + ', 2026'];
+      series.forEach(function (s) { var p = s.pts.find(function (q) { return q[0] === pt; }); if (p) lines.push((series.length > 1 ? s.name + ': ' : '') + o.fmt(p[1], true)); });
+      events.forEach(function (e) { if (Math.abs(e.t - pt) < 3.5 * 864e5) lines.push({ s: e.n + '. ' + e.label, muted: true }); });
+      showTip(tip, lines, x(pt), M.t, W);
+    }
+    hit.addEventListener('mousemove', move); hit.addEventListener('touchstart', move, { passive: true });
+    hit.addEventListener('mouseleave', function () { tip.hidden = true; hl.setAttribute('opacity', 0); });
+  }
+
+  // Diverging weekly bars: up above the axis, down below.
+  function bars(box, upKey, downKey, upColor, downColor, upName, downName) {
+    box.replaceChildren();
+    var W = box.clientWidth, H = 220, M = { t: 8, r: 6, b: 22, l: 26 };
+    var rows = T.weekly, n = rows.length;
+    var mx = Math.max.apply(null, rows.map(function (r) { return Math.max(r[upKey], r[downKey]); })) || 1;
+    var nt = niceTicks(0, mx, 2); mx = nt.hi;
+    var svg = el('svg', { width: W, height: H }, box);
+    var mid = M.t + (H - M.t - M.b) / 2, half = (H - M.t - M.b) / 2;
+    var step = (W - M.l - M.r) / n, bw = Math.max(2, step * 0.7);
+    nt.ticks.forEach(function (t) {
+      [mid - t / mx * half, mid + t / mx * half].forEach(function (yy) { el('line', { x1: M.l, x2: W - M.r, y1: yy, y2: yy, stroke: C.grid }, svg); });
+      text(svg, M.l - 6, mid - t / mx * half + 3.5, String(t), 'end');
+      if (t) text(svg, M.l - 6, mid + t / mx * half + 3.5, String(t), 'end');
+    });
+    var tip = tipBox(box);
+    rows.forEach(function (r, i) {
+      var bx = M.l + i * step + (step - bw) / 2;
+      var hu = r[upKey] / mx * half, hd = r[downKey] / mx * half;
+      if (hu) el('rect', { x: bx, y: mid - hu, width: bw, height: hu - 1, rx: 2, fill: upColor }, svg);
+      if (hd) el('rect', { x: bx, y: mid + 1, width: bw, height: hd - 1, rx: 2, fill: downColor }, svg);
+      var t = day(r.week);
+      if (i === 0 || new Date(t).getUTCMonth() !== new Date(day(rows[i - 1].week)).getUTCMonth()) {
+        if (!(W < 480 && new Date(t).getUTCMonth() % 2)) text(svg, bx, H - 6, MON[new Date(t).getUTCMonth()]);
+      }
+      var hit = el('rect', { x: M.l + i * step, y: M.t, width: step, height: H - M.t - M.b, fill: 'transparent' }, svg);
+      hit.addEventListener('mouseenter', function () { showTip(tip, ['Week of ' + fmtD(t), upName + ': ' + r[upKey], downName + ': ' + r[downKey]], bx + bw, M.t, W); });
+      hit.addEventListener('mouseleave', function () { tip.hidden = true; });
+    });
+    el('line', { x1: M.l, x2: W - M.r, y1: mid, y2: mid, stroke: C.axis }, svg);
+  }
+
+  var D = T.daily.map(function (r) { r.t = day(r.d); return r; });
+  var draw = {
+    rates: function (b) { line(b, [{ name: 'Rate', color: C.gold, dots: true, pts: T.rates.map(function (r) { return [day(r.d), r.rate]; }) }], { nums: true, fmt: function (v, tip) { return v.toFixed(tip ? 2 : 1) + '%'; } }); },
+    price: function (b) { line(b, [{ name: 'Index', color: C.gold, pts: D.filter(function (r) { return r.priceIndex != null; }).map(function (r) { return [r.t, r.priceIndex]; }) }], { ref: 100, fmt: function (v, tip) { return tip ? v.toFixed(2) : v.toFixed(0); } }); },
+    incentives: function (b) { line(b, [{ name: 'Avg incentive', color: C.gold, pts: D.filter(function (r) { return r.incentiveAvg != null; }).map(function (r) { return [r.t, r.incentiveAvg]; }) }], { zero: true, fmt: function (v, tip) { return tip ? usd(v) : '$' + Math.round(v / 1000) + 'K'; } }); },
+    inventory: function (b) { line(b, [
+      { name: 'Advertised', color: C.gold, pts: D.map(function (r) { return [r.t, r.available]; }) },
+      { name: 'Move-in-ready', color: C.blue, pts: D.map(function (r) { return [r.t, r.moveInReady]; }) }
+    ], { zero: true, shadeUntil: day(T.liveFrom), fmt: function (v) { return String(Math.round(v)); } }); },
+    pricemoves: function (b) { bars(b, 'raises', 'cuts', C.rust, C.green, 'Price increases', 'Price cuts'); },
+    incmoves: function (b) { bars(b, 'incentivesAdded', 'incentivesPulled', C.gold, C.dim, 'Incentives added', 'Incentives pulled'); }
+  };
+  function drawAll() { document.querySelectorAll('[data-chart]').forEach(function (b) { draw[b.getAttribute('data-chart')](b); }); }
+  drawAll();
+  var rt; window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(drawAll, 150); });
+})();
+</script>
+</body>
+</html>

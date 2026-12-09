@@ -1,0 +1,29 @@
+# Macro and policy events shown as markers on /new-construction-trends/.
+# Maintained by the weekly update job (Claude) and reviewed in its pull request.
+# Rules: one line per event, dated, factual, with a primary or reputable source URL.
+# Only add events that plausibly move rates, buyer demand, or builder costs. Never delete
+# a past event; fix a wrong one in place and say so in the PR.
+- date: 2026-07-08
+  label: "US–Iran ceasefire collapses; oil climbs back above $80"
+  source: "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/070826-factbox-oil-futures-pass-80b-as-us-iran-ceasefire-appears-to-collapse"
+- date: 2026-07-29
+  label: "Fed holds rates; three officials dissent in favor of a hike"
+  source: "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260729a.htm"
+- date: 2026-09-16
+  label: "Fed raises rates 0.25 point to 3.75–4.00%, its first hike since 2023"
+  source: "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm"
+- date: 2026-09-24
+  label: "30-year mortgage rate tops 7% (7.03%) for the first time in 2026"
+  source: "https://fred.stlouisfed.org/series/MORTGAGE30US"
+- date: 2026-10-08
+  label: "30-year rate hits its 2026 high of 7.40%"
+  source: "https://fred.stlouisfed.org/series/MORTGAGE30US"
+- date: 2026-10-28
+  label: "Fed holds at 3.75–4.00%"
+  source: "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm"
+- date: 2026-11-03
+  label: "Midterm elections: Democrats win the House and Senate"
+  source: "https://www.opb.org/article/2026/11/04/2026-midterms-democrats-win-the-senate/"
+- date: 2026-11-17
+  label: "Builder confidence (NAHB HMI) falls to 25, lowest since 2012; 46% of builders cutting prices, 68% offering incentives"
+  source: "https://www.nahb.org/news-and-economics/press-releases/2026/11/builder-sentiment-continues-to-fall-on-affordability-concerns"

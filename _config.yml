@@ -47,6 +47,7 @@ exclude:
   - vendor
   - BLOG-SOP.md
   - LISTINGS.md
+  - TRENDS-SOP.md
   - scripts
   - serve.js
   - package.json
