@@ -3,11 +3,9 @@ layout: null
 permalink: /new-construction-trends/
 title: "New-Construction Trends North of Nashville — Weekly Update | 615 Realty Guy"
 description: "Weekly tracker of new-construction prices, builder incentives and inventory in White House, Gallatin, Hendersonville, Goodlettsville, Springfield and Portland, TN, set against mortgage rates and the wider economy."
-# Unpublished until the broker approves: noindex + kept out of the sitemap + not linked
-# from any page. To launch: set noindex to false, delete the `sitemap: false` line, and
-# link the page from the nav/blog.
-noindex: true
-sitemap: false
+# Public: indexed, in the sitemap, and linked from the site nav ("New Construction").
+# To hide it again: set noindex to true and add `sitemap: false`.
+noindex: false
 ---
 {%- assign T = site.data.builder_trends -%}
 {%- assign D = T.display -%}
@@ -110,6 +108,7 @@ sitemap: false
     <a class="topbar-logo" href="/"><img src="https://i.imgur.com/Mue4Nnr.png" alt="615 Realty Guy"></a>
     <div class="topbar-right">
       <a class="topbar-nav" href="/">Home</a>
+      <a class="topbar-nav" href="/market_widget/">Market Stats</a>
       <a class="topbar-nav" href="/listings/">Listings</a>
       <a class="topbar-nav" href="/blog/">Blog</a>
       <a class="topbar-nav" href="/about.html">About</a>
