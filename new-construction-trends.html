@@ -69,7 +69,7 @@ noindex: false
   .chart text { font-family:'JetBrains Mono',monospace; font-size:10.5px; fill:var(--cream-dim); }
   .legend { display:flex; gap:18px; flex-wrap:wrap; font-size:0.78rem; color:var(--cream-dim); margin-bottom:8px; }
   .sw { display:inline-block; width:10px; height:10px; border-radius:2px; margin-right:7px; vertical-align:-1px; }
-  .tip { position:absolute; pointer-events:none; background:#0d0c09f2; border:1px solid var(--line); border-radius:3px; padding:7px 10px; font-size:0.76rem; color:var(--cream); white-space:nowrap; z-index:5; box-shadow:0 6px 24px #0008; }
+  .tip { position:absolute; pointer-events:none; background:#0d0c09f2; border:1px solid var(--line); border-radius:3px; padding:7px 10px; font-size:0.76rem; color:var(--cream); white-space:normal; width:max-content; max-width:min(300px, 80vw); z-index:5; box-shadow:0 6px 24px #0008; }
   .tip .muted { color:var(--cream-dim); }
   .note { font-size:0.78rem; color:var(--cream-dim); margin-top:8px; max-width:80ch; }
   .events { margin-top:14px; padding-left:1.4em; font-size:0.84rem; color:var(--cream-dim); }
@@ -162,6 +162,18 @@ noindex: false
       <p class="note">Freddie Mac weekly survey via <a href="{{ T.ratesSource.url }}" target="_blank" rel="noopener">FRED</a>. Numbered lines mark the events above; they appear on every chart on this page so you can line up timing.</p>
     </div>
   </section>
+
+  {%- if T.hmi %}
+  <section class="section" id="sentiment">
+    <h2>Builder sentiment</h2>
+    <div class="explain">{{ N.sections.sentiment | markdownify }}</div>
+    <div class="chart-card">
+      <div class="legend"><span><i class="sw" style="background:var(--gold)"></i>National</span><span><i class="sw" style="background:var(--blue)"></i>South region (3-month average)</span><span><i class="sw" style="background:none;border-top:1px dashed var(--cream-dim);border-radius:0;height:0;vertical-align:3px"></i>50 = neutral</span></div>
+      <div class="chart" data-chart="sentiment" role="img" aria-label="NAHB/Wells Fargo builder sentiment index, national and South region, monthly since June 2026"></div>
+      <p class="note">The NAHB/Wells Fargo Housing Market Index surveys home builders each month about current sales, expected sales and buyer traffic. Above 50, more builders rate conditions as good than poor; below 50, more rate them poor. Latest release: {{ D.hmiMonth }}. Source: <a href="{{ T.hmi.source }}" target="_blank" rel="noopener">NAHB</a>.</p>
+    </div>
+  </section>
+  {%- endif %}
 
   <section class="section" id="prices">
     <div class="eyebrow">Local builders</div>
@@ -361,7 +373,7 @@ noindex: false
       base.forEach(function (p, i) { if (Math.abs(p[0] - tv) < Math.abs(base[best][0] - tv)) best = i; });
       var pt = base[best][0];
       hl.setAttribute('x1', x(pt)); hl.setAttribute('x2', x(pt)); hl.setAttribute('opacity', 0.6);
-      var lines = [fmtD(pt) + ', 2026'];
+      var lines = [o.tipDate ? o.tipDate(pt) : fmtD(pt) + ', 2026'];
       series.forEach(function (s) { var p = s.pts.find(function (q) { return q[0] === pt; }); if (p) lines.push((series.length > 1 ? s.name + ': ' : '') + o.fmt(p[1], true)); });
       events.forEach(function (e) { if (Math.abs(e.t - pt) < 3.5 * 864e5) lines.push({ s: e.n + '. ' + e.label, muted: true }); });
       showTip(tip, lines, x(pt), M.t, W);
@@ -405,6 +417,16 @@ noindex: false
   var D = T.daily.map(function (r) { r.t = day(r.d); return r; });
   var draw = {
     rates: function (b) { line(b, [{ name: 'Rate', color: C.gold, dots: true, pts: T.rates.map(function (r) { return [day(r.d), r.rate]; }) }], { nums: true, fmt: function (v, tip) { return v.toFixed(tip ? 2 : 1) + '%'; } }); },
+    // Monthly readings plotted mid-month so they line up with the daily charts' dates.
+    sentiment: function (b) {
+      if (!T.hmi) return;
+      var pts = function (arr) { return arr.map(function (p) { return [day(p.m + '-15'), p.v]; }); };
+      line(b, [
+        { name: 'National', color: C.gold, dots: true, pts: pts(T.hmi.national) },
+        { name: 'South', color: C.blue, dots: true, pts: pts(T.hmi.south) }
+      ], { ref: 50, fmt: function (v) { return String(Math.round(v)); },
+           tipDate: function (t) { var d = new Date(t); return MON[d.getUTCMonth()] + ' ' + d.getUTCFullYear(); } });
+    },
     price: function (b) { line(b, [{ name: 'Index', color: C.gold, pts: D.filter(function (r) { return r.priceIndex != null; }).map(function (r) { return [r.t, r.priceIndex]; }) }], { ref: 100, fmt: function (v, tip) { return tip ? v.toFixed(2) : v.toFixed(0); } }); },
     incentives: function (b) { line(b, [{ name: 'Avg incentive', color: C.gold, pts: D.filter(function (r) { return r.incentiveAvg != null; }).map(function (r) { return [r.t, r.incentiveAvg]; }) }], { zero: true, fmt: function (v, tip) { return tip ? usd(v) : '$' + Math.round(v / 1000) + 'K'; } }); },
     inventory: function (b) { line(b, [

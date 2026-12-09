@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T18:49:07.218Z",
+ "generated": "2026-12-09T21:39:13.651Z",
  "display": {
   "asOf": "Dec 9, 2026",
   "start": "Jun 15, 2026",
@@ -15,7 +15,14 @@
   "available": "40",
   "availableBase": "64",
   "availableChange": "-38%",
-  "liveFrom": "Aug 20, 2026"
+  "liveFrom": "Aug 20, 2026",
+  "hmiNow": "25",
+  "hmiMonth": "Nov 2026",
+  "hmiStart": "36",
+  "hmiChange": "-11 pts",
+  "hmiYearAgo": "38",
+  "hmiLowestSince": "Apr 2012",
+  "hmiSouth": "27"
  },
  "startDate": "2026-06-15",
  "liveFrom": "2026-08-20",
@@ -44,7 +51,14 @@
   "cutsTotal": 43,
   "raisesTotal": 28,
   "cutsLast2Weeks": 2,
-  "raisesLast2Weeks": 1
+  "raisesLast2Weeks": 1,
+  "hmiNow": 25,
+  "hmiMonth": "2026-11",
+  "hmiStart": 36,
+  "hmiChangePts": -11,
+  "hmiYearAgo": 38,
+  "hmiLowestSince": "2012-04",
+  "hmiSouthNow": 27
  },
  "daily": [
   {
@@ -1527,6 +1541,63 @@
    "rate": 7.21
   }
  ],
+ "hmi": {
+  "release": "2026-11",
+  "fetchedAt": "2026-12-09T21:38:09.860Z",
+  "source": "https://www.nahb.org/news-and-economics/housing-economics/indices/housing-market-index",
+  "national": [
+   {
+    "m": "2026-06",
+    "v": 36
+   },
+   {
+    "m": "2026-07",
+    "v": 34
+   },
+   {
+    "m": "2026-08",
+    "v": 35
+   },
+   {
+    "m": "2026-09",
+    "v": 32
+   },
+   {
+    "m": "2026-10",
+    "v": 29
+   },
+   {
+    "m": "2026-11",
+    "v": 25
+   }
+  ],
+  "south": [
+   {
+    "m": "2026-06",
+    "v": 34
+   },
+   {
+    "m": "2026-07",
+    "v": 33
+   },
+   {
+    "m": "2026-08",
+    "v": 32
+   },
+   {
+    "m": "2026-09",
+    "v": 31
+   },
+   {
+    "m": "2026-10",
+    "v": 30
+   },
+   {
+    "m": "2026-11",
+    "v": 27
+   }
+  ]
+ },
  "weekly": [
   {
    "week": "2026-06-15",
