@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T18:49:07.218Z",
+ "generated": "2026-12-09T18:57:57.171Z",
  "display": {
   "asOf": "Dec 9, 2026",
   "start": "Jun 15, 2026",
@@ -21,7 +21,7 @@
  "liveFrom": "2026-08-20",
  "ratesSource": {
   "url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
-  "note": "fetched"
+  "note": "kept from previous run (fetch failed)"
  },
  "headline": {
   "asOf": "2026-12-09",
