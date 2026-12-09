@@ -90,6 +90,9 @@ noindex: false
   .btn { display:inline-block; background:var(--gold); color:var(--ink); font-weight:600; padding:12px 20px; border-radius:3px; font-size:0.9rem; }
   .btn:hover { background:var(--gold-soft); color:var(--ink); }
   footer { border-top:1px solid var(--line); padding:40px 0 56px; margin-top:64px; }
+  .foot-firm { display:flex; align-items:center; gap:18px; }
+  .foot-photo { flex:none; width:64px; height:64px; border-radius:50%; object-fit:cover; border:2px solid var(--gold); }
+  .foot-name { font-size:0.84rem; color:var(--cream); margin-top:2px; }
   .foot-firm b { font-family:'Fraunces',serif; font-weight:600; }
   .foot-firm b span { color:var(--gold); }
   .foot-firm p { font-size:0.74rem; color:var(--cream-dim); max-width:72ch; margin-top:8px; line-height:1.7; }
@@ -277,8 +280,12 @@ noindex: false
 
 <footer>
   <div class="wrap foot-firm">
-    <b>SixOneFive <span>Real Estate Advisors</span></b>
-    <p>John Crowder, Realtor® and Affiliate Broker · (615) 200-0278 · White House, Tennessee · Equal Housing Opportunity. Builder information is taken from builders' public websites, believed accurate but not guaranteed; buyers should verify all details with the builder.</p>
+    <img class="foot-photo" src="/market_widget/Headshot.png" alt="John Crowder" width="64" height="64" loading="lazy">
+    <div>
+      <b>SixOneFive <span>Real Estate Advisors</span></b>
+      <div class="foot-name">John Crowder · Realtor® and Affiliate Broker</div>
+      <p>(615) 200-0278 · White House, Tennessee · Equal Housing Opportunity. Builder information is taken from builders' public websites, believed accurate but not guaranteed; buyers should verify all details with the builder.</p>
+    </div>
   </div>
 </footer>
 
