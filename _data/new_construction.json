@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T17:30:10.198Z",
+ "generated": "2026-12-10T17:42:32.789Z",
  "asOf": "2026-12-10",
  "asOfText": "Dec 10, 2026",
  "stats": {
@@ -3205,8 +3205,8 @@
    ],
    "plans": [
     {
-     "builderUrl": "https://www.davidsonhomes.com/states/tennessee/nashville-market-area/white-house/calista-farms/",
-     "builderUrlExact": false,
+     "builderUrl": "https://www.davidsonhomes.com/states/tennessee/nashville-market-area/white-house/calista-farms/floor-plans/nsh-the-asheville-c/",
+     "builderUrlExact": true,
      "name": "The Asheville C",
      "price": 336900,
      "priceText": "$336,900",
@@ -3217,8 +3217,8 @@
      "stories": null
     },
     {
-     "builderUrl": "https://www.davidsonhomes.com/states/tennessee/nashville-market-area/white-house/calista-farms/",
-     "builderUrlExact": false,
+     "builderUrl": "https://www.davidsonhomes.com/states/tennessee/nashville-market-area/white-house/calista-farms/floor-plans/nsh-the-franklin-c/",
+     "builderUrlExact": true,
      "name": "The Franklin C",
      "price": 344900,
      "priceText": "$344,900",
@@ -3229,8 +3229,8 @@
      "stories": null
     },
     {
-     "builderUrl": "https://www.davidsonhomes.com/states/tennessee/nashville-market-area/white-house/calista-farms/",
-     "builderUrlExact": false,
+     "builderUrl": "https://www.davidsonhomes.com/states/tennessee/nashville-market-area/white-house/calista-farms/floor-plans/the-gordon-a/",
+     "builderUrlExact": true,
      "name": "The Gordon A",
      "price": 364900,
      "priceText": "$364,900",
@@ -3241,8 +3241,8 @@
      "stories": null
     },
     {
-     "builderUrl": "https://www.davidsonhomes.com/states/tennessee/nashville-market-area/white-house/calista-farms/",
-     "builderUrlExact": false,
+     "builderUrl": "https://www.davidsonhomes.com/states/tennessee/nashville-market-area/white-house/calista-farms/floor-plans/the-logan-a/",
+     "builderUrlExact": true,
      "name": "The Logan A",
      "price": 376900,
      "priceText": "$376,900",
@@ -3253,8 +3253,8 @@
      "stories": null
     },
     {
-     "builderUrl": "https://www.davidsonhomes.com/states/tennessee/nashville-market-area/white-house/calista-farms/",
-     "builderUrlExact": false,
+     "builderUrl": "https://www.davidsonhomes.com/states/tennessee/nashville-market-area/white-house/calista-farms/floor-plans/nash-the-willow-c/",
+     "builderUrlExact": true,
      "name": "The Willow C",
      "price": 394900,
      "priceText": "$394,900",
@@ -3265,8 +3265,8 @@
      "stories": null
     },
     {
-     "builderUrl": "https://www.davidsonhomes.com/states/tennessee/nashville-market-area/white-house/calista-farms/",
-     "builderUrlExact": false,
+     "builderUrl": "https://www.davidsonhomes.com/states/tennessee/nashville-market-area/white-house/calista-farms/floor-plans/nash-the-ash-a/",
+     "builderUrlExact": true,
      "name": "The Ash A",
      "price": 396900,
      "priceText": "$396,900",
@@ -3277,8 +3277,8 @@
      "stories": null
     },
     {
-     "builderUrl": "https://www.davidsonhomes.com/states/tennessee/nashville-market-area/white-house/calista-farms/",
-     "builderUrlExact": false,
+     "builderUrl": "https://www.davidsonhomes.com/states/tennessee/nashville-market-area/white-house/calista-farms/floor-plans/the-ash-a-side-entry/",
+     "builderUrlExact": true,
      "name": "The Ash A Side-Entry",
      "price": 403900,
      "priceText": "$403,900",
@@ -3289,8 +3289,8 @@
      "stories": null
     },
     {
-     "builderUrl": "https://www.davidsonhomes.com/states/tennessee/nashville-market-area/white-house/calista-farms/",
-     "builderUrlExact": false,
+     "builderUrl": "https://www.davidsonhomes.com/states/tennessee/nashville-market-area/white-house/calista-farms/floor-plans/the-henry-a/",
+     "builderUrlExact": true,
      "name": "The Henry A",
      "price": 406900,
      "priceText": "$406,900",
@@ -3301,8 +3301,8 @@
      "stories": null
     },
     {
-     "builderUrl": "https://www.davidsonhomes.com/states/tennessee/nashville-market-area/white-house/calista-farms/",
-     "builderUrlExact": false,
+     "builderUrl": "https://www.davidsonhomes.com/states/tennessee/nashville-market-area/white-house/calista-farms/floor-plans/the-willow-a-side-entry/",
+     "builderUrlExact": true,
      "name": "The Willow A Side-Entry",
      "price": 417900,
      "priceText": "$417,900",
@@ -3313,8 +3313,8 @@
      "stories": null
     },
     {
-     "builderUrl": "https://www.davidsonhomes.com/states/tennessee/nashville-market-area/white-house/calista-farms/",
-     "builderUrlExact": false,
+     "builderUrl": "https://www.davidsonhomes.com/states/tennessee/nashville-market-area/white-house/calista-farms/floor-plans/the-ridgeport/",
+     "builderUrlExact": true,
      "name": "The Ridgeport",
      "price": 421900,
      "priceText": "$421,900",
@@ -3325,8 +3325,8 @@
      "stories": null
     },
     {
-     "builderUrl": "https://www.davidsonhomes.com/states/tennessee/nashville-market-area/white-house/calista-farms/",
-     "builderUrlExact": false,
+     "builderUrl": "https://www.davidsonhomes.com/states/tennessee/nashville-market-area/white-house/calista-farms/floor-plans/the-ridgeport-b-side-entry/",
+     "builderUrlExact": true,
      "name": "The Ridgeport B Side-Entry",
      "price": 440900,
      "priceText": "$440,900",
@@ -3523,7 +3523,7 @@
      "firstPriceText": "$457,569",
      "cutTotal": 25120,
      "cutTotalText": "$25,120",
-     "builderUrl": "https://www.goodallhomes.com/homes/176-yuma-lane-white-house-tn-by-goodall-homes",
+     "builderUrl": "https://www.goodallhomes.com/homes/nashville-area/white-house-tn/dorris-farm-at-willow-springs/176-yuma-lane",
      "builderUrlExact": true,
      "lastChangeText": "Raised $3,270 on Nov 19, 2026"
     },
@@ -3551,7 +3551,7 @@
      "firstPriceText": "$440,476",
      "cutTotal": null,
      "cutTotalText": null,
-     "builderUrl": "https://www.goodallhomes.com/homes/441-charlie-place-white-house-tn-by-goodall-homes",
+     "builderUrl": "https://www.goodallhomes.com/homes/nashville-area/white-house-tn/dorris-farm-at-willow-springs/441-charlie-place",
      "builderUrlExact": true,
      "lastChangeText": null
     },
@@ -3579,7 +3579,7 @@
      "firstPriceText": "$473,719",
      "cutTotal": 25000,
      "cutTotalText": "$25,000",
-     "builderUrl": "https://www.goodallhomes.com/homes/153-yuma-ln-white-house-tn",
+     "builderUrl": "https://www.goodallhomes.com/homes/nashville-area/white-house-tn/dorris-farm-at-willow-springs/153-yuma-ln",
      "builderUrlExact": true,
      "lastChangeText": "Raised $1,195 on Nov 19, 2026"
     },
@@ -3607,7 +3607,7 @@
      "firstPriceText": "$488,069",
      "cutTotal": 40000,
      "cutTotalText": "$40,000",
-     "builderUrl": "https://www.goodallhomes.com/homes/141-yuma-ln-white-house-tn",
+     "builderUrl": "https://www.goodallhomes.com/homes/nashville-area/white-house-tn/dorris-farm-at-willow-springs/141-yuma-ln",
      "builderUrlExact": true,
      "lastChangeText": "Raised $3,200 on Dec 5, 2026"
     },
@@ -3635,7 +3635,7 @@
      "firstPriceText": "$476,908",
      "cutTotal": 25000,
      "cutTotalText": "$25,000",
-     "builderUrl": "https://www.goodallhomes.com/homes/509-charlie-place-white-house-tn-by-goodall-homes",
+     "builderUrl": "https://www.goodallhomes.com/homes/nashville-area/white-house-tn/dorris-farm-at-willow-springs/509-charlie-place",
      "builderUrlExact": true,
      "lastChangeText": "Raised $1,295 on Nov 19, 2026"
     },
@@ -3663,7 +3663,7 @@
      "firstPriceText": "$457,286",
      "cutTotal": 10000,
      "cutTotalText": "$10,000",
-     "builderUrl": "https://www.goodallhomes.com/homes/145-yuma-ln-white-house-tn",
+     "builderUrl": "https://www.goodallhomes.com/homes/nashville-area/white-house-tn/dorris-farm-at-willow-springs/145-yuma-ln",
      "builderUrlExact": true,
      "lastChangeText": "Raised $10,000 on Dec 5, 2026"
     },
@@ -3691,7 +3691,7 @@
      "firstPriceText": "$497,999",
      "cutTotal": 25120,
      "cutTotalText": "$25,120",
-     "builderUrl": "https://www.goodallhomes.com/homes/161-yuma-lane-white-house-tn-by-goodall-homes",
+     "builderUrl": "https://www.goodallhomes.com/homes/nashville-area/white-house-tn/dorris-farm-at-willow-springs/161-yuma-lane",
      "builderUrlExact": true,
      "lastChangeText": "Raised $795 on Nov 19, 2026"
     },
@@ -3719,7 +3719,7 @@
      "firstPriceText": "$495,602",
      "cutTotal": 21632,
      "cutTotalText": "$21,632",
-     "builderUrl": "https://www.goodallhomes.com/homes/184-yuma-ln-white-house-tn",
+     "builderUrl": "https://www.goodallhomes.com/homes/nashville-area/white-house-tn/dorris-farm-at-willow-springs/184-yuma-ln",
      "builderUrlExact": true,
      "lastChangeText": "Cut $21,632 on Nov 19, 2026"
     },
@@ -3747,7 +3747,7 @@
      "firstPriceText": "$475,465",
      "cutTotal": null,
      "cutTotalText": null,
-     "builderUrl": "https://www.goodallhomes.com/homes/221-hampshire-way-white-house-tn-by-goodall-homes",
+     "builderUrl": "https://www.goodallhomes.com/homes/nashville-area/white-house-tn/dorris-farm-at-willow-springs/221-hampshire-way",
      "builderUrlExact": true,
      "lastChangeText": null
     },
@@ -3775,7 +3775,7 @@
      "firstPriceText": "$484,567",
      "cutTotal": null,
      "cutTotalText": null,
-     "builderUrl": "https://www.goodallhomes.com/homes/225-hampshire-way-white-house-tn-by-goodall-homes",
+     "builderUrl": "https://www.goodallhomes.com/homes/nashville-area/white-house-tn/dorris-farm-at-willow-springs/225-hampshire-way",
      "builderUrlExact": true,
      "lastChangeText": "Raised $58 on Nov 19, 2026"
     },
@@ -3803,7 +3803,7 @@
      "firstPriceText": "$510,159",
      "cutTotal": 11000,
      "cutTotalText": "$11,000",
-     "builderUrl": "https://www.goodallhomes.com/homes/233-hampshire-way-white-house-tn-by-goodall-homes",
+     "builderUrl": "https://www.goodallhomes.com/homes/nashville-area/white-house-tn/dorris-farm-at-willow-springs/233-hampshire-way",
      "builderUrlExact": true,
      "lastChangeText": "Cut $11,000 on Dec 5, 2026"
     },
@@ -3831,15 +3831,15 @@
      "firstPriceText": "$493,201",
      "cutTotal": null,
      "cutTotalText": null,
-     "builderUrl": "https://www.goodallhomes.com/homes/232-hampshire-way-white-house-tn-by-goodall-homes",
+     "builderUrl": "https://www.goodallhomes.com/homes/nashville-area/white-house-tn/dorris-farm-at-willow-springs/232-hampshire-way",
      "builderUrlExact": true,
      "lastChangeText": "Raised $6,494 on Nov 19, 2026"
     }
    ],
    "plans": [
     {
-     "builderUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/dorris-farm-at-willow-springs-by-goodall-homes",
-     "builderUrlExact": false,
+     "builderUrl": "https://www.goodallhomes.com/plan/the-winston",
+     "builderUrlExact": true,
      "name": "The Winston",
      "price": null,
      "priceText": "—",
@@ -3850,8 +3850,8 @@
      "stories": 2
     },
     {
-     "builderUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/dorris-farm-at-willow-springs-by-goodall-homes",
-     "builderUrlExact": false,
+     "builderUrl": "https://www.goodallhomes.com/plan/the-alpine",
+     "builderUrlExact": true,
      "name": "The Alpine",
      "price": null,
      "priceText": "—",
@@ -3862,8 +3862,8 @@
      "stories": 1
     },
     {
-     "builderUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/dorris-farm-at-willow-springs-by-goodall-homes",
-     "builderUrlExact": false,
+     "builderUrl": "https://www.goodallhomes.com/plan/the-aspen",
+     "builderUrlExact": true,
      "name": "The Aspen",
      "price": null,
      "priceText": "—",
@@ -3874,8 +3874,8 @@
      "stories": 1
     },
     {
-     "builderUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/dorris-farm-at-willow-springs-by-goodall-homes",
-     "builderUrlExact": false,
+     "builderUrl": "https://www.goodallhomes.com/plan/the-aurora",
+     "builderUrlExact": true,
      "name": "The Aurora",
      "price": null,
      "priceText": "—",
@@ -3886,8 +3886,8 @@
      "stories": 1
     },
     {
-     "builderUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/dorris-farm-at-willow-springs-by-goodall-homes",
-     "builderUrlExact": false,
+     "builderUrl": "https://www.goodallhomes.com/plan/the-briar",
+     "builderUrlExact": true,
      "name": "The Briar",
      "price": null,
      "priceText": "—",
@@ -3898,8 +3898,8 @@
      "stories": 2
     },
     {
-     "builderUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/dorris-farm-at-willow-springs-by-goodall-homes",
-     "builderUrlExact": false,
+     "builderUrl": "https://www.goodallhomes.com/plan/the-brooke",
+     "builderUrlExact": true,
      "name": "The Brooke",
      "price": null,
      "priceText": "—",
@@ -3910,8 +3910,8 @@
      "stories": 2
     },
     {
-     "builderUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/dorris-farm-at-willow-springs-by-goodall-homes",
-     "builderUrlExact": false,
+     "builderUrl": "https://www.goodallhomes.com/plan/the-canyon",
+     "builderUrlExact": true,
      "name": "The Canyon",
      "price": null,
      "priceText": "—",
@@ -3922,8 +3922,8 @@
      "stories": 2
     },
     {
-     "builderUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/dorris-farm-at-willow-springs-by-goodall-homes",
-     "builderUrlExact": false,
+     "builderUrl": "https://www.goodallhomes.com/plan/the-cascade",
+     "builderUrlExact": true,
      "name": "The Cascade",
      "price": null,
      "priceText": "—",
@@ -3934,8 +3934,8 @@
      "stories": 2
     },
     {
-     "builderUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/dorris-farm-at-willow-springs-by-goodall-homes",
-     "builderUrlExact": false,
+     "builderUrl": "https://www.goodallhomes.com/plan/the-cove",
+     "builderUrlExact": true,
      "name": "The Cove",
      "price": null,
      "priceText": "—",
@@ -4575,7 +4575,7 @@
      "firstPriceText": "$424,914",
      "cutTotal": null,
      "cutTotalText": null,
-     "builderUrl": "https://www.goodallhomes.com/homes/3011-ventura-ave-white-house-tn-by-goodall-homes",
+     "builderUrl": "https://www.goodallhomes.com/homes/nashville-area/white-house-tn/moss-farm/3011-ventura-ave",
      "builderUrlExact": true,
      "lastChangeText": null
     },
@@ -4603,7 +4603,7 @@
      "firstPriceText": "$451,242",
      "cutTotal": 25000,
      "cutTotalText": "$25,000",
-     "builderUrl": "https://www.goodallhomes.com/homes/2163-layla-lane-white-house-tn-by-goodall-homes",
+     "builderUrl": "https://www.goodallhomes.com/homes/nashville-area/white-house-tn/moss-farm/2163-layla-lane",
      "builderUrlExact": true,
      "lastChangeText": "Cut $10,000 on Nov 20, 2026"
     },
@@ -4631,7 +4631,7 @@
      "firstPriceText": "$489,594",
      "cutTotal": 52000,
      "cutTotalText": "$52,000",
-     "builderUrl": "https://www.goodallhomes.com/homes/2213-layla-lane-white-house-tn-by-goodall-homes",
+     "builderUrl": "https://www.goodallhomes.com/homes/nashville-area/white-house-tn/moss-farm/2213-layla-lane",
      "builderUrlExact": true,
      "lastChangeText": "Cut $2,000 on Nov 20, 2026"
     },
@@ -4659,7 +4659,7 @@
      "firstPriceText": "$459,647",
      "cutTotal": 22000,
      "cutTotalText": "$22,000",
-     "builderUrl": "https://www.goodallhomes.com/homes/2098-layla-ln-white-house-tn",
+     "builderUrl": "https://www.goodallhomes.com/homes/nashville-area/white-house-tn/moss-farm/2098-layla-ln",
      "builderUrlExact": true,
      "lastChangeText": "Cut $7,000 on Nov 20, 2026"
     },
@@ -4687,7 +4687,7 @@
      "firstPriceText": "$481,370",
      "cutTotal": 12000,
      "cutTotalText": "$12,000",
-     "builderUrl": "https://www.goodallhomes.com/homes/2076-layla-ln-white-house-tn",
+     "builderUrl": "https://www.goodallhomes.com/homes/nashville-area/white-house-tn/moss-farm/2076-layla-ln",
      "builderUrlExact": true,
      "lastChangeText": "Cut $12,000 on Dec 5, 2026"
     },
@@ -4715,15 +4715,15 @@
      "firstPriceText": "$514,288",
      "cutTotal": 19000,
      "cutTotalText": "$19,000",
-     "builderUrl": "https://www.goodallhomes.com/homes/2088-layla-ln-white-house-tn",
+     "builderUrl": "https://www.goodallhomes.com/homes/nashville-area/white-house-tn/moss-farm/2088-layla-ln",
      "builderUrlExact": true,
      "lastChangeText": "Cut $19,000 on Dec 5, 2026"
     }
    ],
    "plans": [
     {
-     "builderUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/moss-farm-by-goodall-homes",
-     "builderUrlExact": false,
+     "builderUrl": "https://www.goodallhomes.com/plan/the-heartland",
+     "builderUrlExact": true,
      "name": "The Heartland",
      "price": null,
      "priceText": "—",
@@ -4734,8 +4734,8 @@
      "stories": 1
     },
     {
-     "builderUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/moss-farm-by-goodall-homes",
-     "builderUrlExact": false,
+     "builderUrl": "https://www.goodallhomes.com/plan/the-colburn",
+     "builderUrlExact": true,
      "name": "The Colburn",
      "price": null,
      "priceText": "—",
@@ -4746,8 +4746,8 @@
      "stories": 2
     },
     {
-     "builderUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/moss-farm-by-goodall-homes",
-     "builderUrlExact": false,
+     "builderUrl": "https://www.goodallhomes.com/plan/the-stanford",
+     "builderUrlExact": true,
      "name": "The Stanford",
      "price": null,
      "priceText": "—",
@@ -4758,8 +4758,8 @@
      "stories": 2
     },
     {
-     "builderUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/moss-farm-by-goodall-homes",
-     "builderUrlExact": false,
+     "builderUrl": "https://www.goodallhomes.com/plan/the-winston",
+     "builderUrlExact": true,
      "name": "The Winston",
      "price": null,
      "priceText": "—",
@@ -4770,8 +4770,8 @@
      "stories": 2
     },
     {
-     "builderUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/moss-farm-by-goodall-homes",
-     "builderUrlExact": false,
+     "builderUrl": "https://www.goodallhomes.com/plan/the-alpine",
+     "builderUrlExact": true,
      "name": "The Alpine",
      "price": null,
      "priceText": "—",
@@ -4782,8 +4782,8 @@
      "stories": 1
     },
     {
-     "builderUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/moss-farm-by-goodall-homes",
-     "builderUrlExact": false,
+     "builderUrl": "https://www.goodallhomes.com/plan/the-aspen",
+     "builderUrlExact": true,
      "name": "The Aspen",
      "price": null,
      "priceText": "—",
@@ -4794,8 +4794,8 @@
      "stories": 1
     },
     {
-     "builderUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/moss-farm-by-goodall-homes",
-     "builderUrlExact": false,
+     "builderUrl": "https://www.goodallhomes.com/plan/the-aurora",
+     "builderUrlExact": true,
      "name": "The Aurora",
      "price": null,
      "priceText": "—",
@@ -4806,8 +4806,8 @@
      "stories": 1
     },
     {
-     "builderUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/moss-farm-by-goodall-homes",
-     "builderUrlExact": false,
+     "builderUrl": "https://www.goodallhomes.com/plan/the-briar",
+     "builderUrlExact": true,
      "name": "The Briar",
      "price": null,
      "priceText": "—",
@@ -4818,8 +4818,8 @@
      "stories": 2
     },
     {
-     "builderUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/moss-farm-by-goodall-homes",
-     "builderUrlExact": false,
+     "builderUrl": "https://www.goodallhomes.com/plan/the-brooke",
+     "builderUrlExact": true,
      "name": "The Brooke",
      "price": null,
      "priceText": "—",
@@ -4830,8 +4830,8 @@
      "stories": 2
     },
     {
-     "builderUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/moss-farm-by-goodall-homes",
-     "builderUrlExact": false,
+     "builderUrl": "https://www.goodallhomes.com/plan/the-canyon",
+     "builderUrlExact": true,
      "name": "The Canyon",
      "price": null,
      "priceText": "—",
@@ -4842,8 +4842,8 @@
      "stories": 2
     },
     {
-     "builderUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/moss-farm-by-goodall-homes",
-     "builderUrlExact": false,
+     "builderUrl": "https://www.goodallhomes.com/plan/the-cascade",
+     "builderUrlExact": true,
      "name": "The Cascade",
      "price": null,
      "priceText": "—",
@@ -4854,8 +4854,8 @@
      "stories": 2
     },
     {
-     "builderUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/moss-farm-by-goodall-homes",
-     "builderUrlExact": false,
+     "builderUrl": "https://www.goodallhomes.com/plan/the-cove",
+     "builderUrlExact": true,
      "name": "The Cove",
      "price": null,
      "priceText": "—",
@@ -4866,8 +4866,8 @@
      "stories": 2
     },
     {
-     "builderUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/moss-farm-by-goodall-homes",
-     "builderUrlExact": false,
+     "builderUrl": "https://www.goodallhomes.com/plan/the-delta",
+     "builderUrlExact": true,
      "name": "The Delta",
      "price": null,
      "priceText": "—",
@@ -4878,8 +4878,8 @@
      "stories": 2
     },
     {
-     "builderUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/moss-farm-by-goodall-homes",
-     "builderUrlExact": false,
+     "builderUrl": "https://www.goodallhomes.com/plan/the-denali",
+     "builderUrlExact": true,
      "name": "The Denali",
      "price": null,
      "priceText": "—",
@@ -5657,7 +5657,7 @@
    "firstPriceText": "$424,914",
    "cutTotal": null,
    "cutTotalText": null,
-   "builderUrl": "https://www.goodallhomes.com/homes/3011-ventura-ave-white-house-tn-by-goodall-homes",
+   "builderUrl": "https://www.goodallhomes.com/homes/nashville-area/white-house-tn/moss-farm/3011-ventura-ave",
    "builderUrlExact": true,
    "lastChangeText": null,
    "community": "Moss Farm",
@@ -5690,7 +5690,7 @@
    "firstPriceText": "$451,242",
    "cutTotal": 25000,
    "cutTotalText": "$25,000",
-   "builderUrl": "https://www.goodallhomes.com/homes/2163-layla-lane-white-house-tn-by-goodall-homes",
+   "builderUrl": "https://www.goodallhomes.com/homes/nashville-area/white-house-tn/moss-farm/2163-layla-lane",
    "builderUrlExact": true,
    "lastChangeText": "Cut $10,000 on Nov 20, 2026",
    "community": "Moss Farm",
@@ -5756,7 +5756,7 @@
    "firstPriceText": "$457,569",
    "cutTotal": 25120,
    "cutTotalText": "$25,120",
-   "builderUrl": "https://www.goodallhomes.com/homes/176-yuma-lane-white-house-tn-by-goodall-homes",
+   "builderUrl": "https://www.goodallhomes.com/homes/nashville-area/white-house-tn/dorris-farm-at-willow-springs/176-yuma-lane",
    "builderUrlExact": true,
    "lastChangeText": "Raised $3,270 on Nov 19, 2026",
    "community": "Dorris Farm at Willow Springs",
@@ -5789,7 +5789,7 @@
    "firstPriceText": "$489,594",
    "cutTotal": 52000,
    "cutTotalText": "$52,000",
-   "builderUrl": "https://www.goodallhomes.com/homes/2213-layla-lane-white-house-tn-by-goodall-homes",
+   "builderUrl": "https://www.goodallhomes.com/homes/nashville-area/white-house-tn/moss-farm/2213-layla-lane",
    "builderUrlExact": true,
    "lastChangeText": "Cut $2,000 on Nov 20, 2026",
    "community": "Moss Farm",
@@ -5822,7 +5822,7 @@
    "firstPriceText": "$459,647",
    "cutTotal": 22000,
    "cutTotalText": "$22,000",
-   "builderUrl": "https://www.goodallhomes.com/homes/2098-layla-ln-white-house-tn",
+   "builderUrl": "https://www.goodallhomes.com/homes/nashville-area/white-house-tn/moss-farm/2098-layla-ln",
    "builderUrlExact": true,
    "lastChangeText": "Cut $7,000 on Nov 20, 2026",
    "community": "Moss Farm",
@@ -5855,7 +5855,7 @@
    "firstPriceText": "$440,476",
    "cutTotal": null,
    "cutTotalText": null,
-   "builderUrl": "https://www.goodallhomes.com/homes/441-charlie-place-white-house-tn-by-goodall-homes",
+   "builderUrl": "https://www.goodallhomes.com/homes/nashville-area/white-house-tn/dorris-farm-at-willow-springs/441-charlie-place",
    "builderUrlExact": true,
    "lastChangeText": null,
    "community": "Dorris Farm at Willow Springs",
@@ -5888,7 +5888,7 @@
    "firstPriceText": "$473,719",
    "cutTotal": 25000,
    "cutTotalText": "$25,000",
-   "builderUrl": "https://www.goodallhomes.com/homes/153-yuma-ln-white-house-tn",
+   "builderUrl": "https://www.goodallhomes.com/homes/nashville-area/white-house-tn/dorris-farm-at-willow-springs/153-yuma-ln",
    "builderUrlExact": true,
    "lastChangeText": "Raised $1,195 on Nov 19, 2026",
    "community": "Dorris Farm at Willow Springs",
@@ -5921,7 +5921,7 @@
    "firstPriceText": "$488,069",
    "cutTotal": 40000,
    "cutTotalText": "$40,000",
-   "builderUrl": "https://www.goodallhomes.com/homes/141-yuma-ln-white-house-tn",
+   "builderUrl": "https://www.goodallhomes.com/homes/nashville-area/white-house-tn/dorris-farm-at-willow-springs/141-yuma-ln",
    "builderUrlExact": true,
    "lastChangeText": "Raised $3,200 on Dec 5, 2026",
    "community": "Dorris Farm at Willow Springs",
@@ -5954,7 +5954,7 @@
    "firstPriceText": "$457,286",
    "cutTotal": 10000,
    "cutTotalText": "$10,000",
-   "builderUrl": "https://www.goodallhomes.com/homes/145-yuma-ln-white-house-tn",
+   "builderUrl": "https://www.goodallhomes.com/homes/nashville-area/white-house-tn/dorris-farm-at-willow-springs/145-yuma-ln",
    "builderUrlExact": true,
    "lastChangeText": "Raised $10,000 on Dec 5, 2026",
    "community": "Dorris Farm at Willow Springs",
@@ -6020,7 +6020,7 @@
    "firstPriceText": "$481,370",
    "cutTotal": 12000,
    "cutTotalText": "$12,000",
-   "builderUrl": "https://www.goodallhomes.com/homes/2076-layla-ln-white-house-tn",
+   "builderUrl": "https://www.goodallhomes.com/homes/nashville-area/white-house-tn/moss-farm/2076-layla-ln",
    "builderUrlExact": true,
    "lastChangeText": "Cut $12,000 on Dec 5, 2026",
    "community": "Moss Farm",
@@ -6053,7 +6053,7 @@
    "firstPriceText": "$497,999",
    "cutTotal": 25120,
    "cutTotalText": "$25,120",
-   "builderUrl": "https://www.goodallhomes.com/homes/161-yuma-lane-white-house-tn-by-goodall-homes",
+   "builderUrl": "https://www.goodallhomes.com/homes/nashville-area/white-house-tn/dorris-farm-at-willow-springs/161-yuma-lane",
    "builderUrlExact": true,
    "lastChangeText": "Raised $795 on Nov 19, 2026",
    "community": "Dorris Farm at Willow Springs",
@@ -6086,7 +6086,7 @@
    "firstPriceText": "$475,465",
    "cutTotal": null,
    "cutTotalText": null,
-   "builderUrl": "https://www.goodallhomes.com/homes/221-hampshire-way-white-house-tn-by-goodall-homes",
+   "builderUrl": "https://www.goodallhomes.com/homes/nashville-area/white-house-tn/dorris-farm-at-willow-springs/221-hampshire-way",
    "builderUrlExact": true,
    "lastChangeText": null,
    "community": "Dorris Farm at Willow Springs",
@@ -6119,7 +6119,7 @@
    "firstPriceText": "$484,567",
    "cutTotal": null,
    "cutTotalText": null,
-   "builderUrl": "https://www.goodallhomes.com/homes/225-hampshire-way-white-house-tn-by-goodall-homes",
+   "builderUrl": "https://www.goodallhomes.com/homes/nashville-area/white-house-tn/dorris-farm-at-willow-springs/225-hampshire-way",
    "builderUrlExact": true,
    "lastChangeText": "Raised $58 on Nov 19, 2026",
    "community": "Dorris Farm at Willow Springs",
@@ -6185,7 +6185,7 @@
    "firstPriceText": "$510,159",
    "cutTotal": 11000,
    "cutTotalText": "$11,000",
-   "builderUrl": "https://www.goodallhomes.com/homes/233-hampshire-way-white-house-tn-by-goodall-homes",
+   "builderUrl": "https://www.goodallhomes.com/homes/nashville-area/white-house-tn/dorris-farm-at-willow-springs/233-hampshire-way",
    "builderUrlExact": true,
    "lastChangeText": "Cut $11,000 on Dec 5, 2026",
    "community": "Dorris Farm at Willow Springs",
@@ -6218,7 +6218,7 @@
    "firstPriceText": "$493,201",
    "cutTotal": null,
    "cutTotalText": null,
-   "builderUrl": "https://www.goodallhomes.com/homes/232-hampshire-way-white-house-tn-by-goodall-homes",
+   "builderUrl": "https://www.goodallhomes.com/homes/nashville-area/white-house-tn/dorris-farm-at-willow-springs/232-hampshire-way",
    "builderUrlExact": true,
    "lastChangeText": "Raised $6,494 on Nov 19, 2026",
    "community": "Dorris Farm at Willow Springs",
@@ -6251,7 +6251,7 @@
    "firstPriceText": "$514,288",
    "cutTotal": 19000,
    "cutTotalText": "$19,000",
-   "builderUrl": "https://www.goodallhomes.com/homes/2088-layla-ln-white-house-tn",
+   "builderUrl": "https://www.goodallhomes.com/homes/nashville-area/white-house-tn/moss-farm/2088-layla-ln",
    "builderUrlExact": true,
    "lastChangeText": "Cut $19,000 on Dec 5, 2026",
    "community": "Moss Farm",
@@ -6779,7 +6779,7 @@
    "firstPriceText": "$476,908",
    "cutTotal": 25000,
    "cutTotalText": "$25,000",
-   "builderUrl": "https://www.goodallhomes.com/homes/509-charlie-place-white-house-tn-by-goodall-homes",
+   "builderUrl": "https://www.goodallhomes.com/homes/nashville-area/white-house-tn/dorris-farm-at-willow-springs/509-charlie-place",
    "builderUrlExact": true,
    "lastChangeText": "Raised $1,295 on Nov 19, 2026",
    "community": "Dorris Farm at Willow Springs",
@@ -6845,7 +6845,7 @@
    "firstPriceText": "$495,602",
    "cutTotal": 21632,
    "cutTotalText": "$21,632",
-   "builderUrl": "https://www.goodallhomes.com/homes/184-yuma-ln-white-house-tn",
+   "builderUrl": "https://www.goodallhomes.com/homes/nashville-area/white-house-tn/dorris-farm-at-willow-springs/184-yuma-ln",
    "builderUrlExact": true,
    "lastChangeText": "Cut $21,632 on Nov 19, 2026",
    "community": "Dorris Farm at Willow Springs",
