@@ -1,0 +1,20 @@
+{%- comment -%} One community as a card. Usage: {% include nc/community-card.html c=community %} {%- endcomment -%}
+{%- assign cc = include.c -%}
+<a class="card" href="/new-construction/{{ cc.slug }}/">
+  <div class="card-top"><span>{{ cc.city }}</span>
+    {%- if cc.listed == false %}<span class="tag dim">No longer listed</span>
+    {%- elsif cc.incentiveText %}<span class="tag gold">Incentive up to {{ cc.incentiveText }}</span>
+    {%- elsif cc.status and cc.status != "Active" %}<span class="tag">{{ cc.status }}</span>{% endif %}</div>
+  <h3>{{ cc.name }}</h3>
+  <div class="by">{{ cc.builder }}</div>
+  <div class="price">{% if cc.priceFromText %}From {{ cc.priceFromText }}{% elsif cc.listed %}Price not posted{% elsif cc.lastPriceText %}Was from {{ cc.lastPriceText }}{% endif %}</div>
+  <div class="meta">
+    {%- if cc.listed %}
+    <span><b>{{ cc.homes.size }}</b> quick move-in</span>
+    {%- if cc.readyNow > 0 %}<span><b>{{ cc.readyNow }}</b> ready now</span>{% endif %}
+    {%- if cc.sqftText %}<span>{{ cc.sqftText }} sq ft</span>{% endif %}
+    {%- else %}
+    <span>Last seen {{ cc.lastSeenText }}</span>
+    {%- endif %}
+  </div>
+</a>

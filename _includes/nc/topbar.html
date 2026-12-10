@@ -1,0 +1,26 @@
+{%- comment -%}
+  Site header + New Construction section tabs. Usage: {% include nc/topbar.html tab="hub" %}
+  tab = hub | quick | communities | builders | trends
+{%- endcomment -%}
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="topbar-logo" href="/"><img src="https://i.imgur.com/Mue4Nnr.png" alt="615 Realty Guy"></a>
+    <nav class="topbar-right" aria-label="Site">
+      <a class="topbar-nav" href="/">Home</a>
+      <a class="topbar-nav" href="/market_widget/">Market Stats</a>
+      <a class="topbar-nav on" href="/new-construction/" aria-current="true">New Construction</a>
+      <a class="topbar-nav" href="/listings/">Listings</a>
+      <a class="topbar-nav" href="/blog/">Blog</a>
+      <a class="topbar-nav" href="/about.html">About</a>
+    </nav>
+  </div>
+  <nav class="nc-tabs" aria-label="New construction">
+    <div class="wrap nc-tabs-inner">
+      <a class="nc-tab{% if include.tab == 'hub' %} on{% endif %}" href="/new-construction/"{% if include.tab == 'hub' %} aria-current="page"{% endif %}>Overview</a>
+      <a class="nc-tab{% if include.tab == 'quick' %} on{% endif %}" href="/new-construction/quick-move-in/"{% if include.tab == 'quick' %} aria-current="page"{% endif %}>Quick Move-In Homes</a>
+      <a class="nc-tab{% if include.tab == 'communities' %} on{% endif %}" href="/new-construction/communities/"{% if include.tab == 'communities' %} aria-current="page"{% endif %}>Communities</a>
+      <a class="nc-tab{% if include.tab == 'builders' %} on{% endif %}" href="/new-construction/builders/"{% if include.tab == 'builders' %} aria-current="page"{% endif %}>Builders</a>
+      <a class="nc-tab{% if include.tab == 'trends' %} on{% endif %}" href="/new-construction-trends/"{% if include.tab == 'trends' %} aria-current="page"{% endif %}>Market Trends</a>
+    </div>
+  </nav>
+</header>

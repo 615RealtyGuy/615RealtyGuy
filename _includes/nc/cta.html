@@ -1,0 +1,10 @@
+{%- comment -%} Buyer-representation callout. Optional: {% include nc/cta.html about="Winston Place" %} {%- endcomment -%}
+{%- if include.about -%}
+  {%- assign cta_subject = "New construction question: " | append: include.about -%}
+{%- else -%}
+  {%- assign cta_subject = "New construction question" -%}
+{%- endif -%}
+<div class="callout">
+  <p><b>Buying new{% if include.about %} at {{ include.about }}{% endif %}?</b> The builder's on-site sales team works for the builder. I can work for you on price, incentives and the contract. Call <a href="tel:6154911638">(615) 491-1638</a>.</p>
+  <a class="btn" href="mailto:615realtyguy@gmail.com?subject={{ cta_subject | uri_escape }}">Ask me about {{ include.about | default: "a community" }}</a>
+</div>
