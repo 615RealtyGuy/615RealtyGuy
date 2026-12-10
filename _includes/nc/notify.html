@@ -13,7 +13,7 @@
 <section class="notify" id="notify">
   {%- if nc_c %}
   <h2>Get pricing for {{ nc_c.name }} first</h2>
-  <p class="sub">{{ nc_c.builder }} hasn't released prices here yet. Builders often offer their best pricing and lot choice to the people already on their list. Leave your email and I'll send you the prices, plans and any incentives the day {{ nc_c.builder }} posts them.</p>
+  <p class="sub">{{ nc_c.builder }} hasn't released prices here yet. Builders often offer their best pricing and lot choice to the people already on their list. Leave your name, email and phone and I'll send you the prices, plans and any incentives the day {{ nc_c.builder }} posts them.</p>
   {%- else %}
   <h2>Hear about new communities first</h2>
   <p class="sub">Get an email when a builder lists a new community or releases pricing for a coming-soon one north of Nashville. A few emails a month at most.</p>
@@ -34,14 +34,14 @@
     <input type="hidden" name="page" value="https://615realtyguy.com{{ page.url }}">
     <label>Name<input name="name" type="text" autocomplete="name" required></label>
     <label>Email<input name="email" type="email" autocomplete="email" required></label>
-    <label>Phone<input name="phone" type="tel" autocomplete="tel" placeholder="Optional"></label>
+    <label>Phone<input name="phone" type="tel" autocomplete="tel" inputmode="tel" required></label>
     {%- unless nc_c %}
     <label>Cities you're watching<input name="cities" type="text" placeholder="Optional, e.g. Gallatin"></label>
     {%- endunless %}
     <button class="btn" type="submit">{% if nc_c %}Send me the pricing{% else %}Send me alerts{% endif %}</button>
     <p class="form-msg" role="status"></p>
   </form>
-  <p class="note">I'm John Crowder, a Realtor with SixOneFive Real Estate Advisors, not the builder. I'll only use your email for these alerts and to answer your questions.</p>
+  <p class="note">I'm John Crowder, a Realtor with SixOneFive Real Estate Advisors, not the builder. I'll use your contact info only for these alerts and to follow up with you by call, text or email about the communities you're interested in.</p>
 </section>
 <script>
 (function () {
@@ -55,9 +55,12 @@
     if (form._honey.value || form.company.value) { e.preventDefault(); return; }
     if (Date.now() - armedAt < 3000) { e.preventDefault(); return; }
     var name = form.name.value.trim(), email = form.email.value.trim();
-    if (!name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    // US numbers: 10 digits, or 11 starting with 1. Formatting is up to the visitor.
+    var digits = form.phone.value.replace(/\D/g, '');
+    var phoneOk = digits.length === 10 || (digits.length === 11 && digits[0] === '1');
+    if (!name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || !phoneOk) {
       e.preventDefault();
-      msg.textContent = 'Please enter your name and a valid email.';
+      msg.textContent = 'Please enter your name, a valid email and a 10-digit phone number.';
       msg.className = 'form-msg err';
       return;
     }
