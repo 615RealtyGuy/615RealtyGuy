@@ -24,9 +24,9 @@ layout: null
     <a href="/new-construction/">New Construction</a><span>›</span><a href="/new-construction/builders/{{ c.builderSlug }}/">{{ c.builder }}</a><span>›</span>{{ c.name }}
   </nav>
   <div class="page-head">
-    <div class="eyebrow">{{ c.city }}, TN{% if c.county %} · {{ c.county }} County{% endif %}</div>
+    <div class="eyebrow">{{ c.city }}, TN{% if c.county %} · {{ c.county }} County{% endif %}{% if c.local %} <span class="tag local" title="Local builder">Local</span>{% endif %}</div>
     <h1>{{ c.name }}</h1>
-    <p class="dek">A {{ c.builder }} new-construction community in {{ c.city }}.{% if c.listed %}{% if c.priceFromText %} Homes are advertised from {{ c.priceFromText }}{% if c.priceToText and c.priceToText != c.priceFromText %} to {{ c.priceToText }}{% endif %}.{% endif %}{% if c.homes.size > 0 %} {{ c.homes.size }} quick move-in home{% if c.homes.size > 1 %}s are{% else %} is{% endif %} listed{% if c.readyNow > 0 %}, {{ c.readyNow }} ready now{% endif %}.{% endif %}{% endif %}</p>
+    <p class="dek">{% if c.local %}A new-construction community in {{ c.city }} by {{ c.builder }}, a local builder{% if b.hometown %} based in {{ b.hometown }}{% endif %}.{% else %}A {{ c.builder }} new-construction community in {{ c.city }}.{% endif %}{% if c.listed %}{% if c.priceFromText %} Homes are advertised from {{ c.priceFromText }}{% if c.priceToText and c.priceToText != c.priceFromText %} to {{ c.priceToText }}{% endif %}.{% endif %}{% if c.homes.size > 0 %} {{ c.homes.size }} quick move-in home{% if c.homes.size > 1 %}s are{% else %} is{% endif %} listed{% if c.readyNow > 0 %}, {{ c.readyNow }} ready now{% endif %}.{% endif %}{% endif %}</p>
     <p class="stamp">Tracked nightly since {{ c.trackedSinceText }} · updated {{ NC.asOfText }}</p>
   </div>
 

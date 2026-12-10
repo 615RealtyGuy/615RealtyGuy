@@ -47,6 +47,7 @@ description: "Every quick move-in and inventory home builders are advertising in
       </select>
     </label>
     <label class="check"><input type="checkbox" name="ready" value="1"> Ready now only</label>
+    {% assign localHomes = NC.homes | where: "local", true | size %}{% if localHomes > 0 %}<label class="check"><input type="checkbox" name="local" value="1"> Local builders only</label>{% endif %}
     <div class="count"><b data-count>{{ NC.stats.homes }}</b> homes shown</div>
   </form>
 
@@ -65,9 +66,9 @@ description: "Every quick move-in and inventory home builders are advertising in
       </tr></thead>
       <tbody>
         {%- for h in NC.homes %}
-        <tr data-row data-city="{{ h.city }}" data-builder="{{ h.builder }}" data-price="{{ h.price }}" data-sqft="{{ h.sqft }}" data-ppsf="{{ h.ppsf }}" data-ready="{% if h.ready %}1{% else %}0{% endif %}" data-movein="{% if h.ready %}0000{% else %}{{ h.moveIn | default: '9999' }}{% endif %}" data-days="{{ h.daysTracked }}" data-address="{{ h.address }}" data-community="{{ h.community }}">
+        <tr data-row data-city="{{ h.city }}" data-builder="{{ h.builder }}" data-local="{% if h.local %}1{% else %}0{% endif %}" data-price="{{ h.price }}" data-sqft="{{ h.sqft }}" data-ppsf="{{ h.ppsf }}" data-ready="{% if h.ready %}1{% else %}0{% endif %}" data-movein="{% if h.ready %}0000{% else %}{{ h.moveIn | default: '9999' }}{% endif %}" data-days="{{ h.daysTracked }}" data-address="{{ h.address }}" data-community="{{ h.community }}">
           <td>{% include nc/home-link.html h=h %}{% if h.plan %}<span class="small">{{ h.plan }} plan</span>{% endif %}</td>
-          <td><a href="/new-construction/{{ h.communitySlug }}/">{{ h.community }}</a><span class="small">{{ h.builder }} · {{ h.city }}</span></td>
+          <td><a href="/new-construction/{{ h.communitySlug }}/">{{ h.community }}</a><span class="small">{{ h.builder }} · {{ h.city }}{% if h.local %} <span class="tag local" title="Local builder">Local</span>{% endif %}</span></td>
           <td class="num">{{ h.priceText }}{% if h.reductionText %}<span class="small">reduced {{ h.reductionText }}</span>{% endif %}</td>
           <td class="num">{{ h.sqftText | default: "—" }}</td>
           <td class="num">{% if h.ppsf %}${{ h.ppsf }}{% else %}—{% endif %}</td>

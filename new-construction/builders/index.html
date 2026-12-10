@@ -25,7 +25,7 @@ description: "The home builders active in White House, Gallatin, Hendersonville,
     {%- for b in NC.builders %}{% if b.listedCount > 0 %}
     <a class="card" href="/new-construction/builders/{{ b.slug }}/">
       <div class="card-top"><span>{{ b.cities | join: " · " }}</span>{% if b.maxIncentiveText %}<span class="tag gold">Incentives to {{ b.maxIncentiveText }}</span>{% endif %}</div>
-      <h3>{{ b.name }}</h3>
+      <h3>{{ b.name }}{% if b.local %} <span class="tag local" title="Local builder">Local</span>{% endif %}</h3>
       <div class="by">{{ b.listedCount }} communit{% if b.listedCount == 1 %}y{% else %}ies{% endif %}</div>
       <div class="price">{% if b.priceFromText %}From {{ b.priceFromText }}{% else %}Prices not posted{% endif %}</div>
       <div class="meta">

@@ -9,6 +9,7 @@
   //   select[name=city]       row.dataset.city must equal (blank = any)
   //   input[name=maxprice]    row.dataset.price <= value (rows without a price stay visible)
   //   input[name=ready]       checkbox: row.dataset.ready === "1"
+  //   input[name=local]       checkbox: row.dataset.local === "1" (builder tagged local)
   // Initial values can come from the URL (?city=Gallatin&ready=1), so other pages can link to
   // a pre-filtered list.
   document.querySelectorAll('form[data-filters]').forEach(function (form) {
@@ -37,6 +38,7 @@
         if (f.maxprice && d.price && +d.price > +f.maxprice) ok = false;
         if (f.ready && d.ready !== '1') ok = false;
         if (f.listed && d.listed !== '1') ok = false;
+        if (f.local && d.local !== '1') ok = false;
         tr.hidden = !ok;
         if (ok) shown++;
       });

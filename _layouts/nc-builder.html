@@ -25,8 +25,8 @@ layout: null
   </nav>
   <div class="page-head">
     <div class="eyebrow">Builder · {{ b.cities | join: " · " }}</div>
-    <h1>{{ b.name }}</h1>
-    <p class="dek">{{ b.name }} is building in {{ b.listedCount }} communit{% if b.listedCount == 1 %}y{% else %}ies{% endif %} we track north of Nashville{% if b.priceFromText %}, with homes advertised from {{ b.priceFromText }}{% endif %}.{% if b.homes > 0 %} {{ b.homes }} quick move-in home{% if b.homes > 1 %}s are{% else %} is{% endif %} listed{% if b.readyNow > 0 %}, {{ b.readyNow }} ready now{% endif %}.{% endif %}</p>
+    <h1>{{ b.name }}{% if b.local %} <span class="tag local" title="Local builder">Local</span>{% endif %}</h1>
+    <p class="dek">{% if b.local and b.about %}{{ b.name }} describes itself as {{ b.about }}. It is building in{% else %}{{ b.name }} is building in{% endif %} {{ b.listedCount }} communit{% if b.listedCount == 1 %}y{% else %}ies{% endif %} we track north of Nashville{% if b.priceFromText %}, with homes advertised from {{ b.priceFromText }}{% endif %}.{% if b.homes > 0 %} {{ b.homes }} quick move-in home{% if b.homes > 1 %}s are{% else %} is{% endif %} listed{% if b.readyNow > 0 %}, {{ b.readyNow }} ready now{% endif %}.{% endif %}</p>
     <p class="stamp">Updated {{ NC.asOfText }}</p>
   </div>
 
@@ -34,7 +34,7 @@ layout: null
     <div class="kpi"><div class="kpi-label">Starting-price cuts</div><div class="kpi-val">{{ b.cuts }}</div><div class="kpi-sub">since {{ b.trackedSinceText }}</div></div>
     <div class="kpi"><div class="kpi-label">Starting-price increases</div><div class="kpi-val">{{ b.raises }}</div><div class="kpi-sub">since {{ b.trackedSinceText }}</div></div>
     <div class="kpi"><div class="kpi-label">Incentives added or deepened</div><div class="kpi-val">{{ b.incentivesAdded }}</div><div class="kpi-sub">{{ b.incentivesPulled }} eased or pulled</div></div>
-    <div class="kpi"><div class="kpi-label">Largest incentive now</div><div class="kpi-val">{{ b.maxIncentiveText | default: "None" }}</div><div class="kpi-sub">advertised on one home</div></div>
+    <div class="kpi"><div class="kpi-label">Largest incentive now</div><div class="kpi-val">{{ b.maxIncentiveText | default: "None" }}</div><div class="kpi-sub">{% if b.maxIncentiveText %}advertised on one home{% else %}advertised right now{% endif %}</div></div>
   </section>
   <p class="note">Counts are changes we detected on {{ b.name }}'s website in nightly reads. They show how the builder adjusts advertised prices, not what homes sold for.</p>
 
