@@ -1,0 +1,5884 @@
+{
+ "generated": "2026-12-10T17:14:28.967Z",
+ "asOf": "2026-12-10",
+ "asOfText": "Dec 10, 2026",
+ "stats": {
+  "communities": 21,
+  "builders": 7,
+  "homes": 40,
+  "readyNow": 20,
+  "withIncentive": 4,
+  "maxIncentiveText": "$52,000"
+ },
+ "cities": [
+  {
+   "name": "Gallatin",
+   "slug": "gallatin",
+   "communities": 8,
+   "homes": 13
+  },
+  {
+   "name": "Goodlettsville",
+   "slug": "goodlettsville",
+   "communities": 3,
+   "homes": 4
+  },
+  {
+   "name": "Hendersonville",
+   "slug": "hendersonville",
+   "communities": 2,
+   "homes": 0
+  },
+  {
+   "name": "Springfield",
+   "slug": "springfield",
+   "communities": 1,
+   "homes": 2
+  },
+  {
+   "name": "White House",
+   "slug": "white-house",
+   "communities": 7,
+   "homes": 21
+  }
+ ],
+ "builders": [
+  {
+   "slug": "ryan-homes",
+   "name": "Ryan Homes",
+   "communities": [
+    "mccains-station-townhomes",
+    "windsong-townhomes",
+    "bethel-ridge-single-family-homes",
+    "bethel-ridge-townhomes",
+    "cedarside-townhomes-at-dry-creek",
+    "crutcher-station",
+    "highland-park-condos",
+    "the-retreat-at-bridle-creek",
+    "cumberland-landing"
+   ],
+   "cuts": 18,
+   "raises": 15,
+   "incentivesAdded": 0,
+   "incentivesPulled": 0,
+   "listedCount": 8,
+   "homes": 8,
+   "readyNow": 1,
+   "cities": [
+    "Gallatin",
+    "Goodlettsville",
+    "Hendersonville",
+    "White House"
+   ],
+   "priceFrom": 199990,
+   "priceFromText": "$199,990",
+   "maxIncentiveText": null
+  },
+  {
+   "slug": "goodall-homes",
+   "name": "Goodall Homes",
+   "communities": [
+    "kensington-downs-single-family",
+    "langford-farms",
+    "dorris-farm-at-willow-springs",
+    "moss-farm"
+   ],
+   "cuts": 7,
+   "raises": 6,
+   "incentivesAdded": 83,
+   "incentivesPulled": 78,
+   "listedCount": 4,
+   "homes": 18,
+   "readyNow": 16,
+   "cities": [
+    "Gallatin",
+    "White House"
+   ],
+   "priceFrom": 424914,
+   "priceFromText": "$424,914",
+   "maxIncentiveText": "$52,000"
+  },
+  {
+   "slug": "lennar",
+   "name": "Lennar",
+   "communities": [
+    "avery-trace",
+    "caldwell-place",
+    "blackwood-farms",
+    "parkside-estates"
+   ],
+   "cuts": 8,
+   "raises": 4,
+   "incentivesAdded": 13,
+   "incentivesPulled": 8,
+   "listedCount": 3,
+   "homes": 3,
+   "readyNow": 3,
+   "cities": [
+    "Gallatin",
+    "Springfield"
+   ],
+   "priceFrom": 419990,
+   "priceFromText": "$419,990",
+   "maxIncentiveText": "$35,995"
+  },
+  {
+   "slug": "lgi-homes",
+   "name": "LGI Homes",
+   "communities": [
+    "hickory-knoll",
+    "springbrook-reserve"
+   ],
+   "cuts": 1,
+   "raises": 1,
+   "incentivesAdded": 0,
+   "incentivesPulled": 0,
+   "listedCount": 2,
+   "homes": 0,
+   "readyNow": 0,
+   "cities": [
+    "Hendersonville",
+    "White House"
+   ],
+   "priceFrom": 459900,
+   "priceFromText": "$459,900",
+   "maxIncentiveText": null
+  },
+  {
+   "slug": "smith-douglas-homes",
+   "name": "Smith Douglas Homes",
+   "communities": [
+    "laurelwood-park",
+    "winston-place"
+   ],
+   "cuts": 9,
+   "raises": 2,
+   "incentivesAdded": 0,
+   "incentivesPulled": 0,
+   "listedCount": 2,
+   "homes": 10,
+   "readyNow": 0,
+   "cities": [
+    "Gallatin"
+   ],
+   "priceFrom": 299990,
+   "priceFromText": "$299,990",
+   "maxIncentiveText": null
+  },
+  {
+   "slug": "dr-horton-freedom-homes",
+   "name": "D.R. Horton (Freedom Homes)",
+   "communities": [
+    "legacy-farms"
+   ],
+   "cuts": 0,
+   "raises": 0,
+   "incentivesAdded": 0,
+   "incentivesPulled": 1,
+   "listedCount": 1,
+   "homes": 0,
+   "readyNow": 0,
+   "cities": [
+    "White House"
+   ],
+   "priceFrom": 340990,
+   "priceFromText": "$340,990",
+   "maxIncentiveText": null
+  },
+  {
+   "slug": "davidson-homes",
+   "name": "Davidson Homes",
+   "communities": [
+    "calista-farms"
+   ],
+   "cuts": 0,
+   "raises": 0,
+   "incentivesAdded": 9,
+   "incentivesPulled": 8,
+   "listedCount": 1,
+   "homes": 1,
+   "readyNow": 0,
+   "cities": [
+    "White House"
+   ],
+   "priceFrom": 336900,
+   "priceFromText": "$336,900",
+   "maxIncentiveText": null
+  }
+ ],
+ "communities": [
+  {
+   "id": "lennar-avery-trace",
+   "slug": "avery-trace",
+   "name": "Avery Trace",
+   "builder": "Lennar",
+   "builderSlug": "lennar",
+   "city": "Gallatin",
+   "county": "Sumner",
+   "status": "Now Selling",
+   "listed": true,
+   "lastSeen": "2026-12-10",
+   "lastSeenText": "Dec 10, 2026",
+   "trackedSince": "2026-06-15",
+   "trackedSinceText": "Jun 15, 2026",
+   "sourceUrl": "https://www.lennar.com/new-homes/tennessee/nashville/gallatin/avery-trace",
+   "priceFrom": 419990,
+   "priceFromText": "$419,990",
+   "priceTo": 429990,
+   "priceToText": "$429,990",
+   "firstPrice": 424990,
+   "firstPriceText": "$424,990",
+   "firstPriceDate": "2026-06-15",
+   "firstPriceDateText": "Jun 15, 2026",
+   "lastPriceText": "$419,990",
+   "changePct": -1.2,
+   "sqftMin": 1673,
+   "sqftMax": 2769,
+   "sqftText": "1,673–2,769",
+   "hoa": null,
+   "hoaText": null,
+   "available": 1,
+   "readyNow": 1,
+   "incentive": 35995,
+   "incentiveText": "$35,995",
+   "salesOffice": {
+    "address": "212 Dante Drive",
+    "city": "Gallatin",
+    "phone": null
+   },
+   "priceHistory": [
+    [
+     "2026-06-15",
+     424990
+    ],
+    [
+     "2026-06-23",
+     399990
+    ],
+    [
+     "2026-07-21",
+     439000
+    ],
+    [
+     "2026-08-22",
+     439990
+    ],
+    [
+     "2026-09-11",
+     419990
+    ],
+    [
+     "2026-10-08",
+     329990
+    ],
+    [
+     "2026-10-13",
+     319990
+    ],
+    [
+     "2026-10-20",
+     299990
+    ],
+    [
+     "2026-10-27",
+     419990
+    ],
+    [
+     "2026-12-10",
+     419990
+    ]
+   ],
+   "priceChangeCount": 8,
+   "homes": [
+    {
+     "address": "253 Dante Drive",
+     "plan": "Mayflower",
+     "price": 429990,
+     "priceText": "$429,990",
+     "sqft": 2488,
+     "sqftText": "2,488",
+     "beds": 4,
+     "baths": 3,
+     "ppsf": 173,
+     "ready": true,
+     "moveIn": null,
+     "moveInText": "Ready now",
+     "reduction": 35995,
+     "reductionText": "$35,995",
+     "firstSeen": "2026-08-28",
+     "firstSeenText": "Aug 28, 2026",
+     "sinceTrackingStart": false,
+     "daysTracked": 104,
+     "priceChanges": 6,
+     "firstPrice": 494990,
+     "firstPriceText": "$494,990",
+     "cutTotal": 65000,
+     "cutTotalText": "$65,000",
+     "lastChangeText": "Cut $10,000 on Oct 20, 2026"
+    }
+   ],
+   "plans": [
+    {
+     "name": "Mayflower",
+     "price": 449990,
+     "priceText": "$449,990",
+     "sqft": 2488,
+     "sqftText": "2,488",
+     "beds": 4,
+     "baths": 3,
+     "stories": null
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-12-06",
+     "dateText": "Dec 6, 2026",
+     "summary": "1 fewer home available (2 → 1)",
+     "type": "inventory_down"
+    },
+    {
+     "date": "2026-12-06",
+     "dateText": "Dec 6, 2026",
+     "summary": "Top of range fell ($439,990 → $429,990)",
+     "type": "price_ceiling_change"
+    },
+    {
+     "date": "2026-11-10",
+     "dateText": "Nov 10, 2026",
+     "summary": "Deepest price cut shrank ($49,000 → $35,995)",
+     "type": "incentive_eased"
+    },
+    {
+     "date": "2026-11-10",
+     "dateText": "Nov 10, 2026",
+     "summary": "1 fewer home available (4 → 3)",
+     "type": "inventory_down"
+    },
+    {
+     "date": "2026-11-04",
+     "dateText": "Nov 4, 2026",
+     "summary": "1 fewer home available (5 → 4)",
+     "type": "inventory_down"
+    },
+    {
+     "date": "2026-11-04",
+     "dateText": "Nov 4, 2026",
+     "summary": "Top of range fell ($459,990 → $449,990)",
+     "type": "price_ceiling_change"
+    },
+    {
+     "date": "2026-10-31",
+     "dateText": "Oct 31, 2026",
+     "summary": "1 new move-in-ready home(s) (4 → 5)",
+     "type": "new_move_in_ready"
+    },
+    {
+     "date": "2026-10-31",
+     "dateText": "Oct 31, 2026",
+     "summary": "1 more home available (4 → 5)",
+     "type": "inventory_up"
+    },
+    {
+     "date": "2026-10-31",
+     "dateText": "Oct 31, 2026",
+     "summary": "Top of range rose ($449,990 → $459,990)",
+     "type": "price_ceiling_change"
+    },
+    {
+     "date": "2026-10-27",
+     "dateText": "Oct 27, 2026",
+     "summary": "1 fewer home available (5 → 4)",
+     "type": "inventory_down"
+    }
+   ],
+   "changeText": "-1.2%"
+  },
+  {
+   "id": "lennar-caldwell-place",
+   "slug": "caldwell-place",
+   "name": "Caldwell Place",
+   "builder": "Lennar",
+   "builderSlug": "lennar",
+   "city": "Gallatin",
+   "county": "Sumner",
+   "status": "Coming Soon",
+   "listed": true,
+   "lastSeen": "2026-12-10",
+   "lastSeenText": "Dec 10, 2026",
+   "trackedSince": "2026-06-15",
+   "trackedSinceText": "Jun 15, 2026",
+   "sourceUrl": "https://www.lennar.com/new-homes/tennessee/nashville/gallatin/caldwell-place",
+   "priceFrom": null,
+   "priceFromText": null,
+   "priceTo": null,
+   "priceToText": null,
+   "firstPrice": null,
+   "firstPriceText": null,
+   "firstPriceDate": null,
+   "firstPriceDateText": null,
+   "lastPriceText": null,
+   "changePct": null,
+   "sqftMin": 1691,
+   "sqftMax": 1775,
+   "sqftText": "1,691–1,775",
+   "hoa": null,
+   "hoaText": null,
+   "available": 0,
+   "readyNow": 0,
+   "incentive": null,
+   "incentiveText": null,
+   "salesOffice": {
+    "address": "109 Miss B Blvd",
+    "city": "Gallatin",
+    "phone": null
+   },
+   "priceHistory": [],
+   "priceChangeCount": 0,
+   "homes": [],
+   "plans": [],
+   "events": [
+    {
+     "date": "2026-08-22",
+     "dateText": "Aug 22, 2026",
+     "summary": "New community listed: Caldwell Place (Gallatin)",
+     "type": "new_community"
+    }
+   ],
+   "changeText": null
+  },
+  {
+   "id": "kensington-downs-single-family",
+   "slug": "kensington-downs-single-family",
+   "name": "Kensington Downs Single Family",
+   "builder": "Goodall Homes",
+   "builderSlug": "goodall-homes",
+   "city": "Gallatin",
+   "county": "Sumner",
+   "status": "Coming Soon",
+   "listed": true,
+   "lastSeen": "2026-12-10",
+   "lastSeenText": "Dec 10, 2026",
+   "trackedSince": "2026-08-20",
+   "trackedSinceText": "Aug 20, 2026",
+   "sourceUrl": "https://www.goodallhomes.com/communities/nashville-area/gallatin-tn/kensington-downs-single-family-by-goodall-homes",
+   "priceFrom": null,
+   "priceFromText": null,
+   "priceTo": null,
+   "priceToText": null,
+   "firstPrice": null,
+   "firstPriceText": null,
+   "firstPriceDate": null,
+   "firstPriceDateText": null,
+   "lastPriceText": null,
+   "changePct": null,
+   "sqftMin": null,
+   "sqftMax": null,
+   "sqftText": null,
+   "hoa": null,
+   "hoaText": null,
+   "available": 0,
+   "readyNow": 0,
+   "incentive": null,
+   "incentiveText": null,
+   "salesOffice": {
+    "address": "Grandstand Blvd",
+    "city": "Gallatin",
+    "phone": "(615) 989 - 6223"
+   },
+   "priceHistory": [],
+   "priceChangeCount": 0,
+   "homes": [],
+   "plans": [],
+   "events": [],
+   "changeText": null
+  },
+  {
+   "id": "langford-farms",
+   "slug": "langford-farms",
+   "name": "Langford Farms",
+   "builder": "Goodall Homes",
+   "builderSlug": "goodall-homes",
+   "city": "Gallatin",
+   "county": "Sumner",
+   "status": "Coming Soon",
+   "listed": true,
+   "lastSeen": "2026-12-10",
+   "lastSeenText": "Dec 10, 2026",
+   "trackedSince": "2026-08-20",
+   "trackedSinceText": "Aug 20, 2026",
+   "sourceUrl": "https://www.goodallhomes.com/communities/nashville-area/gallatin-tn/langford-farms-by-goodall-homes",
+   "priceFrom": null,
+   "priceFromText": null,
+   "priceTo": null,
+   "priceToText": null,
+   "firstPrice": null,
+   "firstPriceText": null,
+   "firstPriceDate": null,
+   "firstPriceDateText": null,
+   "lastPriceText": null,
+   "changePct": null,
+   "sqftMin": null,
+   "sqftMax": null,
+   "sqftText": null,
+   "hoa": null,
+   "hoaText": null,
+   "available": 0,
+   "readyNow": 0,
+   "incentive": null,
+   "incentiveText": null,
+   "salesOffice": {
+    "address": "Mattieton Lane",
+    "city": "Gallatin",
+    "phone": "(615) 989 - 6223"
+   },
+   "priceHistory": [],
+   "priceChangeCount": 0,
+   "homes": [],
+   "plans": [],
+   "events": [],
+   "changeText": null
+  },
+  {
+   "id": "smith-douglas-laurelwood-park",
+   "slug": "laurelwood-park",
+   "name": "Laurelwood Park",
+   "builder": "Smith Douglas Homes",
+   "builderSlug": "smith-douglas-homes",
+   "city": "Gallatin",
+   "county": "Sumner",
+   "status": "Active",
+   "listed": true,
+   "lastSeen": "2026-12-10",
+   "lastSeenText": "Dec 10, 2026",
+   "trackedSince": "2026-06-15",
+   "trackedSinceText": "Jun 15, 2026",
+   "sourceUrl": "https://www.smithdouglas.com/communities/nashville-tn/gallatin/laurelwood-park",
+   "priceFrom": 299990,
+   "priceFromText": "$299,990",
+   "priceTo": 359990,
+   "priceToText": "$359,990",
+   "firstPrice": 309990,
+   "firstPriceText": "$309,990",
+   "firstPriceDate": "2026-07-21",
+   "firstPriceDateText": "Jul 21, 2026",
+   "lastPriceText": "$299,990",
+   "changePct": -3.2,
+   "sqftMin": 1710,
+   "sqftMax": 1807,
+   "sqftText": "1,710–1,807",
+   "hoa": null,
+   "hoaText": null,
+   "available": 5,
+   "readyNow": 0,
+   "incentive": null,
+   "incentiveText": null,
+   "salesOffice": {
+    "address": "433 Kingsbury Dr",
+    "city": "Gallatin",
+    "phone": "(629) 250 - 3211"
+   },
+   "priceHistory": [
+    [
+     "2026-07-21",
+     309990
+    ],
+    [
+     "2026-10-10",
+     299990
+    ],
+    [
+     "2026-12-10",
+     299990
+    ]
+   ],
+   "priceChangeCount": 1,
+   "homes": [
+    {
+     "address": "709 Shreve Drive Lot 39",
+     "plan": null,
+     "price": 299990,
+     "priceText": "$299,990",
+     "sqft": 1912,
+     "sqftText": "1,912",
+     "beds": 3,
+     "baths": 2.5,
+     "ppsf": 157,
+     "ready": false,
+     "moveIn": null,
+     "moveInText": "Ask builder",
+     "reduction": null,
+     "reductionText": null,
+     "firstSeen": "2026-10-17",
+     "firstSeenText": "Oct 17, 2026",
+     "sinceTrackingStart": false,
+     "daysTracked": 54,
+     "priceChanges": 0,
+     "firstPrice": 299990,
+     "firstPriceText": "$299,990",
+     "cutTotal": null,
+     "cutTotalText": null,
+     "lastChangeText": null
+    },
+    {
+     "address": "705 Shreve Drive Lot 38",
+     "plan": null,
+     "price": 334165,
+     "priceText": "$334,165",
+     "sqft": 1710,
+     "sqftText": "1,710",
+     "beds": 3,
+     "baths": 2.5,
+     "ppsf": 195,
+     "ready": false,
+     "moveIn": null,
+     "moveInText": "Ask builder",
+     "reduction": null,
+     "reductionText": null,
+     "firstSeen": "2026-07-29",
+     "firstSeenText": "Jul 29, 2026",
+     "sinceTrackingStart": false,
+     "daysTracked": 134,
+     "priceChanges": 1,
+     "firstPrice": 344265,
+     "firstPriceText": "$344,265",
+     "cutTotal": 10100,
+     "cutTotalText": "$10,100",
+     "lastChangeText": "Cut $10,100 on Oct 11, 2026"
+    },
+    {
+     "address": "421 Kingsbury Drive Lot 29",
+     "plan": null,
+     "price": 349775,
+     "priceText": "$349,775",
+     "sqft": 1806,
+     "sqftText": "1,806",
+     "beds": 3,
+     "baths": 2.5,
+     "ppsf": 194,
+     "ready": false,
+     "moveIn": null,
+     "moveInText": "Ask builder",
+     "reduction": null,
+     "reductionText": null,
+     "firstSeen": "2026-07-21",
+     "firstSeenText": "Jul 21, 2026",
+     "sinceTrackingStart": false,
+     "daysTracked": 142,
+     "priceChanges": 4,
+     "firstPrice": 359990,
+     "firstPriceText": "$359,990",
+     "cutTotal": 50000,
+     "cutTotalText": "$50,000",
+     "lastChangeText": "Raised $39,785 on Nov 24, 2026"
+    },
+    {
+     "address": "401 Kingsbury Drive Lot 25",
+     "plan": null,
+     "price": 359990,
+     "priceText": "$359,990",
+     "sqft": 1806,
+     "sqftText": "1,806",
+     "beds": 3,
+     "baths": 2.5,
+     "ppsf": 199,
+     "ready": false,
+     "moveIn": null,
+     "moveInText": "Ask builder",
+     "reduction": null,
+     "reductionText": null,
+     "firstSeen": "2026-09-22",
+     "firstSeenText": "Sep 22, 2026",
+     "sinceTrackingStart": false,
+     "daysTracked": 79,
+     "priceChanges": 2,
+     "firstPrice": 359990,
+     "firstPriceText": "$359,990",
+     "cutTotal": 14500,
+     "cutTotalText": "$14,500",
+     "lastChangeText": "Raised $14,500 on Nov 22, 2026"
+    },
+    {
+     "address": "433 Kingsbury Drive",
+     "plan": null,
+     "price": null,
+     "priceText": "Call builder",
+     "sqft": null,
+     "sqftText": null,
+     "beds": null,
+     "baths": null,
+     "ppsf": null,
+     "ready": false,
+     "moveIn": null,
+     "moveInText": "Ask builder",
+     "reduction": null,
+     "reductionText": null,
+     "firstSeen": "2026-10-17",
+     "firstSeenText": "Oct 17, 2026",
+     "sinceTrackingStart": false,
+     "daysTracked": 54,
+     "priceChanges": 0,
+     "firstPrice": null,
+     "firstPriceText": null,
+     "cutTotal": null,
+     "cutTotalText": null,
+     "lastChangeText": null
+    }
+   ],
+   "plans": [
+    {
+     "name": "The Ellison II",
+     "price": null,
+     "priceText": "—",
+     "sqft": 1912,
+     "sqftText": "1,912",
+     "beds": null,
+     "baths": 2,
+     "stories": 2
+    },
+    {
+     "name": "The Maddux II",
+     "price": null,
+     "priceText": "—",
+     "sqft": 1710,
+     "sqftText": "1,710",
+     "beds": null,
+     "baths": 2,
+     "stories": 2
+    },
+    {
+     "name": "The Norwood II",
+     "price": null,
+     "priceText": "—",
+     "sqft": 1807,
+     "sqftText": "1,807",
+     "beds": null,
+     "baths": 2,
+     "stories": 2
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-11-20",
+     "dateText": "Nov 20, 2026",
+     "summary": "2 more homes available (6 → 8)",
+     "type": "inventory_up"
+    },
+    {
+     "date": "2026-11-20",
+     "dateText": "Nov 20, 2026",
+     "summary": "Top of range rose ($359,990 → $419,990)",
+     "type": "price_ceiling_change"
+    },
+    {
+     "date": "2026-11-19",
+     "dateText": "Nov 19, 2026",
+     "summary": "1 fewer home available (7 → 6)",
+     "type": "inventory_down"
+    },
+    {
+     "date": "2026-11-10",
+     "dateText": "Nov 10, 2026",
+     "summary": "Top of range fell ($369,990 → $359,990)",
+     "type": "price_ceiling_change"
+    },
+    {
+     "date": "2026-10-26",
+     "dateText": "Oct 26, 2026",
+     "summary": "Top of range fell ($419,990 → $369,990)",
+     "type": "price_ceiling_change"
+    },
+    {
+     "date": "2026-10-25",
+     "dateText": "Oct 25, 2026",
+     "summary": "1 fewer home available (8 → 7)",
+     "type": "inventory_down"
+    },
+    {
+     "date": "2026-10-20",
+     "dateText": "Oct 20, 2026",
+     "summary": "1 fewer home available (9 → 8)",
+     "type": "inventory_down"
+    },
+    {
+     "date": "2026-10-11",
+     "dateText": "Oct 11, 2026",
+     "summary": "1 more home available (8 → 9)",
+     "type": "inventory_up"
+    },
+    {
+     "date": "2026-10-10",
+     "dateText": "Oct 10, 2026",
+     "summary": "Starting price dropped $10,000 ($309,990 → $299,990)",
+     "type": "price_drop"
+    },
+    {
+     "date": "2026-10-05",
+     "dateText": "Oct 5, 2026",
+     "summary": "1 more home available (7 → 8)",
+     "type": "inventory_up"
+    }
+   ],
+   "changeText": "-3.2%"
+  },
+  {
+   "id": "ryan-homes-mccain-s-station-townhomes",
+   "slug": "mccains-station-townhomes",
+   "name": "McCain's Station Townhomes",
+   "builder": "Ryan Homes",
+   "builderSlug": "ryan-homes",
+   "city": "Gallatin",
+   "county": "Sumner",
+   "status": "Now Selling",
+   "listed": true,
+   "lastSeen": "2026-12-10",
+   "lastSeenText": "Dec 10, 2026",
+   "trackedSince": "2026-06-15",
+   "trackedSinceText": "Jun 15, 2026",
+   "sourceUrl": "https://www.ryanhomes.com/mccainsstation",
+   "priceFrom": 281990,
+   "priceFromText": "$281,990",
+   "priceTo": 306990,
+   "priceToText": "$306,990",
+   "firstPrice": 289990,
+   "firstPriceText": "$289,990",
+   "firstPriceDate": "2026-06-15",
+   "firstPriceDateText": "Jun 15, 2026",
+   "lastPriceText": "$281,990",
+   "changePct": -2.8,
+   "sqftMin": 1503,
+   "sqftMax": 1767,
+   "sqftText": "1,503–1,767",
+   "hoa": null,
+   "hoaText": null,
+   "available": 0,
+   "readyNow": 0,
+   "incentive": null,
+   "incentiveText": null,
+   "salesOffice": {
+    "address": null,
+    "city": null,
+    "phone": null
+   },
+   "priceHistory": [
+    [
+     "2026-06-15",
+     289990
+    ],
+    [
+     "2026-09-22",
+     294990
+    ],
+    [
+     "2026-10-20",
+     284990
+    ],
+    [
+     "2026-11-21",
+     281990
+    ],
+    [
+     "2026-12-10",
+     281990
+    ]
+   ],
+   "priceChangeCount": 3,
+   "homes": [],
+   "plans": [
+    {
+     "name": "Roxbury",
+     "price": 281990,
+     "priceText": "$281,990",
+     "sqft": 1503,
+     "sqftText": "1,503",
+     "beds": 3,
+     "baths": 2,
+     "stories": null
+    },
+    {
+     "name": "Roxbury Grande",
+     "price": 306990,
+     "priceText": "$306,990",
+     "sqft": 1767,
+     "sqftText": "1,767",
+     "beds": 3,
+     "baths": 2,
+     "stories": null
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-10-20",
+     "dateText": "Oct 20, 2026",
+     "summary": "Top of range fell ($319,990 → $309,990)",
+     "type": "price_ceiling_change"
+    },
+    {
+     "date": "2026-10-20",
+     "dateText": "Oct 20, 2026",
+     "summary": "Starting price dropped $10,000 ($294,990 → $284,990)",
+     "type": "price_drop"
+    },
+    {
+     "date": "2026-10-17",
+     "dateText": "Oct 17, 2026",
+     "summary": "Top of range fell ($324,990 → $319,990)",
+     "type": "price_ceiling_change"
+    },
+    {
+     "date": "2026-10-02",
+     "dateText": "Oct 2, 2026",
+     "summary": "Top of range rose ($320,990 → $324,990)",
+     "type": "price_ceiling_change"
+    },
+    {
+     "date": "2026-09-22",
+     "dateText": "Sep 22, 2026",
+     "summary": "Top of range rose ($315,990 → $320,990)",
+     "type": "price_ceiling_change"
+    },
+    {
+     "date": "2026-09-22",
+     "dateText": "Sep 22, 2026",
+     "summary": "Starting price rose $5,000 ($289,990 → $294,990)",
+     "type": "price_increase"
+    }
+   ],
+   "changeText": "-2.8%"
+  },
+  {
+   "id": "ryan-homes-windsong-townhomes",
+   "slug": "windsong-townhomes",
+   "name": "Windsong Townhomes",
+   "builder": "Ryan Homes",
+   "builderSlug": "ryan-homes",
+   "city": "Gallatin",
+   "county": "Sumner",
+   "status": "Now Selling",
+   "listed": true,
+   "lastSeen": "2026-12-10",
+   "lastSeenText": "Dec 10, 2026",
+   "trackedSince": "2026-06-15",
+   "trackedSinceText": "Jun 15, 2026",
+   "sourceUrl": "https://www.ryanhomes.com/windsong",
+   "priceFrom": 264990,
+   "priceFromText": "$264,990",
+   "priceTo": 299990,
+   "priceToText": "$299,990",
+   "firstPrice": 269990,
+   "firstPriceText": "$269,990",
+   "firstPriceDate": "2026-06-15",
+   "firstPriceDateText": "Jun 15, 2026",
+   "lastPriceText": "$264,990",
+   "changePct": -1.9,
+   "sqftMin": 1503,
+   "sqftMax": 1775,
+   "sqftText": "1,503–1,775",
+   "hoa": null,
+   "hoaText": null,
+   "available": 2,
+   "readyNow": 0,
+   "incentive": null,
+   "incentiveText": null,
+   "salesOffice": {
+    "address": null,
+    "city": null,
+    "phone": null
+   },
+   "priceHistory": [
+    [
+     "2026-06-15",
+     269990
+    ],
+    [
+     "2026-08-07",
+     274990
+    ],
+    [
+     "2026-09-05",
+     269990
+    ],
+    [
+     "2026-09-12",
+     283990
+    ],
+    [
+     "2026-10-20",
+     264990
+    ],
+    [
+     "2026-12-10",
+     264990
+    ]
+   ],
+   "priceChangeCount": 4,
+   "homes": [
+    {
+     "address": "Roxbury plan (address not posted)",
+     "plan": "Roxbury",
+     "price": 268000,
+     "priceText": "$268,000",
+     "sqft": 1503,
+     "sqftText": "1,503",
+     "beds": 3,
+     "baths": 2,
+     "ppsf": 178,
+     "ready": false,
+     "moveIn": "2027-04",
+     "moveInText": "Apr 2027",
+     "reduction": null,
+     "reductionText": null,
+     "firstSeen": "2026-09-25",
+     "firstSeenText": "Sep 25, 2026",
+     "sinceTrackingStart": false,
+     "daysTracked": 76,
+     "priceChanges": 1,
+     "firstPrice": 298000,
+     "firstPriceText": "$298,000",
+     "cutTotal": 30000,
+     "cutTotalText": "$30,000",
+     "lastChangeText": "Cut $30,000 on Dec 4, 2026"
+    },
+    {
+     "address": "Rosecliff plan (address not posted)",
+     "plan": "Rosecliff",
+     "price": 321000,
+     "priceText": "$321,000",
+     "sqft": 1775,
+     "sqftText": "1,775",
+     "beds": 3,
+     "baths": 2,
+     "ppsf": 181,
+     "ready": false,
+     "moveIn": "2027-03",
+     "moveInText": "Mar 2027",
+     "reduction": null,
+     "reductionText": null,
+     "firstSeen": "2026-11-21",
+     "firstSeenText": "Nov 21, 2026",
+     "sinceTrackingStart": false,
+     "daysTracked": 19,
+     "priceChanges": 0,
+     "firstPrice": 321000,
+     "firstPriceText": "$321,000",
+     "cutTotal": null,
+     "cutTotalText": null,
+     "lastChangeText": null
+    }
+   ],
+   "plans": [
+    {
+     "name": "Roxbury",
+     "price": 264990,
+     "priceText": "$264,990",
+     "sqft": 1503,
+     "sqftText": "1,503",
+     "beds": 3,
+     "baths": 2,
+     "stories": null
+    },
+    {
+     "name": "Rosecliff",
+     "price": 299990,
+     "priceText": "$299,990",
+     "sqft": 1775,
+     "sqftText": "1,775",
+     "beds": 3,
+     "baths": 2,
+     "stories": null
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-10-20",
+     "dateText": "Oct 20, 2026",
+     "summary": "1 more home available (0 → 1)",
+     "type": "inventory_up"
+    },
+    {
+     "date": "2026-10-20",
+     "dateText": "Oct 20, 2026",
+     "summary": "Starting price dropped $19,000 ($283,990 → $264,990)",
+     "type": "price_drop"
+    },
+    {
+     "date": "2026-10-13",
+     "dateText": "Oct 13, 2026",
+     "summary": "2 fewer homes available (2 → 0)",
+     "type": "inventory_down"
+    },
+    {
+     "date": "2026-09-25",
+     "dateText": "Sep 25, 2026",
+     "summary": "1 more home available (1 → 2)",
+     "type": "inventory_up"
+    },
+    {
+     "date": "2026-09-12",
+     "dateText": "Sep 12, 2026",
+     "summary": "Starting price rose $14,000 ($269,990 → $283,990)",
+     "type": "price_increase"
+    },
+    {
+     "date": "2026-09-05",
+     "dateText": "Sep 5, 2026",
+     "summary": "Starting price dropped $5,000 ($274,990 → $269,990)",
+     "type": "price_drop"
+    },
+    {
+     "date": "2026-08-07",
+     "dateText": "Aug 7, 2026",
+     "summary": "Starting price rose $5,000 ($269,990 → $274,990)",
+     "type": "price_increase"
+    },
+    {
+     "date": "2026-06-15",
+     "dateText": "Jun 15, 2026",
+     "summary": "Top of range rose ($269,990 → $299,990)",
+     "type": "price_ceiling_change"
+    }
+   ],
+   "changeText": "-1.9%"
+  },
+  {
+   "id": "smith-douglas-winston-place",
+   "slug": "winston-place",
+   "name": "Winston Place",
+   "builder": "Smith Douglas Homes",
+   "builderSlug": "smith-douglas-homes",
+   "city": "Gallatin",
+   "county": "Sumner",
+   "status": "Closeout",
+   "listed": true,
+   "lastSeen": "2026-12-10",
+   "lastSeenText": "Dec 10, 2026",
+   "trackedSince": "2026-06-15",
+   "trackedSinceText": "Jun 15, 2026",
+   "sourceUrl": "https://www.smithdouglas.com/communities/nashville-tn/gallatin/winston-place",
+   "priceFrom": 299990,
+   "priceFromText": "$299,990",
+   "priceTo": 359990,
+   "priceToText": "$359,990",
+   "firstPrice": 374990,
+   "firstPriceText": "$374,990",
+   "firstPriceDate": "2026-06-15",
+   "firstPriceDateText": "Jun 15, 2026",
+   "lastPriceText": "$299,990",
+   "changePct": -20,
+   "sqftMin": 1501,
+   "sqftMax": 2565,
+   "sqftText": "1,501–2,565",
+   "hoa": 54,
+   "hoaText": "$54",
+   "available": 5,
+   "readyNow": 0,
+   "incentive": null,
+   "incentiveText": null,
+   "salesOffice": {
+    "address": "504 Coffee Ct",
+    "city": "Gallatin",
+    "phone": "(629) 250 - 3211"
+   },
+   "priceHistory": [
+    [
+     "2026-06-15",
+     374990
+    ],
+    [
+     "2026-07-01",
+     339990
+    ],
+    [
+     "2026-07-27",
+     347770
+    ],
+    [
+     "2026-07-29",
+     344265
+    ],
+    [
+     "2026-08-20",
+     329990
+    ],
+    [
+     "2026-09-22",
+     319990
+    ],
+    [
+     "2026-09-27",
+     324990
+    ],
+    [
+     "2026-09-28",
+     319990
+    ],
+    [
+     "2026-10-07",
+     314990
+    ],
+    [
+     "2026-10-10",
+     299990
+    ],
+    [
+     "2026-12-10",
+     299990
+    ]
+   ],
+   "priceChangeCount": 9,
+   "homes": [
+    {
+     "address": "709 Shreve Drive Lot 39",
+     "plan": null,
+     "price": 299990,
+     "priceText": "$299,990",
+     "sqft": 1912,
+     "sqftText": "1,912",
+     "beds": 3,
+     "baths": 2.5,
+     "ppsf": 157,
+     "ready": false,
+     "moveIn": null,
+     "moveInText": "Ask builder",
+     "reduction": null,
+     "reductionText": null,
+     "firstSeen": "2026-10-17",
+     "firstSeenText": "Oct 17, 2026",
+     "sinceTrackingStart": false,
+     "daysTracked": 54,
+     "priceChanges": 0,
+     "firstPrice": 299990,
+     "firstPriceText": "$299,990",
+     "cutTotal": null,
+     "cutTotalText": null,
+     "lastChangeText": null
+    },
+    {
+     "address": "705 Shreve Drive Lot 38",
+     "plan": null,
+     "price": 334165,
+     "priceText": "$334,165",
+     "sqft": 1710,
+     "sqftText": "1,710",
+     "beds": 3,
+     "baths": 2.5,
+     "ppsf": 195,
+     "ready": false,
+     "moveIn": null,
+     "moveInText": "Ask builder",
+     "reduction": null,
+     "reductionText": null,
+     "firstSeen": "2026-07-29",
+     "firstSeenText": "Jul 29, 2026",
+     "sinceTrackingStart": false,
+     "daysTracked": 134,
+     "priceChanges": 1,
+     "firstPrice": 344265,
+     "firstPriceText": "$344,265",
+     "cutTotal": 10100,
+     "cutTotalText": "$10,100",
+     "lastChangeText": "Cut $10,100 on Oct 11, 2026"
+    },
+    {
+     "address": "421 Kingsbury Drive Lot 29",
+     "plan": null,
+     "price": 349775,
+     "priceText": "$349,775",
+     "sqft": 1806,
+     "sqftText": "1,806",
+     "beds": 3,
+     "baths": 2.5,
+     "ppsf": 194,
+     "ready": false,
+     "moveIn": null,
+     "moveInText": "Ask builder",
+     "reduction": null,
+     "reductionText": null,
+     "firstSeen": "2026-07-01",
+     "firstSeenText": "Jul 1, 2026",
+     "sinceTrackingStart": false,
+     "daysTracked": 162,
+     "priceChanges": 4,
+     "firstPrice": 359990,
+     "firstPriceText": "$359,990",
+     "cutTotal": 50000,
+     "cutTotalText": "$50,000",
+     "lastChangeText": "Raised $39,785 on Nov 24, 2026"
+    },
+    {
+     "address": "401 Kingsbury Drive Lot 25",
+     "plan": null,
+     "price": 359990,
+     "priceText": "$359,990",
+     "sqft": 1806,
+     "sqftText": "1,806",
+     "beds": 3,
+     "baths": 2.5,
+     "ppsf": 199,
+     "ready": false,
+     "moveIn": null,
+     "moveInText": "Ask builder",
+     "reduction": null,
+     "reductionText": null,
+     "firstSeen": "2026-09-22",
+     "firstSeenText": "Sep 22, 2026",
+     "sinceTrackingStart": false,
+     "daysTracked": 79,
+     "priceChanges": 2,
+     "firstPrice": 359990,
+     "firstPriceText": "$359,990",
+     "cutTotal": 14500,
+     "cutTotalText": "$14,500",
+     "lastChangeText": "Raised $14,500 on Nov 22, 2026"
+    },
+    {
+     "address": "433 Kingsbury Drive",
+     "plan": null,
+     "price": null,
+     "priceText": "Call builder",
+     "sqft": null,
+     "sqftText": null,
+     "beds": null,
+     "baths": null,
+     "ppsf": null,
+     "ready": false,
+     "moveIn": null,
+     "moveInText": "Ask builder",
+     "reduction": null,
+     "reductionText": null,
+     "firstSeen": "2026-10-17",
+     "firstSeenText": "Oct 17, 2026",
+     "sinceTrackingStart": false,
+     "daysTracked": 54,
+     "priceChanges": 0,
+     "firstPrice": null,
+     "firstPriceText": null,
+     "cutTotal": null,
+     "cutTotalText": null,
+     "lastChangeText": null
+    }
+   ],
+   "plans": [],
+   "events": [
+    {
+     "date": "2026-11-20",
+     "dateText": "Nov 20, 2026",
+     "summary": "2 more homes available (6 → 8)",
+     "type": "inventory_up"
+    },
+    {
+     "date": "2026-11-20",
+     "dateText": "Nov 20, 2026",
+     "summary": "Top of range rose ($359,990 → $419,990)",
+     "type": "price_ceiling_change"
+    },
+    {
+     "date": "2026-11-19",
+     "dateText": "Nov 19, 2026",
+     "summary": "1 fewer home available (7 → 6)",
+     "type": "inventory_down"
+    },
+    {
+     "date": "2026-11-10",
+     "dateText": "Nov 10, 2026",
+     "summary": "Top of range fell ($369,990 → $359,990)",
+     "type": "price_ceiling_change"
+    },
+    {
+     "date": "2026-10-26",
+     "dateText": "Oct 26, 2026",
+     "summary": "Top of range fell ($419,990 → $369,990)",
+     "type": "price_ceiling_change"
+    },
+    {
+     "date": "2026-10-25",
+     "dateText": "Oct 25, 2026",
+     "summary": "1 fewer home available (8 → 7)",
+     "type": "inventory_down"
+    },
+    {
+     "date": "2026-10-20",
+     "dateText": "Oct 20, 2026",
+     "summary": "1 fewer home available (9 → 8)",
+     "type": "inventory_down"
+    },
+    {
+     "date": "2026-10-11",
+     "dateText": "Oct 11, 2026",
+     "summary": "1 more home available (8 → 9)",
+     "type": "inventory_up"
+    },
+    {
+     "date": "2026-10-10",
+     "dateText": "Oct 10, 2026",
+     "summary": "Starting price dropped $15,000 ($314,990 → $299,990)",
+     "type": "price_drop"
+    },
+    {
+     "date": "2026-10-07",
+     "dateText": "Oct 7, 2026",
+     "summary": "Starting price dropped $5,000 ($319,990 → $314,990)",
+     "type": "price_drop"
+    }
+   ],
+   "changeText": "-20.0%"
+  },
+  {
+   "id": "ryan-homes-bethel-ridge-single-family-homes",
+   "slug": "bethel-ridge-single-family-homes",
+   "name": "Bethel Ridge Single-Family Homes",
+   "builder": "Ryan Homes",
+   "builderSlug": "ryan-homes",
+   "city": "Goodlettsville",
+   "county": "Sumner",
+   "status": "Now Selling",
+   "listed": true,
+   "lastSeen": "2026-12-10",
+   "lastSeenText": "Dec 10, 2026",
+   "trackedSince": "2026-06-15",
+   "trackedSinceText": "Jun 15, 2026",
+   "sourceUrl": "https://www.ryanhomes.com/bethelridgesf",
+   "priceFrom": 329990,
+   "priceFromText": "$329,990",
+   "priceTo": 377990,
+   "priceToText": "$377,990",
+   "firstPrice": 352990,
+   "firstPriceText": "$352,990",
+   "firstPriceDate": "2026-06-15",
+   "firstPriceDateText": "Jun 15, 2026",
+   "lastPriceText": "$329,990",
+   "changePct": -6.5,
+   "sqftMin": 1533,
+   "sqftMax": 2540,
+   "sqftText": "1,533–2,540",
+   "hoa": null,
+   "hoaText": null,
+   "available": 1,
+   "readyNow": 0,
+   "incentive": null,
+   "incentiveText": null,
+   "salesOffice": {
+    "address": null,
+    "city": null,
+    "phone": null
+   },
+   "priceHistory": [
+    [
+     "2026-06-15",
+     352990
+    ],
+    [
+     "2026-07-21",
+     345990
+    ],
+    [
+     "2026-10-01",
+     332990
+    ],
+    [
+     "2026-11-05",
+     329990
+    ],
+    [
+     "2026-11-24",
+     332990
+    ],
+    [
+     "2026-12-09",
+     329990
+    ],
+    [
+     "2026-12-10",
+     329990
+    ]
+   ],
+   "priceChangeCount": 5,
+   "homes": [
+    {
+     "address": "Elder plan (address not posted)",
+     "plan": "Elder",
+     "price": 368000,
+     "priceText": "$368,000",
+     "sqft": 2176,
+     "sqftText": "2,176",
+     "beds": 4,
+     "baths": 2,
+     "ppsf": 169,
+     "ready": false,
+     "moveIn": "2027-03",
+     "moveInText": "Mar 2027",
+     "reduction": null,
+     "reductionText": null,
+     "firstSeen": "2026-11-06",
+     "firstSeenText": "Nov 6, 2026",
+     "sinceTrackingStart": false,
+     "daysTracked": 34,
+     "priceChanges": 0,
+     "firstPrice": 368000,
+     "firstPriceText": "$368,000",
+     "cutTotal": null,
+     "cutTotalText": null,
+     "lastChangeText": null
+    }
+   ],
+   "plans": [
+    {
+     "name": "Tupelo",
+     "price": 329990,
+     "priceText": "$329,990",
+     "sqft": 1533,
+     "sqftText": "1,533",
+     "beds": 3,
+     "baths": 2,
+     "stories": null
+    },
+    {
+     "name": "Cedar",
+     "price": 344990,
+     "priceText": "$344,990",
+     "sqft": 1903,
+     "sqftText": "1,903",
+     "beds": 4,
+     "baths": 2,
+     "stories": null
+    },
+    {
+     "name": "Elder",
+     "price": 365990,
+     "priceText": "$365,990",
+     "sqft": 2203,
+     "sqftText": "2,203",
+     "beds": 4,
+     "baths": 2,
+     "stories": null
+    },
+    {
+     "name": "Hazel",
+     "price": 377990,
+     "priceText": "$377,990",
+     "sqft": 2540,
+     "sqftText": "2,540",
+     "beds": 5,
+     "baths": 3,
+     "stories": null
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-12-09",
+     "dateText": "Dec 9, 2026",
+     "summary": "Top of range fell ($380,990 → $377,990)",
+     "type": "price_ceiling_change"
+    },
+    {
+     "date": "2026-12-09",
+     "dateText": "Dec 9, 2026",
+     "summary": "Starting price dropped $3,000 ($332,990 → $329,990)",
+     "type": "price_drop"
+    },
+    {
+     "date": "2026-11-05",
+     "dateText": "Nov 5, 2026",
+     "summary": "Top of range fell ($378,990 → $365,990)",
+     "type": "price_ceiling_change"
+    },
+    {
+     "date": "2026-11-05",
+     "dateText": "Nov 5, 2026",
+     "summary": "Starting price dropped $3,000 ($332,990 → $329,990)",
+     "type": "price_drop"
+    },
+    {
+     "date": "2026-10-03",
+     "dateText": "Oct 3, 2026",
+     "summary": "1 more home available (0 → 1)",
+     "type": "inventory_up"
+    },
+    {
+     "date": "2026-10-02",
+     "dateText": "Oct 2, 2026",
+     "summary": "1 fewer home available (1 → 0)",
+     "type": "inventory_down"
+    },
+    {
+     "date": "2026-10-01",
+     "dateText": "Oct 1, 2026",
+     "summary": "Top of range fell ($383,990 → $378,990)",
+     "type": "price_ceiling_change"
+    },
+    {
+     "date": "2026-10-01",
+     "dateText": "Oct 1, 2026",
+     "summary": "Starting price dropped $13,000 ($345,990 → $332,990)",
+     "type": "price_drop"
+    },
+    {
+     "date": "2026-07-21",
+     "dateText": "Jul 21, 2026",
+     "summary": "Top of range fell ($407,990 → $383,990)",
+     "type": "price_ceiling_change"
+    },
+    {
+     "date": "2026-07-21",
+     "dateText": "Jul 21, 2026",
+     "summary": "Starting price dropped $7,000 ($352,990 → $345,990)",
+     "type": "price_drop"
+    }
+   ],
+   "changeText": "-6.5%"
+  },
+  {
+   "id": "ryan-homes-bethel-ridge-townhomes",
+   "slug": "bethel-ridge-townhomes",
+   "name": "Bethel Ridge Townhomes",
+   "builder": "Ryan Homes",
+   "builderSlug": "ryan-homes",
+   "city": "Goodlettsville",
+   "county": "Sumner",
+   "status": "Now Selling",
+   "listed": true,
+   "lastSeen": "2026-12-10",
+   "lastSeenText": "Dec 10, 2026",
+   "trackedSince": "2026-06-15",
+   "trackedSinceText": "Jun 15, 2026",
+   "sourceUrl": "https://www.ryanhomes.com/bethelridgetownhomes",
+   "priceFrom": 257990,
+   "priceFromText": "$257,990",
+   "priceTo": 257990,
+   "priceToText": "$257,990",
+   "firstPrice": 264990,
+   "firstPriceText": "$264,990",
+   "firstPriceDate": "2026-06-15",
+   "firstPriceDateText": "Jun 15, 2026",
+   "lastPriceText": "$257,990",
+   "changePct": -2.6,
+   "sqftMin": 1442,
+   "sqftMax": 1442,
+   "sqftText": "1,442",
+   "hoa": null,
+   "hoaText": null,
+   "available": 1,
+   "readyNow": 0,
+   "incentive": null,
+   "incentiveText": null,
+   "salesOffice": {
+    "address": null,
+    "city": null,
+    "phone": null
+   },
+   "priceHistory": [
+    [
+     "2026-06-15",
+     264990
+    ],
+    [
+     "2026-07-02",
+     262990
+    ],
+    [
+     "2026-07-21",
+     257990
+    ],
+    [
+     "2026-07-29",
+     262990
+    ],
+    [
+     "2026-10-21",
+     264990
+    ],
+    [
+     "2026-11-07",
+     259990
+    ],
+    [
+     "2026-11-21",
+     257990
+    ],
+    [
+     "2026-12-10",
+     257990
+    ]
+   ],
+   "priceChangeCount": 6,
+   "homes": [
+    {
+     "address": "Poplar plan (address not posted)",
+     "plan": "Poplar",
+     "price": 267855,
+     "priceText": "$267,855",
+     "sqft": 1442,
+     "sqftText": "1,442",
+     "beds": 3,
+     "baths": 2,
+     "ppsf": 186,
+     "ready": false,
+     "moveIn": "2027-02",
+     "moveInText": "Feb 2027",
+     "reduction": null,
+     "reductionText": null,
+     "firstSeen": "2026-12-03",
+     "firstSeenText": "Dec 3, 2026",
+     "sinceTrackingStart": false,
+     "daysTracked": 7,
+     "priceChanges": 0,
+     "firstPrice": 267855,
+     "firstPriceText": "$267,855",
+     "cutTotal": null,
+     "cutTotalText": null,
+     "lastChangeText": null
+    }
+   ],
+   "plans": [
+    {
+     "name": "Poplar",
+     "price": 257990,
+     "priceText": "$257,990",
+     "sqft": 1442,
+     "sqftText": "1,442",
+     "beds": 3,
+     "baths": 2,
+     "stories": null
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-12-09",
+     "dateText": "Dec 9, 2026",
+     "summary": "1 fewer home available (2 → 1)",
+     "type": "inventory_down"
+    },
+    {
+     "date": "2026-11-19",
+     "dateText": "Nov 19, 2026",
+     "summary": "1 more home available (0 → 1)",
+     "type": "inventory_up"
+    },
+    {
+     "date": "2026-11-18",
+     "dateText": "Nov 18, 2026",
+     "summary": "1 fewer home available (1 → 0)",
+     "type": "inventory_down"
+    },
+    {
+     "date": "2026-11-07",
+     "dateText": "Nov 7, 2026",
+     "summary": "Top of range fell ($264,990 → $259,990)",
+     "type": "price_ceiling_change"
+    },
+    {
+     "date": "2026-11-07",
+     "dateText": "Nov 7, 2026",
+     "summary": "Starting price dropped $5,000 ($264,990 → $259,990)",
+     "type": "price_drop"
+    },
+    {
+     "date": "2026-10-21",
+     "dateText": "Oct 21, 2026",
+     "summary": "Top of range rose ($262,990 → $264,990)",
+     "type": "price_ceiling_change"
+    },
+    {
+     "date": "2026-10-21",
+     "dateText": "Oct 21, 2026",
+     "summary": "Starting price rose $2,000 ($262,990 → $264,990)",
+     "type": "price_increase"
+    },
+    {
+     "date": "2026-10-13",
+     "dateText": "Oct 13, 2026",
+     "summary": "1 fewer home available (2 → 1)",
+     "type": "inventory_down"
+    },
+    {
+     "date": "2026-09-22",
+     "dateText": "Sep 22, 2026",
+     "summary": "1 more home available (1 → 2)",
+     "type": "inventory_up"
+    },
+    {
+     "date": "2026-09-12",
+     "dateText": "Sep 12, 2026",
+     "summary": "1 fewer home available (2 → 1)",
+     "type": "inventory_down"
+    }
+   ],
+   "changeText": "-2.6%"
+  },
+  {
+   "id": "ryan-homes-cedarside-townhomes-at-dry-creek",
+   "slug": "cedarside-townhomes-at-dry-creek",
+   "name": "Cedarside Townhomes at Dry Creek",
+   "builder": "Ryan Homes",
+   "builderSlug": "ryan-homes",
+   "city": "Goodlettsville",
+   "county": "Sumner",
+   "status": "Now Selling",
+   "listed": true,
+   "lastSeen": "2026-12-10",
+   "lastSeenText": "Dec 10, 2026",
+   "trackedSince": "2026-06-15",
+   "trackedSinceText": "Jun 15, 2026",
+   "sourceUrl": "https://www.ryanhomes.com/cedarside",
+   "priceFrom": 284990,
+   "priceFromText": "$284,990",
+   "priceTo": 284990,
+   "priceToText": "$284,990",
+   "firstPrice": 289990,
+   "firstPriceText": "$289,990",
+   "firstPriceDate": "2026-06-15",
+   "firstPriceDateText": "Jun 15, 2026",
+   "lastPriceText": "$284,990",
+   "changePct": -1.7,
+   "sqftMin": 1567,
+   "sqftMax": 1567,
+   "sqftText": "1,567",
+   "hoa": null,
+   "hoaText": null,
+   "available": 2,
+   "readyNow": 1,
+   "incentive": null,
+   "incentiveText": null,
+   "salesOffice": {
+    "address": null,
+    "city": null,
+    "phone": null
+   },
+   "priceHistory": [
+    [
+     "2026-06-15",
+     289990
+    ],
+    [
+     "2026-07-21",
+     284990
+    ],
+    [
+     "2026-08-29",
+     285990
+    ],
+    [
+     "2026-10-21",
+     286990
+    ],
+    [
+     "2026-11-14",
+     284990
+    ],
+    [
+     "2026-12-10",
+     284990
+    ]
+   ],
+   "priceChangeCount": 4,
+   "homes": [
+    {
+     "address": "Odessa plan (address not posted)",
+     "plan": "Odessa",
+     "price": 285000,
+     "priceText": "$285,000",
+     "sqft": 1567,
+     "sqftText": "1,567",
+     "beds": 3,
+     "baths": 2,
+     "ppsf": 182,
+     "ready": true,
+     "moveIn": "2026-12",
+     "moveInText": "Ready now",
+     "reduction": null,
+     "reductionText": null,
+     "firstSeen": "2026-11-10",
+     "firstSeenText": "Nov 10, 2026",
+     "sinceTrackingStart": false,
+     "daysTracked": 30,
+     "priceChanges": 0,
+     "firstPrice": 285000,
+     "firstPriceText": "$285,000",
+     "cutTotal": null,
+     "cutTotalText": null,
+     "lastChangeText": null
+    },
+    {
+     "address": "Odessa plan (address not posted)",
+     "plan": "Odessa",
+     "price": 288660,
+     "priceText": "$288,660",
+     "sqft": 1567,
+     "sqftText": "1,567",
+     "beds": 3,
+     "baths": 2,
+     "ppsf": 184,
+     "ready": false,
+     "moveIn": "2027-04",
+     "moveInText": "Apr 2027",
+     "reduction": null,
+     "reductionText": null,
+     "firstSeen": "2026-11-04",
+     "firstSeenText": "Nov 4, 2026",
+     "sinceTrackingStart": false,
+     "daysTracked": 36,
+     "priceChanges": 1,
+     "firstPrice": 286990,
+     "firstPriceText": "$286,990",
+     "cutTotal": null,
+     "cutTotalText": null,
+     "lastChangeText": "Raised $1,670 on Dec 9, 2026"
+    }
+   ],
+   "plans": [
+    {
+     "name": "Odessa",
+     "price": 284990,
+     "priceText": "$284,990",
+     "sqft": 1567,
+     "sqftText": "1,567",
+     "beds": 3,
+     "baths": 2,
+     "stories": null
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-12-09",
+     "dateText": "Dec 9, 2026",
+     "summary": "1 more home available (1 → 2)",
+     "type": "inventory_up"
+    },
+    {
+     "date": "2026-11-19",
+     "dateText": "Nov 19, 2026",
+     "summary": "1 more home available (0 → 1)",
+     "type": "inventory_up"
+    },
+    {
+     "date": "2026-11-18",
+     "dateText": "Nov 18, 2026",
+     "summary": "1 fewer home available (1 → 0)",
+     "type": "inventory_down"
+    },
+    {
+     "date": "2026-11-14",
+     "dateText": "Nov 14, 2026",
+     "summary": "Top of range fell ($286,990 → $284,990)",
+     "type": "price_ceiling_change"
+    },
+    {
+     "date": "2026-11-14",
+     "dateText": "Nov 14, 2026",
+     "summary": "Starting price dropped $2,000 ($286,990 → $284,990)",
+     "type": "price_drop"
+    },
+    {
+     "date": "2026-11-11",
+     "dateText": "Nov 11, 2026",
+     "summary": "1 fewer home available (2 → 1)",
+     "type": "inventory_down"
+    },
+    {
+     "date": "2026-11-04",
+     "dateText": "Nov 4, 2026",
+     "summary": "1 more home available (1 → 2)",
+     "type": "inventory_up"
+    },
+    {
+     "date": "2026-10-21",
+     "dateText": "Oct 21, 2026",
+     "summary": "Top of range rose ($285,990 → $286,990)",
+     "type": "price_ceiling_change"
+    },
+    {
+     "date": "2026-10-21",
+     "dateText": "Oct 21, 2026",
+     "summary": "Starting price rose $1,000 ($285,990 → $286,990)",
+     "type": "price_increase"
+    },
+    {
+     "date": "2026-09-04",
+     "dateText": "Sep 4, 2026",
+     "summary": "1 more home available (0 → 1)",
+     "type": "inventory_up"
+    }
+   ],
+   "changeText": "-1.7%"
+  },
+  {
+   "id": "ryan-homes-crutcher-station",
+   "slug": "crutcher-station",
+   "name": "Crutcher Station",
+   "builder": "Ryan Homes",
+   "builderSlug": "ryan-homes",
+   "city": "Hendersonville",
+   "county": "Sumner",
+   "status": "Now Selling",
+   "listed": true,
+   "lastSeen": "2026-12-10",
+   "lastSeenText": "Dec 10, 2026",
+   "trackedSince": "2026-06-15",
+   "trackedSinceText": "Jun 15, 2026",
+   "sourceUrl": "https://www.ryanhomes.com/crutcher-station",
+   "priceFrom": 544990,
+   "priceFromText": "$544,990",
+   "priceTo": 614990,
+   "priceToText": "$614,990",
+   "firstPrice": 569990,
+   "firstPriceText": "$569,990",
+   "firstPriceDate": "2026-06-15",
+   "firstPriceDateText": "Jun 15, 2026",
+   "lastPriceText": "$544,990",
+   "changePct": -4.4,
+   "sqftMin": 2718,
+   "sqftMax": 3306,
+   "sqftText": "2,718–3,306",
+   "hoa": null,
+   "hoaText": null,
+   "available": 0,
+   "readyNow": 0,
+   "incentive": null,
+   "incentiveText": null,
+   "salesOffice": {
+    "address": null,
+    "city": null,
+    "phone": null
+   },
+   "priceHistory": [
+    [
+     "2026-06-15",
+     569990
+    ],
+    [
+     "2026-06-19",
+     544990
+    ],
+    [
+     "2026-09-10",
+     552990
+    ],
+    [
+     "2026-09-22",
+     555990
+    ],
+    [
+     "2026-12-09",
+     544990
+    ],
+    [
+     "2026-12-10",
+     544990
+    ]
+   ],
+   "priceChangeCount": 4,
+   "homes": [],
+   "plans": [
+    {
+     "name": "Hudson",
+     "price": 544990,
+     "priceText": "$544,990",
+     "sqft": 2718,
+     "sqftText": "2,718",
+     "beds": 4,
+     "baths": 2,
+     "stories": null
+    },
+    {
+     "name": "Greenwood",
+     "price": 556990,
+     "priceText": "$556,990",
+     "sqft": 2739,
+     "sqftText": "2,739",
+     "beds": 4,
+     "baths": 2,
+     "stories": null
+    },
+    {
+     "name": "Lehigh",
+     "price": 592990,
+     "priceText": "$592,990",
+     "sqft": 3010,
+     "sqftText": "3,010",
+     "beds": 4,
+     "baths": 2,
+     "stories": null
+    },
+    {
+     "name": "Seneca",
+     "price": 614990,
+     "priceText": "$614,990",
+     "sqft": 3306,
+     "sqftText": "3,306",
+     "beds": 4,
+     "baths": 3,
+     "stories": null
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-12-09",
+     "dateText": "Dec 9, 2026",
+     "summary": "1 fewer home available (1 → 0)",
+     "type": "inventory_down"
+    },
+    {
+     "date": "2026-12-09",
+     "dateText": "Dec 9, 2026",
+     "summary": "Starting price dropped $11,000 ($555,990 → $544,990)",
+     "type": "price_drop"
+    },
+    {
+     "date": "2026-11-06",
+     "dateText": "Nov 6, 2026",
+     "summary": "1 more home available (0 → 1)",
+     "type": "inventory_up"
+    },
+    {
+     "date": "2026-11-04",
+     "dateText": "Nov 4, 2026",
+     "summary": "1 fewer home available (1 → 0)",
+     "type": "inventory_down"
+    },
+    {
+     "date": "2026-09-25",
+     "dateText": "Sep 25, 2026",
+     "summary": "1 more home available (0 → 1)",
+     "type": "inventory_up"
+    },
+    {
+     "date": "2026-09-22",
+     "dateText": "Sep 22, 2026",
+     "summary": "1 fewer home available (1 → 0)",
+     "type": "inventory_down"
+    },
+    {
+     "date": "2026-09-22",
+     "dateText": "Sep 22, 2026",
+     "summary": "Starting price rose $3,000 ($552,990 → $555,990)",
+     "type": "price_increase"
+    },
+    {
+     "date": "2026-09-12",
+     "dateText": "Sep 12, 2026",
+     "summary": "Top of range fell ($647,990 → $614,990)",
+     "type": "price_ceiling_change"
+    },
+    {
+     "date": "2026-09-10",
+     "dateText": "Sep 10, 2026",
+     "summary": "Starting price rose $8,000 ($544,990 → $552,990)",
+     "type": "price_increase"
+    },
+    {
+     "date": "2026-09-02",
+     "dateText": "Sep 2, 2026",
+     "summary": "1 fewer home available (2 → 1)",
+     "type": "inventory_down"
+    }
+   ],
+   "changeText": "-4.4%"
+  },
+  {
+   "id": "lgi-hickory-knoll",
+   "slug": "hickory-knoll",
+   "name": "Hickory Knoll",
+   "builder": "LGI Homes",
+   "builderSlug": "lgi-homes",
+   "city": "Hendersonville",
+   "county": "Sumner",
+   "status": "Active",
+   "listed": true,
+   "lastSeen": "2026-12-10",
+   "lastSeenText": "Dec 10, 2026",
+   "trackedSince": "2026-06-15",
+   "trackedSinceText": "Jun 15, 2026",
+   "sourceUrl": "https://www.lgihomes.com/tennessee/nashville/hickory-knoll",
+   "priceFrom": 499900,
+   "priceFromText": "$499,900",
+   "priceTo": 570900,
+   "priceToText": "$570,900",
+   "firstPrice": 499900,
+   "firstPriceText": "$499,900",
+   "firstPriceDate": "2026-08-19",
+   "firstPriceDateText": "Aug 19, 2026",
+   "lastPriceText": "$499,900",
+   "changePct": 0,
+   "sqftMin": 1638,
+   "sqftMax": 2794,
+   "sqftText": "1,638–2,794",
+   "hoa": null,
+   "hoaText": null,
+   "available": 0,
+   "readyNow": 0,
+   "incentive": null,
+   "incentiveText": null,
+   "salesOffice": {
+    "address": null,
+    "city": "Hendersonville",
+    "phone": "(855) 416-0937"
+   },
+   "priceHistory": [
+    [
+     "2026-08-19",
+     499900
+    ],
+    [
+     "2026-12-10",
+     499900
+    ]
+   ],
+   "priceChangeCount": 0,
+   "homes": [],
+   "plans": [
+    {
+     "name": "Dolly",
+     "price": null,
+     "priceText": "—",
+     "sqft": null,
+     "sqftText": null,
+     "beds": 3,
+     "baths": 2,
+     "stories": 1
+    },
+    {
+     "name": "Johnson",
+     "price": null,
+     "priceText": "—",
+     "sqft": null,
+     "sqftText": null,
+     "beds": 3,
+     "baths": 2.5,
+     "stories": 2
+    },
+    {
+     "name": "Morris",
+     "price": null,
+     "priceText": "—",
+     "sqft": null,
+     "sqftText": null,
+     "beds": 4,
+     "baths": 2.5,
+     "stories": 2
+    },
+    {
+     "name": "Paisley",
+     "price": null,
+     "priceText": "—",
+     "sqft": null,
+     "sqftText": null,
+     "beds": 4,
+     "baths": 3,
+     "stories": 1
+    },
+    {
+     "name": "Stapleton",
+     "price": null,
+     "priceText": "—",
+     "sqft": null,
+     "sqftText": null,
+     "beds": 4,
+     "baths": 2.5,
+     "stories": 2
+    },
+    {
+     "name": "Wilson",
+     "price": null,
+     "priceText": "—",
+     "sqft": null,
+     "sqftText": null,
+     "beds": 4,
+     "baths": 3,
+     "stories": 2
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-10-04",
+     "dateText": "Oct 4, 2026",
+     "summary": "Status: Immediate Move-in → Active",
+     "type": "status_change"
+    },
+    {
+     "date": "2026-10-04",
+     "dateText": "Oct 4, 2026",
+     "summary": "Top of range rose ($569,900 → $570,900)",
+     "type": "price_ceiling_change"
+    }
+   ],
+   "changeText": "0.0%"
+  },
+  {
+   "id": "lennar-blackwood-farms",
+   "slug": "blackwood-farms",
+   "name": "Blackwood Farms",
+   "builder": "Lennar",
+   "builderSlug": "lennar",
+   "city": "Springfield",
+   "county": "Robertson",
+   "status": "Now Selling",
+   "listed": true,
+   "lastSeen": "2026-12-10",
+   "lastSeenText": "Dec 10, 2026",
+   "trackedSince": "2026-06-15",
+   "trackedSinceText": "Jun 15, 2026",
+   "sourceUrl": "https://www.lennar.com/new-homes/tennessee/nashville/springfield/blackwood-farms",
+   "priceFrom": 462990,
+   "priceFromText": "$462,990",
+   "priceTo": 484990,
+   "priceToText": "$484,990",
+   "firstPrice": 414990,
+   "firstPriceText": "$414,990",
+   "firstPriceDate": "2026-09-25",
+   "firstPriceDateText": "Sep 25, 2026",
+   "lastPriceText": "$462,990",
+   "changePct": 11.6,
+   "sqftMin": 1673,
+   "sqftMax": 2769,
+   "sqftText": "1,673–2,769",
+   "hoa": null,
+   "hoaText": null,
+   "available": 2,
+   "readyNow": 2,
+   "incentive": 30995,
+   "incentiveText": "$30,995",
+   "salesOffice": {
+    "address": "Memorial Blvd & Blackwood Rd",
+    "city": "Springfield",
+    "phone": null
+   },
+   "priceHistory": [
+    [
+     "2026-09-25",
+     414990
+    ],
+    [
+     "2026-09-30",
+     469990
+    ],
+    [
+     "2026-10-20",
+     462990
+    ],
+    [
+     "2026-11-09",
+     399990
+    ],
+    [
+     "2026-11-10",
+     462990
+    ],
+    [
+     "2026-11-24",
+     399990
+    ],
+    [
+     "2026-12-04",
+     462990
+    ],
+    [
+     "2026-12-10",
+     462990
+    ]
+   ],
+   "priceChangeCount": 6,
+   "homes": [
+    {
+     "address": "3244 Dewberry Ridge Lane",
+     "plan": "Mayflower",
+     "price": 462990,
+     "priceText": "$462,990",
+     "sqft": 2476,
+     "sqftText": "2,476",
+     "beds": 4,
+     "baths": 3,
+     "ppsf": 187,
+     "ready": true,
+     "moveIn": null,
+     "moveInText": "Ready now",
+     "reduction": 30995,
+     "reductionText": "$30,995",
+     "firstSeen": "2026-11-01",
+     "firstSeenText": "Nov 1, 2026",
+     "sinceTrackingStart": false,
+     "daysTracked": 39,
+     "priceChanges": 0,
+     "firstPrice": 462990,
+     "firstPriceText": "$462,990",
+     "cutTotal": null,
+     "cutTotalText": null,
+     "lastChangeText": null
+    },
+    {
+     "address": "3258 Dewberry Ridge Lane",
+     "plan": "Kingston",
+     "price": 484990,
+     "priceText": "$484,990",
+     "sqft": 2769,
+     "sqftText": "2,769",
+     "beds": 5,
+     "baths": 3,
+     "ppsf": 175,
+     "ready": true,
+     "moveIn": null,
+     "moveInText": "Ready now",
+     "reduction": 30995,
+     "reductionText": "$30,995",
+     "firstSeen": "2026-11-01",
+     "firstSeenText": "Nov 1, 2026",
+     "sinceTrackingStart": false,
+     "daysTracked": 39,
+     "priceChanges": 0,
+     "firstPrice": 484990,
+     "firstPriceText": "$484,990",
+     "cutTotal": null,
+     "cutTotalText": null,
+     "lastChangeText": null
+    }
+   ],
+   "plans": [
+    {
+     "name": "Mayflower",
+     "price": 479990,
+     "priceText": "$479,990",
+     "sqft": 2476,
+     "sqftText": "2,476",
+     "beds": 4,
+     "baths": 3,
+     "stories": null
+    },
+    {
+     "name": "Kingston",
+     "price": 499990,
+     "priceText": "$499,990",
+     "sqft": 2769,
+     "sqftText": "2,769",
+     "beds": 5,
+     "baths": 3,
+     "stories": null
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-11-10",
+     "dateText": "Nov 10, 2026",
+     "summary": "Deepest price cut shrank ($55,000 → $30,995)",
+     "type": "incentive_eased"
+    },
+    {
+     "date": "2026-11-10",
+     "dateText": "Nov 10, 2026",
+     "summary": "1 fewer home available (3 → 2)",
+     "type": "inventory_down"
+    },
+    {
+     "date": "2026-11-10",
+     "dateText": "Nov 10, 2026",
+     "summary": "Starting price rose $63,000 ($399,990 → $462,990)",
+     "type": "price_increase"
+    },
+    {
+     "date": "2026-11-09",
+     "dateText": "Nov 9, 2026",
+     "summary": "Deepest price cut grew ($30,995 → $55,000)",
+     "type": "incentive_deepened"
+    },
+    {
+     "date": "2026-11-09",
+     "dateText": "Nov 9, 2026",
+     "summary": "1 new move-in-ready home(s) (2 → 3)",
+     "type": "new_move_in_ready"
+    },
+    {
+     "date": "2026-11-09",
+     "dateText": "Nov 9, 2026",
+     "summary": "1 more home available (2 → 3)",
+     "type": "inventory_up"
+    },
+    {
+     "date": "2026-11-09",
+     "dateText": "Nov 9, 2026",
+     "summary": "Starting price dropped $63,000 ($462,990 → $399,990)",
+     "type": "price_drop"
+    },
+    {
+     "date": "2026-11-01",
+     "dateText": "Nov 1, 2026",
+     "summary": "New incentive: “Limited-time offer”",
+     "type": "new_incentive"
+    },
+    {
+     "date": "2026-11-01",
+     "dateText": "Nov 1, 2026",
+     "summary": "Deepest price cut grew ($0 → $30,995)",
+     "type": "incentive_deepened"
+    },
+    {
+     "date": "2026-11-01",
+     "dateText": "Nov 1, 2026",
+     "summary": "2 new move-in-ready home(s) (0 → 2)",
+     "type": "new_move_in_ready"
+    }
+   ],
+   "changeText": "+11.6%"
+  },
+  {
+   "id": "calista-farms",
+   "slug": "calista-farms",
+   "name": "Calista Farms",
+   "builder": "Davidson Homes",
+   "builderSlug": "davidson-homes",
+   "city": "White House",
+   "county": "Robertson",
+   "status": "New Phase",
+   "listed": true,
+   "lastSeen": "2026-12-10",
+   "lastSeenText": "Dec 10, 2026",
+   "trackedSince": "2026-08-20",
+   "trackedSinceText": "Aug 20, 2026",
+   "sourceUrl": "https://www.davidsonhomes.com/states/tennessee/nashville-market-area/white-house/calista-farms/",
+   "priceFrom": 336900,
+   "priceFromText": "$336,900",
+   "priceTo": 440900,
+   "priceToText": "$440,900",
+   "firstPrice": 336900,
+   "firstPriceText": "$336,900",
+   "firstPriceDate": "2026-08-20",
+   "firstPriceDateText": "Aug 20, 2026",
+   "lastPriceText": "$336,900",
+   "changePct": 0,
+   "sqftMin": 1428,
+   "sqftMax": 2938,
+   "sqftText": "1,428–2,938",
+   "hoa": 25,
+   "hoaText": "$25",
+   "available": 1,
+   "readyNow": 0,
+   "incentive": null,
+   "incentiveText": null,
+   "salesOffice": {
+    "address": "1030 Tisdale Drive",
+    "city": "White House",
+    "phone": "6292054969"
+   },
+   "priceHistory": [
+    [
+     "2026-08-20",
+     336900
+    ],
+    [
+     "2026-12-10",
+     336900
+    ]
+   ],
+   "priceChangeCount": 0,
+   "homes": [
+    {
+     "address": "1571 Tisdale Drive",
+     "plan": "The Logan C",
+     "price": 424900,
+     "priceText": "$424,900",
+     "sqft": 2155,
+     "sqftText": "2,155",
+     "beds": 3,
+     "baths": 2,
+     "ppsf": 197,
+     "ready": false,
+     "moveIn": "2027-03",
+     "moveInText": "Mar 2027",
+     "reduction": null,
+     "reductionText": null,
+     "firstSeen": "2026-11-10",
+     "firstSeenText": "Nov 10, 2026",
+     "sinceTrackingStart": false,
+     "daysTracked": 30,
+     "priceChanges": 0,
+     "firstPrice": 424900,
+     "firstPriceText": "$424,900",
+     "cutTotal": null,
+     "cutTotalText": null,
+     "lastChangeText": null
+    }
+   ],
+   "plans": [
+    {
+     "name": "The Asheville C",
+     "price": 336900,
+     "priceText": "$336,900",
+     "sqft": 1428,
+     "sqftText": "1,428",
+     "beds": 3,
+     "baths": 2,
+     "stories": null
+    },
+    {
+     "name": "The Franklin C",
+     "price": 344900,
+     "priceText": "$344,900",
+     "sqft": 1556,
+     "sqftText": "1,556",
+     "beds": 3,
+     "baths": 2,
+     "stories": null
+    },
+    {
+     "name": "The Gordon A",
+     "price": 364900,
+     "priceText": "$364,900",
+     "sqft": 1972,
+     "sqftText": "1,972",
+     "beds": 3,
+     "baths": 2,
+     "stories": null
+    },
+    {
+     "name": "The Logan A",
+     "price": 376900,
+     "priceText": "$376,900",
+     "sqft": 2155,
+     "sqftText": "2,155",
+     "beds": 3,
+     "baths": 2,
+     "stories": null
+    },
+    {
+     "name": "The Willow C",
+     "price": 394900,
+     "priceText": "$394,900",
+     "sqft": 2340,
+     "sqftText": "2,340",
+     "beds": 3,
+     "baths": 2,
+     "stories": null
+    },
+    {
+     "name": "The Ash A",
+     "price": 396900,
+     "priceText": "$396,900",
+     "sqft": 2417,
+     "sqftText": "2,417",
+     "beds": 3,
+     "baths": 2,
+     "stories": null
+    },
+    {
+     "name": "The Ash A Side-Entry",
+     "price": 403900,
+     "priceText": "$403,900",
+     "sqft": 2417,
+     "sqftText": "2,417",
+     "beds": 3,
+     "baths": 2,
+     "stories": null
+    },
+    {
+     "name": "The Henry A",
+     "price": 406900,
+     "priceText": "$406,900",
+     "sqft": 2655,
+     "sqftText": "2,655",
+     "beds": 4,
+     "baths": 2,
+     "stories": null
+    },
+    {
+     "name": "The Willow A Side-Entry",
+     "price": 417900,
+     "priceText": "$417,900",
+     "sqft": 2416,
+     "sqftText": "2,416",
+     "beds": 4,
+     "baths": 2,
+     "stories": null
+    },
+    {
+     "name": "The Ridgeport",
+     "price": 421900,
+     "priceText": "$421,900",
+     "sqft": 2882,
+     "sqftText": "2,882",
+     "beds": 4,
+     "baths": 2,
+     "stories": null
+    },
+    {
+     "name": "The Ridgeport B Side-Entry",
+     "price": 440900,
+     "priceText": "$440,900",
+     "sqft": 2938,
+     "sqftText": "2,938",
+     "beds": 4,
+     "baths": 2,
+     "stories": null
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-11-10",
+     "dateText": "Nov 10, 2026",
+     "summary": "1 more home available (0 → 1)",
+     "type": "inventory_up"
+    },
+    {
+     "date": "2026-11-06",
+     "dateText": "Nov 6, 2026",
+     "summary": "New incentive: “50% Off Of Options AND 3% Toward Closing Costs!*”",
+     "type": "new_incentive"
+    },
+    {
+     "date": "2026-11-05",
+     "dateText": "Nov 5, 2026",
+     "summary": "Incentive ended: “Rates as Low as 4.50% (6.091% APR)!”",
+     "type": "incentive_removed"
+    },
+    {
+     "date": "2026-11-04",
+     "dateText": "Nov 4, 2026",
+     "summary": "New incentive: “Rates as Low as 4.50% (6.091% APR)!”",
+     "type": "new_incentive"
+    },
+    {
+     "date": "2026-11-01",
+     "dateText": "Nov 1, 2026",
+     "summary": "Incentive ended: “Rates as Low as 4.50% (6.091% APR)!”",
+     "type": "incentive_removed"
+    },
+    {
+     "date": "2026-10-20",
+     "dateText": "Oct 20, 2026",
+     "summary": "1 fewer home available (1 → 0)",
+     "type": "inventory_down"
+    },
+    {
+     "date": "2026-10-17",
+     "dateText": "Oct 17, 2026",
+     "summary": "1 fewer home available (2 → 1)",
+     "type": "inventory_down"
+    },
+    {
+     "date": "2026-10-13",
+     "dateText": "Oct 13, 2026",
+     "summary": "Incentive ended: “Rates as Low as 3.99% (5.656%APR)!”",
+     "type": "incentive_removed"
+    },
+    {
+     "date": "2026-10-13",
+     "dateText": "Oct 13, 2026",
+     "summary": "New incentive: “Rates as Low as 4.50% (6.091% APR)!”",
+     "type": "new_incentive"
+    },
+    {
+     "date": "2026-10-11",
+     "dateText": "Oct 11, 2026",
+     "summary": "1 more home available (1 → 2)",
+     "type": "inventory_up"
+    }
+   ],
+   "changeText": "0.0%"
+  },
+  {
+   "id": "dorris-farm-at-willow-springs",
+   "slug": "dorris-farm-at-willow-springs",
+   "name": "Dorris Farm at Willow Springs",
+   "builder": "Goodall Homes",
+   "builderSlug": "goodall-homes",
+   "city": "White House",
+   "county": "Sumner",
+   "status": "Active",
+   "listed": true,
+   "lastSeen": "2026-12-10",
+   "lastSeenText": "Dec 10, 2026",
+   "trackedSince": "2026-08-20",
+   "trackedSinceText": "Aug 20, 2026",
+   "sourceUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/dorris-farm-at-willow-springs-by-goodall-homes",
+   "priceFrom": 435719,
+   "priceFromText": "$435,719",
+   "priceTo": 499695,
+   "priceToText": "$499,695",
+   "firstPrice": 411640,
+   "firstPriceText": "$411,640",
+   "firstPriceDate": "2026-08-20",
+   "firstPriceDateText": "Aug 20, 2026",
+   "lastPriceText": "$435,719",
+   "changePct": 5.8,
+   "sqftMin": 1479,
+   "sqftMax": 3043,
+   "sqftText": "1,479–3,043",
+   "hoa": null,
+   "hoaText": null,
+   "available": 12,
+   "readyNow": 10,
+   "incentive": 40100,
+   "incentiveText": "$40,100",
+   "salesOffice": {
+    "address": "761 Cedar Brook Dr",
+    "city": "White House",
+    "phone": "(615) 989 - 6223"
+   },
+   "priceHistory": [
+    [
+     "2026-08-20",
+     411640
+    ],
+    [
+     "2026-09-04",
+     399940
+    ],
+    [
+     "2026-10-08",
+     386640
+    ],
+    [
+     "2026-10-13",
+     432449
+    ],
+    [
+     "2026-11-19",
+     435719
+    ],
+    [
+     "2026-12-10",
+     435719
+    ]
+   ],
+   "priceChangeCount": 4,
+   "homes": [
+    {
+     "address": "176 Yuma Lane",
+     "plan": "The Canyon",
+     "price": 435719,
+     "priceText": "$435,719",
+     "sqft": 2561,
+     "sqftText": "2,561",
+     "beds": 4,
+     "baths": 3,
+     "ppsf": 170,
+     "ready": true,
+     "moveIn": "2026-12",
+     "moveInText": "Ready now",
+     "reduction": 40000,
+     "reductionText": "$40,000",
+     "firstSeen": "2026-08-20",
+     "firstSeenText": "Aug 20, 2026",
+     "sinceTrackingStart": true,
+     "daysTracked": 112,
+     "priceChanges": 2,
+     "firstPrice": 457569,
+     "firstPriceText": "$457,569",
+     "cutTotal": 25120,
+     "cutTotalText": "$25,120",
+     "lastChangeText": "Raised $3,270 on Nov 19, 2026"
+    },
+    {
+     "address": "441 Charlie Place",
+     "plan": "The Oxford",
+     "price": 440476,
+     "priceText": "$440,476",
+     "sqft": 2341,
+     "sqftText": "2,341",
+     "beds": 3,
+     "baths": 3,
+     "ppsf": 188,
+     "ready": true,
+     "moveIn": "2026-12",
+     "moveInText": "Ready now",
+     "reduction": 20000,
+     "reductionText": "$20,000",
+     "firstSeen": "2026-09-22",
+     "firstSeenText": "Sep 22, 2026",
+     "sinceTrackingStart": false,
+     "daysTracked": 79,
+     "priceChanges": 0,
+     "firstPrice": 440476,
+     "firstPriceText": "$440,476",
+     "cutTotal": null,
+     "cutTotalText": null,
+     "lastChangeText": null
+    },
+    {
+     "address": "153 Yuma Ln",
+     "plan": "The Winston",
+     "price": 449914,
+     "priceText": "$449,914",
+     "sqft": 2584,
+     "sqftText": "2,584",
+     "beds": 5,
+     "baths": 3,
+     "ppsf": 174,
+     "ready": true,
+     "moveIn": "2026-12",
+     "moveInText": "Ready now",
+     "reduction": 40100,
+     "reductionText": "$40,100",
+     "firstSeen": "2026-08-20",
+     "firstSeenText": "Aug 20, 2026",
+     "sinceTrackingStart": true,
+     "daysTracked": 112,
+     "priceChanges": 2,
+     "firstPrice": 473719,
+     "firstPriceText": "$473,719",
+     "cutTotal": 25000,
+     "cutTotalText": "$25,000",
+     "lastChangeText": "Raised $1,195 on Nov 19, 2026"
+    },
+    {
+     "address": "141 Yuma Ln",
+     "plan": "The Winston",
+     "price": 452564,
+     "priceText": "$452,564",
+     "sqft": 2584,
+     "sqftText": "2,584",
+     "beds": 5,
+     "baths": 3,
+     "ppsf": 175,
+     "ready": true,
+     "moveIn": "2026-12",
+     "moveInText": "Ready now",
+     "reduction": 40000,
+     "reductionText": "$40,000",
+     "firstSeen": "2026-08-20",
+     "firstSeenText": "Aug 20, 2026",
+     "sinceTrackingStart": true,
+     "daysTracked": 112,
+     "priceChanges": 5,
+     "firstPrice": 488069,
+     "firstPriceText": "$488,069",
+     "cutTotal": 40000,
+     "cutTotalText": "$40,000",
+     "lastChangeText": "Raised $3,200 on Dec 5, 2026"
+    },
+    {
+     "address": "509 Charlie Place",
+     "plan": "The Winston",
+     "price": 453203,
+     "priceText": "$453,203",
+     "sqft": 2584,
+     "sqftText": "2,584",
+     "beds": 3,
+     "baths": 2,
+     "ppsf": 175,
+     "ready": false,
+     "moveIn": "2027-01",
+     "moveInText": "Jan 2027",
+     "reduction": 40000,
+     "reductionText": "$40,000",
+     "firstSeen": "2026-08-22",
+     "firstSeenText": "Aug 22, 2026",
+     "sinceTrackingStart": false,
+     "daysTracked": 110,
+     "priceChanges": 2,
+     "firstPrice": 476908,
+     "firstPriceText": "$476,908",
+     "cutTotal": 25000,
+     "cutTotalText": "$25,000",
+     "lastChangeText": "Raised $1,295 on Nov 19, 2026"
+    },
+    {
+     "address": "145 Yuma Ln",
+     "plan": "The Stanford",
+     "price": 457286,
+     "priceText": "$457,286",
+     "sqft": 2264,
+     "sqftText": "2,264",
+     "beds": 4,
+     "baths": 3,
+     "ppsf": 202,
+     "ready": true,
+     "moveIn": "2026-12",
+     "moveInText": "Ready now",
+     "reduction": 15000,
+     "reductionText": "$15,000",
+     "firstSeen": "2026-08-20",
+     "firstSeenText": "Aug 20, 2026",
+     "sinceTrackingStart": true,
+     "daysTracked": 112,
+     "priceChanges": 2,
+     "firstPrice": 457286,
+     "firstPriceText": "$457,286",
+     "cutTotal": 10000,
+     "cutTotalText": "$10,000",
+     "lastChangeText": "Raised $10,000 on Dec 5, 2026"
+    },
+    {
+     "address": "161 Yuma Lane",
+     "plan": "The Cascade",
+     "price": 473674,
+     "priceText": "$473,674",
+     "sqft": 2884,
+     "sqftText": "2,884",
+     "beds": 5,
+     "baths": 4,
+     "ppsf": 164,
+     "ready": true,
+     "moveIn": "2026-12",
+     "moveInText": "Ready now",
+     "reduction": 40000,
+     "reductionText": "$40,000",
+     "firstSeen": "2026-08-20",
+     "firstSeenText": "Aug 20, 2026",
+     "sinceTrackingStart": true,
+     "daysTracked": 112,
+     "priceChanges": 2,
+     "firstPrice": 497999,
+     "firstPriceText": "$497,999",
+     "cutTotal": 25120,
+     "cutTotalText": "$25,120",
+     "lastChangeText": "Raised $795 on Nov 19, 2026"
+    },
+    {
+     "address": "184 Yuma Ln",
+     "plan": "The Brooke",
+     "price": 473970,
+     "priceText": "$473,970",
+     "sqft": 2417,
+     "sqftText": "2,417",
+     "beds": 4,
+     "baths": 3,
+     "ppsf": 196,
+     "ready": false,
+     "moveIn": "2027-02",
+     "moveInText": "Feb 2027",
+     "reduction": 40000,
+     "reductionText": "$40,000",
+     "firstSeen": "2026-08-20",
+     "firstSeenText": "Aug 20, 2026",
+     "sinceTrackingStart": true,
+     "daysTracked": 112,
+     "priceChanges": 1,
+     "firstPrice": 495602,
+     "firstPriceText": "$495,602",
+     "cutTotal": 21632,
+     "cutTotalText": "$21,632",
+     "lastChangeText": "Cut $21,632 on Nov 19, 2026"
+    },
+    {
+     "address": "221 Hampshire Way",
+     "plan": "The Canyon",
+     "price": 475465,
+     "priceText": "$475,465",
+     "sqft": 2561,
+     "sqftText": "2,561",
+     "beds": 4,
+     "baths": 2,
+     "ppsf": 186,
+     "ready": true,
+     "moveIn": "2026-12",
+     "moveInText": "Ready now",
+     "reduction": 15000,
+     "reductionText": "$15,000",
+     "firstSeen": "2026-08-26",
+     "firstSeenText": "Aug 26, 2026",
+     "sinceTrackingStart": false,
+     "daysTracked": 106,
+     "priceChanges": 0,
+     "firstPrice": 475465,
+     "firstPriceText": "$475,465",
+     "cutTotal": null,
+     "cutTotalText": null,
+     "lastChangeText": null
+    },
+    {
+     "address": "225 Hampshire Way",
+     "plan": "The Brooke",
+     "price": 484625,
+     "priceText": "$484,625",
+     "sqft": 2417,
+     "sqftText": "2,417",
+     "beds": 4,
+     "baths": 3,
+     "ppsf": 201,
+     "ready": true,
+     "moveIn": "2026-12",
+     "moveInText": "Ready now",
+     "reduction": 15000,
+     "reductionText": "$15,000",
+     "firstSeen": "2026-08-26",
+     "firstSeenText": "Aug 26, 2026",
+     "sinceTrackingStart": false,
+     "daysTracked": 106,
+     "priceChanges": 1,
+     "firstPrice": 484567,
+     "firstPriceText": "$484,567",
+     "cutTotal": null,
+     "cutTotalText": null,
+     "lastChangeText": "Raised $58 on Nov 19, 2026"
+    },
+    {
+     "address": "233 Hampshire Way",
+     "plan": "The Cascade",
+     "price": 499159,
+     "priceText": "$499,159",
+     "sqft": 2884,
+     "sqftText": "2,884",
+     "beds": 5,
+     "baths": 4,
+     "ppsf": 173,
+     "ready": true,
+     "moveIn": "2026-11",
+     "moveInText": "Ready now",
+     "reduction": 26000,
+     "reductionText": "$26,000",
+     "firstSeen": "2026-08-20",
+     "firstSeenText": "Aug 20, 2026",
+     "sinceTrackingStart": true,
+     "daysTracked": 112,
+     "priceChanges": 1,
+     "firstPrice": 510159,
+     "firstPriceText": "$510,159",
+     "cutTotal": 11000,
+     "cutTotalText": "$11,000",
+     "lastChangeText": "Cut $11,000 on Dec 5, 2026"
+    },
+    {
+     "address": "232 Hampshire Way",
+     "plan": "The Canyon",
+     "price": 499695,
+     "priceText": "$499,695",
+     "sqft": 2561,
+     "sqftText": "2,561",
+     "beds": 3,
+     "baths": 2,
+     "ppsf": 195,
+     "ready": true,
+     "moveIn": "2026-12",
+     "moveInText": "Ready now",
+     "reduction": 17000,
+     "reductionText": "$17,000",
+     "firstSeen": "2026-08-20",
+     "firstSeenText": "Aug 20, 2026",
+     "sinceTrackingStart": true,
+     "daysTracked": 112,
+     "priceChanges": 1,
+     "firstPrice": 493201,
+     "firstPriceText": "$493,201",
+     "cutTotal": null,
+     "cutTotalText": null,
+     "lastChangeText": "Raised $6,494 on Nov 19, 2026"
+    }
+   ],
+   "plans": [
+    {
+     "name": "The Winston",
+     "price": null,
+     "priceText": "—",
+     "sqft": 2584,
+     "sqftText": "2,584",
+     "beds": 3,
+     "baths": 2,
+     "stories": 2
+    },
+    {
+     "name": "The Alpine",
+     "price": null,
+     "priceText": "—",
+     "sqft": 1479,
+     "sqftText": "1,479",
+     "beds": 3,
+     "baths": 2,
+     "stories": 1
+    },
+    {
+     "name": "The Aspen",
+     "price": null,
+     "priceText": "—",
+     "sqft": 1688,
+     "sqftText": "1,688",
+     "beds": 3,
+     "baths": 2,
+     "stories": 1
+    },
+    {
+     "name": "The Aurora",
+     "price": null,
+     "priceText": "—",
+     "sqft": 1829,
+     "sqftText": "1,829",
+     "beds": 3,
+     "baths": 2,
+     "stories": 1
+    },
+    {
+     "name": "The Briar",
+     "price": null,
+     "priceText": "—",
+     "sqft": 2210,
+     "sqftText": "2,210",
+     "beds": 3,
+     "baths": 2,
+     "stories": 2
+    },
+    {
+     "name": "The Brooke",
+     "price": null,
+     "priceText": "—",
+     "sqft": 2417,
+     "sqftText": "2,417",
+     "beds": 4,
+     "baths": 3,
+     "stories": 2
+    },
+    {
+     "name": "The Canyon",
+     "price": null,
+     "priceText": "—",
+     "sqft": 2549,
+     "sqftText": "2,549",
+     "beds": 4,
+     "baths": 2,
+     "stories": 2
+    },
+    {
+     "name": "The Cascade",
+     "price": null,
+     "priceText": "—",
+     "sqft": 2884,
+     "sqftText": "2,884",
+     "beds": 5,
+     "baths": 4,
+     "stories": 2
+    },
+    {
+     "name": "The Cove",
+     "price": null,
+     "priceText": "—",
+     "sqft": 2952,
+     "sqftText": "2,952",
+     "beds": 6,
+     "baths": 4,
+     "stories": 2
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-12-10",
+     "dateText": "Dec 10, 2026",
+     "summary": "1 new move-in-ready home(s) (7 → 8)",
+     "type": "new_move_in_ready"
+    },
+    {
+     "date": "2026-12-09",
+     "dateText": "Dec 9, 2026",
+     "summary": "1 new move-in-ready home(s) (6 → 7)",
+     "type": "new_move_in_ready"
+    },
+    {
+     "date": "2026-12-07",
+     "dateText": "Dec 7, 2026",
+     "summary": "2 new move-in-ready home(s) (4 → 6)",
+     "type": "new_move_in_ready"
+    },
+    {
+     "date": "2026-12-05",
+     "dateText": "Dec 5, 2026",
+     "summary": "Incentive ended: “Special Price!! — Reduced by $25,000!!*”",
+     "type": "incentive_removed"
+    },
+    {
+     "date": "2026-12-05",
+     "dateText": "Dec 5, 2026",
+     "summary": "New incentive: “Special Price!! — Reduced by $26,000!!*”",
+     "type": "new_incentive"
+    },
+    {
+     "date": "2026-12-05",
+     "dateText": "Dec 5, 2026",
+     "summary": "Top of range fell ($510,159 → $499,695)",
+     "type": "price_ceiling_change"
+    },
+    {
+     "date": "2026-11-20",
+     "dateText": "Nov 20, 2026",
+     "summary": "Incentive ended: “Special Price!! — Reduced by $40,000!!*”",
+     "type": "incentive_removed"
+    },
+    {
+     "date": "2026-11-20",
+     "dateText": "Nov 20, 2026",
+     "summary": "Incentive ended: “+ $10K Closing Costs!”",
+     "type": "incentive_removed"
+    },
+    {
+     "date": "2026-11-20",
+     "dateText": "Nov 20, 2026",
+     "summary": "Incentive ended: “Special Price!! — Reduced by $30,000!*”",
+     "type": "incentive_removed"
+    },
+    {
+     "date": "2026-11-20",
+     "dateText": "Nov 20, 2026",
+     "summary": "New incentive: “Ask about a 5.49% Rate*!”",
+     "type": "new_incentive"
+    }
+   ],
+   "changeText": "+5.8%"
+  },
+  {
+   "id": "ryan-homes-highland-park-condos",
+   "slug": "highland-park-condos",
+   "name": "Highland Park Condos",
+   "builder": "Ryan Homes",
+   "builderSlug": "ryan-homes",
+   "city": "White House",
+   "county": "Robertson",
+   "status": "Now Selling",
+   "listed": true,
+   "lastSeen": "2026-12-10",
+   "lastSeenText": "Dec 10, 2026",
+   "trackedSince": "2026-06-15",
+   "trackedSinceText": "Jun 15, 2026",
+   "sourceUrl": "https://www.ryanhomes.com/highlandpark",
+   "priceFrom": 199990,
+   "priceFromText": "$199,990",
+   "priceTo": 212990,
+   "priceToText": "$212,990",
+   "firstPrice": 204990,
+   "firstPriceText": "$204,990",
+   "firstPriceDate": "2026-06-15",
+   "firstPriceDateText": "Jun 15, 2026",
+   "lastPriceText": "$199,990",
+   "changePct": -2.4,
+   "sqftMin": 931,
+   "sqftMax": 1102,
+   "sqftText": "931–1,102",
+   "hoa": null,
+   "hoaText": null,
+   "available": 1,
+   "readyNow": 0,
+   "incentive": null,
+   "incentiveText": null,
+   "salesOffice": {
+    "address": null,
+    "city": null,
+    "phone": null
+   },
+   "priceHistory": [
+    [
+     "2026-06-15",
+     204990
+    ],
+    [
+     "2026-08-13",
+     205990
+    ],
+    [
+     "2026-08-26",
+     207990
+    ],
+    [
+     "2026-09-03",
+     215990
+    ],
+    [
+     "2026-09-10",
+     216990
+    ],
+    [
+     "2026-09-22",
+     214990
+    ],
+    [
+     "2026-10-24",
+     209990
+    ],
+    [
+     "2026-11-20",
+     199990
+    ],
+    [
+     "2026-12-10",
+     199990
+    ]
+   ],
+   "priceChangeCount": 7,
+   "homes": [
+    {
+     "address": "Chestnut plan (address not posted)",
+     "plan": "Chestnut",
+     "price": 209990,
+     "priceText": "$209,990",
+     "sqft": 1102,
+     "sqftText": "1,102",
+     "beds": 3,
+     "baths": 2,
+     "ppsf": 191,
+     "ready": false,
+     "moveIn": "2027-04",
+     "moveInText": "Apr 2027",
+     "reduction": null,
+     "reductionText": null,
+     "firstSeen": "2026-11-17",
+     "firstSeenText": "Nov 17, 2026",
+     "sinceTrackingStart": false,
+     "daysTracked": 23,
+     "priceChanges": 1,
+     "firstPrice": 210990,
+     "firstPriceText": "$210,990",
+     "cutTotal": 1000,
+     "cutTotalText": "$1,000",
+     "lastChangeText": "Cut $1,000 on Nov 20, 2026"
+    }
+   ],
+   "plans": [
+    {
+     "name": "Beech",
+     "price": 199990,
+     "priceText": "$199,990",
+     "sqft": 931,
+     "sqftText": "931",
+     "beds": 2,
+     "baths": 2,
+     "stories": null
+    },
+    {
+     "name": "Chestnut",
+     "price": 212990,
+     "priceText": "$212,990",
+     "sqft": 1102,
+     "sqftText": "1,102",
+     "beds": 3,
+     "baths": 2,
+     "stories": null
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-11-20",
+     "dateText": "Nov 20, 2026",
+     "summary": "Top of range fell ($216,990 → $212,990)",
+     "type": "price_ceiling_change"
+    },
+    {
+     "date": "2026-11-20",
+     "dateText": "Nov 20, 2026",
+     "summary": "Starting price dropped $10,000 ($209,990 → $199,990)",
+     "type": "price_drop"
+    },
+    {
+     "date": "2026-11-19",
+     "dateText": "Nov 19, 2026",
+     "summary": "2 more homes available (0 → 2)",
+     "type": "inventory_up"
+    },
+    {
+     "date": "2026-11-19",
+     "dateText": "Nov 19, 2026",
+     "summary": "Top of range rose ($209,990 → $216,990)",
+     "type": "price_ceiling_change"
+    },
+    {
+     "date": "2026-11-18",
+     "dateText": "Nov 18, 2026",
+     "summary": "2 fewer homes available (2 → 0)",
+     "type": "inventory_down"
+    },
+    {
+     "date": "2026-11-18",
+     "dateText": "Nov 18, 2026",
+     "summary": "Top of range fell ($216,990 → $209,990)",
+     "type": "price_ceiling_change"
+    },
+    {
+     "date": "2026-11-17",
+     "dateText": "Nov 17, 2026",
+     "summary": "2 more homes available (0 → 2)",
+     "type": "inventory_up"
+    },
+    {
+     "date": "2026-11-10",
+     "dateText": "Nov 10, 2026",
+     "summary": "2 fewer homes available (2 → 0)",
+     "type": "inventory_down"
+    },
+    {
+     "date": "2026-11-03",
+     "dateText": "Nov 3, 2026",
+     "summary": "1 fewer home available (3 → 2)",
+     "type": "inventory_down"
+    },
+    {
+     "date": "2026-10-28",
+     "dateText": "Oct 28, 2026",
+     "summary": "1 more home available (2 → 3)",
+     "type": "inventory_up"
+    }
+   ],
+   "changeText": "-2.4%"
+  },
+  {
+   "id": "legacy-farms",
+   "slug": "legacy-farms",
+   "name": "Legacy Farms",
+   "builder": "D.R. Horton (Freedom Homes)",
+   "builderSlug": "dr-horton-freedom-homes",
+   "city": "White House",
+   "county": "Robertson",
+   "status": "Now Selling",
+   "listed": true,
+   "lastSeen": "2026-12-10",
+   "lastSeenText": "Dec 10, 2026",
+   "trackedSince": "2026-06-15",
+   "trackedSinceText": "Jun 15, 2026",
+   "sourceUrl": "https://www.drhorton.com/tennessee/nashville/white-house/legacy-farms",
+   "priceFrom": 340990,
+   "priceFromText": "$340,990",
+   "priceTo": 402990,
+   "priceToText": "$402,990",
+   "firstPrice": 339990,
+   "firstPriceText": "$339,990",
+   "firstPriceDate": "2026-06-15",
+   "firstPriceDateText": "Jun 15, 2026",
+   "lastPriceText": "$340,990",
+   "changePct": 0.3,
+   "sqftMin": 1402,
+   "sqftMax": 1883,
+   "sqftText": "1,402–1,883",
+   "hoa": null,
+   "hoaText": null,
+   "available": 0,
+   "readyNow": 0,
+   "incentive": null,
+   "incentiveText": null,
+   "salesOffice": {
+    "address": "2207 Quinn Drive",
+    "city": "White House",
+    "phone": "629-249-1487"
+   },
+   "priceHistory": [
+    [
+     "2026-06-15",
+     339990
+    ],
+    [
+     "2026-08-19",
+     340990
+    ],
+    [
+     "2026-12-10",
+     340990
+    ]
+   ],
+   "priceChangeCount": 1,
+   "homes": [],
+   "plans": [
+    {
+     "name": "Bowen",
+     "price": 340990,
+     "priceText": "$340,990",
+     "sqft": 1402,
+     "sqftText": "1,402",
+     "beds": 3,
+     "baths": 2,
+     "stories": 1
+    },
+    {
+     "name": "Astor",
+     "price": 345990,
+     "priceText": "$345,990",
+     "sqft": 1459,
+     "sqftText": "1,459",
+     "beds": 3,
+     "baths": 2,
+     "stories": 1
+    },
+    {
+     "name": "Jennings",
+     "price": 355990,
+     "priceText": "$355,990",
+     "sqft": 1550,
+     "sqftText": "1,550",
+     "beds": 3,
+     "baths": 2,
+     "stories": 1
+    },
+    {
+     "name": "Desmond",
+     "price": 365990,
+     "priceText": "$365,990",
+     "sqft": 1707,
+     "sqftText": "1,707",
+     "beds": 3,
+     "baths": 2,
+     "stories": 1
+    },
+    {
+     "name": "Arlington",
+     "price": 372990,
+     "priceText": "$372,990",
+     "sqft": 1588,
+     "sqftText": "1,588",
+     "beds": 3,
+     "baths": 2,
+     "stories": 1
+    },
+    {
+     "name": "Bristol",
+     "price": 382990,
+     "priceText": "$382,990",
+     "sqft": 1672,
+     "sqftText": "1,672",
+     "beds": 3,
+     "baths": 2,
+     "stories": 1
+    },
+    {
+     "name": "Edmon",
+     "price": 389990,
+     "priceText": "$389,990",
+     "sqft": 1821,
+     "sqftText": "1,821",
+     "beds": 4,
+     "baths": 2.5,
+     "stories": 2
+    },
+    {
+     "name": "Clifton",
+     "price": 392990,
+     "priceText": "$392,990",
+     "sqft": 1796,
+     "sqftText": "1,796",
+     "beds": 3,
+     "baths": 2,
+     "stories": 1
+    },
+    {
+     "name": "Dover",
+     "price": 402990,
+     "priceText": "$402,990",
+     "sqft": 1883,
+     "sqftText": "1,883",
+     "beds": 4,
+     "baths": 2,
+     "stories": 1
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-09-03",
+     "dateText": "Sep 3, 2026",
+     "summary": "Incentive ended: “Home of the week”",
+     "type": "incentive_removed"
+    }
+   ],
+   "changeText": "+0.3%"
+  },
+  {
+   "id": "moss-farm",
+   "slug": "moss-farm",
+   "name": "Moss Farm",
+   "builder": "Goodall Homes",
+   "builderSlug": "goodall-homes",
+   "city": "White House",
+   "county": "Robertson",
+   "status": "Active",
+   "listed": true,
+   "lastSeen": "2026-12-10",
+   "lastSeenText": "Dec 10, 2026",
+   "trackedSince": "2026-08-20",
+   "trackedSinceText": "Aug 20, 2026",
+   "sourceUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/moss-farm-by-goodall-homes",
+   "priceFrom": 424914,
+   "priceFromText": "$424,914",
+   "priceTo": 499783,
+   "priceToText": "$499,783",
+   "firstPrice": 436263,
+   "firstPriceText": "$436,263",
+   "firstPriceDate": "2026-08-20",
+   "firstPriceDateText": "Aug 20, 2026",
+   "lastPriceText": "$424,914",
+   "changePct": -2.6,
+   "sqftMin": 1479,
+   "sqftMax": 3570,
+   "sqftText": "1,479–3,570",
+   "hoa": null,
+   "hoaText": null,
+   "available": 6,
+   "readyNow": 6,
+   "incentive": 52000,
+   "incentiveText": "$52,000",
+   "salesOffice": {
+    "address": "2052 Layla Ln",
+    "city": "White House",
+    "phone": "(615) 989 - 6223"
+   },
+   "priceHistory": [
+    [
+     "2026-08-20",
+     436263
+    ],
+    [
+     "2026-08-27",
+     429263
+    ],
+    [
+     "2026-09-04",
+     399963
+    ],
+    [
+     "2026-09-22",
+     419977
+    ],
+    [
+     "2026-09-24",
+     409977
+    ],
+    [
+     "2026-10-13",
+     429102
+    ],
+    [
+     "2026-10-30",
+     409957
+    ],
+    [
+     "2026-11-01",
+     439242
+    ],
+    [
+     "2026-11-05",
+     439637
+    ],
+    [
+     "2026-11-20",
+     429637
+    ],
+    [
+     "2026-12-01",
+     424914
+    ],
+    [
+     "2026-12-10",
+     424914
+    ]
+   ],
+   "priceChangeCount": 10,
+   "homes": [
+    {
+     "address": "3011 Ventura Ave",
+     "plan": "The Stanford",
+     "price": 424914,
+     "priceText": "$424,914",
+     "sqft": 2264,
+     "sqftText": "2,264",
+     "beds": 4,
+     "baths": 3,
+     "ppsf": 188,
+     "ready": true,
+     "moveIn": "2026-11",
+     "moveInText": "Ready now",
+     "reduction": null,
+     "reductionText": null,
+     "firstSeen": "2026-12-01",
+     "firstSeenText": "Dec 1, 2026",
+     "sinceTrackingStart": false,
+     "daysTracked": 9,
+     "priceChanges": 0,
+     "firstPrice": 424914,
+     "firstPriceText": "$424,914",
+     "cutTotal": null,
+     "cutTotalText": null,
+     "lastChangeText": null
+    },
+    {
+     "address": "2163 Layla Lane",
+     "plan": "The Heartland",
+     "price": 429637,
+     "priceText": "$429,637",
+     "sqft": 2220,
+     "sqftText": "2,220",
+     "beds": 3,
+     "baths": 2,
+     "ppsf": 194,
+     "ready": true,
+     "moveIn": "2026-08",
+     "moveInText": "Ready now",
+     "reduction": 37000,
+     "reductionText": "$37,000",
+     "firstSeen": "2026-08-20",
+     "firstSeenText": "Aug 20, 2026",
+     "sinceTrackingStart": true,
+     "daysTracked": 112,
+     "priceChanges": 4,
+     "firstPrice": 451242,
+     "firstPriceText": "$451,242",
+     "cutTotal": 25000,
+     "cutTotalText": "$25,000",
+     "lastChangeText": "Cut $10,000 on Nov 20, 2026"
+    },
+    {
+     "address": "2213 Layla Lane",
+     "plan": "The Winston",
+     "price": 439289,
+     "priceText": "$439,289",
+     "sqft": 2584,
+     "sqftText": "2,584",
+     "beds": 5,
+     "baths": 3,
+     "ppsf": 170,
+     "ready": true,
+     "moveIn": "2026-07",
+     "moveInText": "Ready now",
+     "reduction": 52000,
+     "reductionText": "$52,000",
+     "firstSeen": "2026-08-20",
+     "firstSeenText": "Aug 20, 2026",
+     "sinceTrackingStart": true,
+     "daysTracked": 112,
+     "priceChanges": 4,
+     "firstPrice": 489594,
+     "firstPriceText": "$489,594",
+     "cutTotal": 52000,
+     "cutTotalText": "$52,000",
+     "lastChangeText": "Cut $2,000 on Nov 20, 2026"
+    },
+    {
+     "address": "2098 Layla Ln",
+     "plan": "The Stanford",
+     "price": 439642,
+     "priceText": "$439,642",
+     "sqft": 2264,
+     "sqftText": "2,264",
+     "beds": 4,
+     "baths": 3,
+     "ppsf": 194,
+     "ready": true,
+     "moveIn": "2026-09",
+     "moveInText": "Ready now",
+     "reduction": 37000,
+     "reductionText": "$37,000",
+     "firstSeen": "2026-08-20",
+     "firstSeenText": "Aug 20, 2026",
+     "sinceTrackingStart": true,
+     "daysTracked": 112,
+     "priceChanges": 3,
+     "firstPrice": 459647,
+     "firstPriceText": "$459,647",
+     "cutTotal": 22000,
+     "cutTotalText": "$22,000",
+     "lastChangeText": "Cut $7,000 on Nov 20, 2026"
+    },
+    {
+     "address": "2076 Layla Ln",
+     "plan": "The Brooke",
+     "price": 470123,
+     "priceText": "$470,123",
+     "sqft": 2417,
+     "sqftText": "2,417",
+     "beds": 4,
+     "baths": 3,
+     "ppsf": 195,
+     "ready": true,
+     "moveIn": "2026-10",
+     "moveInText": "Ready now",
+     "reduction": 27000,
+     "reductionText": "$27,000",
+     "firstSeen": "2026-08-20",
+     "firstSeenText": "Aug 20, 2026",
+     "sinceTrackingStart": true,
+     "daysTracked": 112,
+     "priceChanges": 2,
+     "firstPrice": 481370,
+     "firstPriceText": "$481,370",
+     "cutTotal": 12000,
+     "cutTotalText": "$12,000",
+     "lastChangeText": "Cut $12,000 on Dec 5, 2026"
+    },
+    {
+     "address": "2088 Layla Ln",
+     "plan": "The Colburn",
+     "price": 499783,
+     "priceText": "$499,783",
+     "sqft": 2846,
+     "sqftText": "2,846",
+     "beds": 5,
+     "baths": 4,
+     "ppsf": 176,
+     "ready": true,
+     "moveIn": "2026-09",
+     "moveInText": "Ready now",
+     "reduction": 34000,
+     "reductionText": "$34,000",
+     "firstSeen": "2026-08-20",
+     "firstSeenText": "Aug 20, 2026",
+     "sinceTrackingStart": true,
+     "daysTracked": 112,
+     "priceChanges": 3,
+     "firstPrice": 514288,
+     "firstPriceText": "$514,288",
+     "cutTotal": 19000,
+     "cutTotalText": "$19,000",
+     "lastChangeText": "Cut $19,000 on Dec 5, 2026"
+    }
+   ],
+   "plans": [
+    {
+     "name": "The Heartland",
+     "price": null,
+     "priceText": "—",
+     "sqft": 1765,
+     "sqftText": "1,765",
+     "beds": 3,
+     "baths": 2,
+     "stories": 1
+    },
+    {
+     "name": "The Colburn",
+     "price": null,
+     "priceText": "—",
+     "sqft": 2846,
+     "sqftText": "2,846",
+     "beds": 5,
+     "baths": 4,
+     "stories": 2
+    },
+    {
+     "name": "The Stanford",
+     "price": null,
+     "priceText": "—",
+     "sqft": 2269,
+     "sqftText": "2,269",
+     "beds": 3,
+     "baths": 3,
+     "stories": 2
+    },
+    {
+     "name": "The Winston",
+     "price": null,
+     "priceText": "—",
+     "sqft": 2584,
+     "sqftText": "2,584",
+     "beds": 3,
+     "baths": 2,
+     "stories": 2
+    },
+    {
+     "name": "The Alpine",
+     "price": null,
+     "priceText": "—",
+     "sqft": 1479,
+     "sqftText": "1,479",
+     "beds": 3,
+     "baths": 2,
+     "stories": 1
+    },
+    {
+     "name": "The Aspen",
+     "price": null,
+     "priceText": "—",
+     "sqft": 1688,
+     "sqftText": "1,688",
+     "beds": 3,
+     "baths": 2,
+     "stories": 1
+    },
+    {
+     "name": "The Aurora",
+     "price": null,
+     "priceText": "—",
+     "sqft": 1829,
+     "sqftText": "1,829",
+     "beds": 3,
+     "baths": 2,
+     "stories": 1
+    },
+    {
+     "name": "The Briar",
+     "price": null,
+     "priceText": "—",
+     "sqft": 2210,
+     "sqftText": "2,210",
+     "beds": 3,
+     "baths": 2,
+     "stories": 2
+    },
+    {
+     "name": "The Brooke",
+     "price": null,
+     "priceText": "—",
+     "sqft": 2417,
+     "sqftText": "2,417",
+     "beds": 4,
+     "baths": 3,
+     "stories": 2
+    },
+    {
+     "name": "The Canyon",
+     "price": null,
+     "priceText": "—",
+     "sqft": 2549,
+     "sqftText": "2,549",
+     "beds": 4,
+     "baths": 2,
+     "stories": 2
+    },
+    {
+     "name": "The Cascade",
+     "price": null,
+     "priceText": "—",
+     "sqft": 2884,
+     "sqftText": "2,884",
+     "beds": 5,
+     "baths": 4,
+     "stories": 2
+    },
+    {
+     "name": "The Cove",
+     "price": null,
+     "priceText": "—",
+     "sqft": 2952,
+     "sqftText": "2,952",
+     "beds": 6,
+     "baths": 4,
+     "stories": 2
+    },
+    {
+     "name": "The Delta",
+     "price": null,
+     "priceText": "—",
+     "sqft": 3179,
+     "sqftText": "3,179",
+     "beds": 5,
+     "baths": 4,
+     "stories": 2
+    },
+    {
+     "name": "The Denali",
+     "price": null,
+     "priceText": "—",
+     "sqft": 3555,
+     "sqftText": "3,555",
+     "beds": 5,
+     "baths": 3,
+     "stories": 2
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-12-05",
+     "dateText": "Dec 5, 2026",
+     "summary": "Incentive ended: “NEW FLOORPLAN!!”",
+     "type": "incentive_removed"
+    },
+    {
+     "date": "2026-12-05",
+     "dateText": "Dec 5, 2026",
+     "summary": "Incentive ended: “Special Price!! — Reduced by $15k + $15k Closing Costs!!*”",
+     "type": "incentive_removed"
+    },
+    {
+     "date": "2026-12-05",
+     "dateText": "Dec 5, 2026",
+     "summary": "Incentive ended: “+ $15K Closing Costs!”",
+     "type": "incentive_removed"
+    },
+    {
+     "date": "2026-12-05",
+     "dateText": "Dec 5, 2026",
+     "summary": "Incentive ended: “Special Price!! — Reduced by $15,000!!*”",
+     "type": "incentive_removed"
+    },
+    {
+     "date": "2026-12-05",
+     "dateText": "Dec 5, 2026",
+     "summary": "New incentive: “+ $10K in Closing Costs!”",
+     "type": "new_incentive"
+    },
+    {
+     "date": "2026-12-05",
+     "dateText": "Dec 5, 2026",
+     "summary": "New incentive: “Special Price!! — Reduced by $27,000!!*”",
+     "type": "new_incentive"
+    },
+    {
+     "date": "2026-12-05",
+     "dateText": "Dec 5, 2026",
+     "summary": "New incentive: “+ $10K Closing Costs!”",
+     "type": "new_incentive"
+    },
+    {
+     "date": "2026-12-05",
+     "dateText": "Dec 5, 2026",
+     "summary": "New incentive: “Special Price!! — Reduced by $34,000!!*”",
+     "type": "new_incentive"
+    },
+    {
+     "date": "2026-12-05",
+     "dateText": "Dec 5, 2026",
+     "summary": "Top of range fell ($518,783 → $499,783)",
+     "type": "price_ceiling_change"
+    },
+    {
+     "date": "2026-11-20",
+     "dateText": "Nov 20, 2026",
+     "summary": "Incentive ended: “Ask about 5.49% Rate*”",
+     "type": "incentive_removed"
+    }
+   ],
+   "changeText": "-2.6%"
+  },
+  {
+   "id": "lgi-springbrook-reserve",
+   "slug": "springbrook-reserve",
+   "name": "Springbrook Reserve",
+   "builder": "LGI Homes",
+   "builderSlug": "lgi-homes",
+   "city": "White House",
+   "county": "Robertson",
+   "status": "Move-in Ready",
+   "listed": true,
+   "lastSeen": "2026-12-10",
+   "lastSeenText": "Dec 10, 2026",
+   "trackedSince": "2026-06-15",
+   "trackedSinceText": "Jun 15, 2026",
+   "sourceUrl": "https://www.lgihomes.com/tennessee/nashville/springbrook-reserve",
+   "priceFrom": 459900,
+   "priceFromText": "$459,900",
+   "priceTo": 576900,
+   "priceToText": "$576,900",
+   "firstPrice": 459900,
+   "firstPriceText": "$459,900",
+   "firstPriceDate": "2026-08-19",
+   "firstPriceDateText": "Aug 19, 2026",
+   "lastPriceText": "$459,900",
+   "changePct": 0,
+   "sqftMin": 1644,
+   "sqftMax": 2794,
+   "sqftText": "1,644–2,794",
+   "hoa": null,
+   "hoaText": null,
+   "available": 0,
+   "readyNow": 0,
+   "incentive": null,
+   "incentiveText": null,
+   "salesOffice": {
+    "address": null,
+    "city": "White House",
+    "phone": "(833) 415-0812"
+   },
+   "priceHistory": [
+    [
+     "2026-08-19",
+     459900
+    ],
+    [
+     "2026-12-10",
+     459900
+    ]
+   ],
+   "priceChangeCount": 0,
+   "homes": [],
+   "plans": [
+    {
+     "name": "Chesney",
+     "price": null,
+     "priceText": "—",
+     "sqft": null,
+     "sqftText": null,
+     "beds": 3,
+     "baths": 2,
+     "stories": 1
+    },
+    {
+     "name": "Dolly",
+     "price": null,
+     "priceText": "—",
+     "sqft": null,
+     "sqftText": null,
+     "beds": 3,
+     "baths": 2,
+     "stories": 1
+    },
+    {
+     "name": "Johnson",
+     "price": null,
+     "priceText": "—",
+     "sqft": null,
+     "sqftText": null,
+     "beds": 3,
+     "baths": 2.5,
+     "stories": 2
+    },
+    {
+     "name": "Morris",
+     "price": null,
+     "priceText": "—",
+     "sqft": null,
+     "sqftText": null,
+     "beds": 4,
+     "baths": 2.5,
+     "stories": 2
+    },
+    {
+     "name": "Paisley",
+     "price": null,
+     "priceText": "—",
+     "sqft": null,
+     "sqftText": null,
+     "beds": 4,
+     "baths": 3,
+     "stories": 2
+    },
+    {
+     "name": "Stapleton",
+     "price": null,
+     "priceText": "—",
+     "sqft": null,
+     "sqftText": null,
+     "beds": 4,
+     "baths": 2.5,
+     "stories": 2
+    },
+    {
+     "name": "Wilson",
+     "price": null,
+     "priceText": "—",
+     "sqft": null,
+     "sqftText": null,
+     "beds": 4,
+     "baths": 3,
+     "stories": 2
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-10-04",
+     "dateText": "Oct 4, 2026",
+     "summary": "Status: New Floor Plans Available → Move-in Ready",
+     "type": "status_change"
+    },
+    {
+     "date": "2026-08-13",
+     "dateText": "Aug 13, 2026",
+     "summary": "Starting price dropped $6,000 ($215,900 → $209,900)",
+     "type": "price_drop"
+    },
+    {
+     "date": "2026-07-11",
+     "dateText": "Jul 11, 2026",
+     "summary": "Starting price rose $6,000 ($209,900 → $215,900)",
+     "type": "price_increase"
+    }
+   ],
+   "changeText": "0.0%"
+  },
+  {
+   "id": "ryan-homes-the-retreat-at-bridle-creek",
+   "slug": "the-retreat-at-bridle-creek",
+   "name": "The Retreat at Bridle Creek",
+   "builder": "Ryan Homes",
+   "builderSlug": "ryan-homes",
+   "city": "White House",
+   "county": "Robertson",
+   "status": "Now Selling",
+   "listed": true,
+   "lastSeen": "2026-12-10",
+   "lastSeenText": "Dec 10, 2026",
+   "trackedSince": "2026-06-15",
+   "trackedSinceText": "Jun 15, 2026",
+   "sourceUrl": "https://www.ryanhomes.com/retreatatbridlecreek",
+   "priceFrom": 424990,
+   "priceFromText": "$424,990",
+   "priceTo": 467990,
+   "priceToText": "$467,990",
+   "firstPrice": 409990,
+   "firstPriceText": "$409,990",
+   "firstPriceDate": "2026-06-15",
+   "firstPriceDateText": "Jun 15, 2026",
+   "lastPriceText": "$424,990",
+   "changePct": 3.7,
+   "sqftMin": 1907,
+   "sqftMax": 2739,
+   "sqftText": "1,907–2,739",
+   "hoa": null,
+   "hoaText": null,
+   "available": 1,
+   "readyNow": 0,
+   "incentive": null,
+   "incentiveText": null,
+   "salesOffice": {
+    "address": null,
+    "city": null,
+    "phone": null
+   },
+   "priceHistory": [
+    [
+     "2026-06-15",
+     409990
+    ],
+    [
+     "2026-09-25",
+     545000
+    ],
+    [
+     "2026-10-20",
+     535000
+    ],
+    [
+     "2026-11-19",
+     409990
+    ],
+    [
+     "2026-12-02",
+     419990
+    ],
+    [
+     "2026-12-05",
+     424990
+    ],
+    [
+     "2026-12-10",
+     424990
+    ]
+   ],
+   "priceChangeCount": 5,
+   "homes": [
+    {
+     "address": "Columbia plan (address not posted)",
+     "plan": "Columbia",
+     "price": 469015,
+     "priceText": "$469,015",
+     "sqft": 2423,
+     "sqftText": "2,423",
+     "beds": 3,
+     "baths": 2,
+     "ppsf": 194,
+     "ready": false,
+     "moveIn": "2027-04",
+     "moveInText": "Apr 2027",
+     "reduction": null,
+     "reductionText": null,
+     "firstSeen": "2026-12-09",
+     "firstSeenText": "Dec 9, 2026",
+     "sinceTrackingStart": false,
+     "daysTracked": 1,
+     "priceChanges": 0,
+     "firstPrice": 469015,
+     "firstPriceText": "$469,015",
+     "cutTotal": null,
+     "cutTotalText": null,
+     "lastChangeText": null
+    }
+   ],
+   "plans": [
+    {
+     "name": "Cumberland",
+     "price": 424990,
+     "priceText": "$424,990",
+     "sqft": 1907,
+     "sqftText": "1,907",
+     "beds": 3,
+     "baths": 2,
+     "stories": null
+    },
+    {
+     "name": "Columbia",
+     "price": 441990,
+     "priceText": "$441,990",
+     "sqft": 2423,
+     "sqftText": "2,423",
+     "beds": 3,
+     "baths": 2,
+     "stories": null
+    },
+    {
+     "name": "Hudson",
+     "price": 454990,
+     "priceText": "$454,990",
+     "sqft": 2718,
+     "sqftText": "2,718",
+     "beds": 4,
+     "baths": 2,
+     "stories": null
+    },
+    {
+     "name": "Greenwood",
+     "price": 467990,
+     "priceText": "$467,990",
+     "sqft": 2739,
+     "sqftText": "2,739",
+     "beds": 4,
+     "baths": 2,
+     "stories": null
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-12-09",
+     "dateText": "Dec 9, 2026",
+     "summary": "1 more home available (0 → 1)",
+     "type": "inventory_up"
+    },
+    {
+     "date": "2026-12-05",
+     "dateText": "Dec 5, 2026",
+     "summary": "Starting price rose $5,000 ($419,990 → $424,990)",
+     "type": "price_increase"
+    },
+    {
+     "date": "2026-11-19",
+     "dateText": "Nov 19, 2026",
+     "summary": "New community listed: The Retreat at Bridle Creek (White House)",
+     "type": "new_community"
+    },
+    {
+     "date": "2026-10-20",
+     "dateText": "Oct 20, 2026",
+     "summary": "Top of range fell ($545,000 → $535,000)",
+     "type": "price_ceiling_change"
+    },
+    {
+     "date": "2026-10-20",
+     "dateText": "Oct 20, 2026",
+     "summary": "Starting price dropped $10,000 ($545,000 → $535,000)",
+     "type": "price_drop"
+    },
+    {
+     "date": "2026-09-25",
+     "dateText": "Sep 25, 2026",
+     "summary": "Top of range rose ($472,990 → $545,000)",
+     "type": "price_ceiling_change"
+    },
+    {
+     "date": "2026-09-25",
+     "dateText": "Sep 25, 2026",
+     "summary": "Starting price rose $135,010 ($409,990 → $545,000)",
+     "type": "price_increase"
+    },
+    {
+     "date": "2026-09-02",
+     "dateText": "Sep 2, 2026",
+     "summary": "1 fewer home available (2 → 1)",
+     "type": "inventory_down"
+    },
+    {
+     "date": "2026-08-29",
+     "dateText": "Aug 29, 2026",
+     "summary": "1 fewer home available (3 → 2)",
+     "type": "inventory_down"
+    },
+    {
+     "date": "2026-07-02",
+     "dateText": "Jul 2, 2026",
+     "summary": "Top of range rose ($467,990 → $472,990)",
+     "type": "price_ceiling_change"
+    }
+   ],
+   "changeText": "+3.7%"
+  },
+  {
+   "id": "ryan-homes-cumberland-landing",
+   "slug": "cumberland-landing",
+   "name": "Cumberland Landing",
+   "builder": "Ryan Homes",
+   "builderSlug": "ryan-homes",
+   "city": "Gallatin",
+   "county": "Sumner",
+   "status": "No longer listed",
+   "listed": false,
+   "lastSeen": "2026-07-07",
+   "lastSeenText": "Jul 7, 2026",
+   "trackedSince": "2026-06-15",
+   "trackedSinceText": "Jun 15, 2026",
+   "sourceUrl": "https://www.ryanhomes.com/cumberlandlanding",
+   "priceFrom": null,
+   "priceFromText": null,
+   "priceTo": null,
+   "priceToText": null,
+   "firstPrice": 319990,
+   "firstPriceText": "$319,990",
+   "firstPriceDate": "2026-06-15",
+   "firstPriceDateText": "Jun 15, 2026",
+   "lastPriceText": "$319,990",
+   "changePct": null,
+   "sqftMin": null,
+   "sqftMax": null,
+   "sqftText": null,
+   "hoa": null,
+   "hoaText": null,
+   "available": 0,
+   "readyNow": 0,
+   "incentive": null,
+   "incentiveText": null,
+   "salesOffice": null,
+   "priceHistory": [
+    [
+     "2026-06-15",
+     319990
+    ],
+    [
+     "2026-07-07",
+     319990
+    ]
+   ],
+   "priceChangeCount": 0,
+   "homes": [],
+   "plans": [],
+   "events": [
+    {
+     "date": "2026-07-08",
+     "dateText": "Jul 8, 2026",
+     "summary": "No longer listed: Cumberland Landing (Gallatin) — sold out or removed",
+     "type": "delisted"
+    },
+    {
+     "date": "2026-06-15",
+     "dateText": "Jun 15, 2026",
+     "summary": "Top of range rose ($319,990 → $379,990)",
+     "type": "price_ceiling_change"
+    }
+   ],
+   "changeText": null
+  },
+  {
+   "id": "lennar-parkside-estates",
+   "slug": "parkside-estates",
+   "name": "Parkside Estates",
+   "builder": "Lennar",
+   "builderSlug": "lennar",
+   "city": "Portland",
+   "county": "Sumner",
+   "status": "No longer listed",
+   "listed": false,
+   "lastSeen": "2026-11-13",
+   "lastSeenText": "Nov 13, 2026",
+   "trackedSince": "2026-06-15",
+   "trackedSinceText": "Jun 15, 2026",
+   "sourceUrl": "https://www.lennar.com/new-homes/tennessee/nashville/portland/parkside-estates",
+   "priceFrom": null,
+   "priceFromText": null,
+   "priceTo": null,
+   "priceToText": null,
+   "firstPrice": 299000,
+   "firstPriceText": "$299,000",
+   "firstPriceDate": "2026-06-15",
+   "firstPriceDateText": "Jun 15, 2026",
+   "lastPriceText": "$299,990",
+   "changePct": null,
+   "sqftMin": 1507,
+   "sqftMax": 2170,
+   "sqftText": "1,507–2,170",
+   "hoa": null,
+   "hoaText": null,
+   "available": 0,
+   "readyNow": 0,
+   "incentive": null,
+   "incentiveText": null,
+   "salesOffice": null,
+   "priceHistory": [
+    [
+     "2026-06-15",
+     299000
+    ],
+    [
+     "2026-08-22",
+     299990
+    ],
+    [
+     "2026-11-13",
+     299990
+    ]
+   ],
+   "priceChangeCount": 1,
+   "homes": [],
+   "plans": [],
+   "events": [
+    {
+     "date": "2026-08-22",
+     "dateText": "Aug 22, 2026",
+     "summary": "New community listed: Parkside Estates (Portland)",
+     "type": "new_community"
+    },
+    {
+     "date": "2026-08-03",
+     "dateText": "Aug 3, 2026",
+     "summary": "Incentive ended: “Limited-time offer”",
+     "type": "incentive_removed"
+    },
+    {
+     "date": "2026-08-03",
+     "dateText": "Aug 3, 2026",
+     "summary": "Deepest price cut shrank ($32,000 → $0)",
+     "type": "incentive_eased"
+    },
+    {
+     "date": "2026-08-03",
+     "dateText": "Aug 3, 2026",
+     "summary": "1 fewer home available (1 → 0)",
+     "type": "inventory_down"
+    },
+    {
+     "date": "2026-07-21",
+     "dateText": "Jul 21, 2026",
+     "summary": "Deepest price cut grew ($2,000 → $32,000)",
+     "type": "incentive_deepened"
+    },
+    {
+     "date": "2026-07-21",
+     "dateText": "Jul 21, 2026",
+     "summary": "Top of range fell ($329,990 → $299,990)",
+     "type": "price_ceiling_change"
+    },
+    {
+     "date": "2026-07-10",
+     "dateText": "Jul 10, 2026",
+     "summary": "Deepest price cut shrank ($17,000 → $2,000)",
+     "type": "incentive_eased"
+    },
+    {
+     "date": "2026-07-10",
+     "dateText": "Jul 10, 2026",
+     "summary": "1 fewer home available (2 → 1)",
+     "type": "inventory_down"
+    },
+    {
+     "date": "2026-07-07",
+     "dateText": "Jul 7, 2026",
+     "summary": "Deepest price cut grew ($2,000 → $17,000)",
+     "type": "incentive_deepened"
+    },
+    {
+     "date": "2026-07-07",
+     "dateText": "Jul 7, 2026",
+     "summary": "Top of range fell ($344,990 → $329,990)",
+     "type": "price_ceiling_change"
+    }
+   ],
+   "changeText": null
+  }
+ ],
+ "homes": [
+  {
+   "address": "Odessa plan (address not posted)",
+   "plan": "Odessa",
+   "price": 285000,
+   "priceText": "$285,000",
+   "sqft": 1567,
+   "sqftText": "1,567",
+   "beds": 3,
+   "baths": 2,
+   "ppsf": 182,
+   "ready": true,
+   "moveIn": "2026-12",
+   "moveInText": "Ready now",
+   "reduction": null,
+   "reductionText": null,
+   "firstSeen": "2026-11-10",
+   "firstSeenText": "Nov 10, 2026",
+   "sinceTrackingStart": false,
+   "daysTracked": 30,
+   "priceChanges": 0,
+   "firstPrice": 285000,
+   "firstPriceText": "$285,000",
+   "cutTotal": null,
+   "cutTotalText": null,
+   "lastChangeText": null,
+   "community": "Cedarside Townhomes at Dry Creek",
+   "communitySlug": "cedarside-townhomes-at-dry-creek",
+   "builder": "Ryan Homes",
+   "builderSlug": "ryan-homes",
+   "city": "Goodlettsville"
+  },
+  {
+   "address": "3011 Ventura Ave",
+   "plan": "The Stanford",
+   "price": 424914,
+   "priceText": "$424,914",
+   "sqft": 2264,
+   "sqftText": "2,264",
+   "beds": 4,
+   "baths": 3,
+   "ppsf": 188,
+   "ready": true,
+   "moveIn": "2026-11",
+   "moveInText": "Ready now",
+   "reduction": null,
+   "reductionText": null,
+   "firstSeen": "2026-12-01",
+   "firstSeenText": "Dec 1, 2026",
+   "sinceTrackingStart": false,
+   "daysTracked": 9,
+   "priceChanges": 0,
+   "firstPrice": 424914,
+   "firstPriceText": "$424,914",
+   "cutTotal": null,
+   "cutTotalText": null,
+   "lastChangeText": null,
+   "community": "Moss Farm",
+   "communitySlug": "moss-farm",
+   "builder": "Goodall Homes",
+   "builderSlug": "goodall-homes",
+   "city": "White House"
+  },
+  {
+   "address": "2163 Layla Lane",
+   "plan": "The Heartland",
+   "price": 429637,
+   "priceText": "$429,637",
+   "sqft": 2220,
+   "sqftText": "2,220",
+   "beds": 3,
+   "baths": 2,
+   "ppsf": 194,
+   "ready": true,
+   "moveIn": "2026-08",
+   "moveInText": "Ready now",
+   "reduction": 37000,
+   "reductionText": "$37,000",
+   "firstSeen": "2026-08-20",
+   "firstSeenText": "Aug 20, 2026",
+   "sinceTrackingStart": true,
+   "daysTracked": 112,
+   "priceChanges": 4,
+   "firstPrice": 451242,
+   "firstPriceText": "$451,242",
+   "cutTotal": 25000,
+   "cutTotalText": "$25,000",
+   "lastChangeText": "Cut $10,000 on Nov 20, 2026",
+   "community": "Moss Farm",
+   "communitySlug": "moss-farm",
+   "builder": "Goodall Homes",
+   "builderSlug": "goodall-homes",
+   "city": "White House"
+  },
+  {
+   "address": "253 Dante Drive",
+   "plan": "Mayflower",
+   "price": 429990,
+   "priceText": "$429,990",
+   "sqft": 2488,
+   "sqftText": "2,488",
+   "beds": 4,
+   "baths": 3,
+   "ppsf": 173,
+   "ready": true,
+   "moveIn": null,
+   "moveInText": "Ready now",
+   "reduction": 35995,
+   "reductionText": "$35,995",
+   "firstSeen": "2026-08-28",
+   "firstSeenText": "Aug 28, 2026",
+   "sinceTrackingStart": false,
+   "daysTracked": 104,
+   "priceChanges": 6,
+   "firstPrice": 494990,
+   "firstPriceText": "$494,990",
+   "cutTotal": 65000,
+   "cutTotalText": "$65,000",
+   "lastChangeText": "Cut $10,000 on Oct 20, 2026",
+   "community": "Avery Trace",
+   "communitySlug": "avery-trace",
+   "builder": "Lennar",
+   "builderSlug": "lennar",
+   "city": "Gallatin"
+  },
+  {
+   "address": "176 Yuma Lane",
+   "plan": "The Canyon",
+   "price": 435719,
+   "priceText": "$435,719",
+   "sqft": 2561,
+   "sqftText": "2,561",
+   "beds": 4,
+   "baths": 3,
+   "ppsf": 170,
+   "ready": true,
+   "moveIn": "2026-12",
+   "moveInText": "Ready now",
+   "reduction": 40000,
+   "reductionText": "$40,000",
+   "firstSeen": "2026-08-20",
+   "firstSeenText": "Aug 20, 2026",
+   "sinceTrackingStart": true,
+   "daysTracked": 112,
+   "priceChanges": 2,
+   "firstPrice": 457569,
+   "firstPriceText": "$457,569",
+   "cutTotal": 25120,
+   "cutTotalText": "$25,120",
+   "lastChangeText": "Raised $3,270 on Nov 19, 2026",
+   "community": "Dorris Farm at Willow Springs",
+   "communitySlug": "dorris-farm-at-willow-springs",
+   "builder": "Goodall Homes",
+   "builderSlug": "goodall-homes",
+   "city": "White House"
+  },
+  {
+   "address": "2213 Layla Lane",
+   "plan": "The Winston",
+   "price": 439289,
+   "priceText": "$439,289",
+   "sqft": 2584,
+   "sqftText": "2,584",
+   "beds": 5,
+   "baths": 3,
+   "ppsf": 170,
+   "ready": true,
+   "moveIn": "2026-07",
+   "moveInText": "Ready now",
+   "reduction": 52000,
+   "reductionText": "$52,000",
+   "firstSeen": "2026-08-20",
+   "firstSeenText": "Aug 20, 2026",
+   "sinceTrackingStart": true,
+   "daysTracked": 112,
+   "priceChanges": 4,
+   "firstPrice": 489594,
+   "firstPriceText": "$489,594",
+   "cutTotal": 52000,
+   "cutTotalText": "$52,000",
+   "lastChangeText": "Cut $2,000 on Nov 20, 2026",
+   "community": "Moss Farm",
+   "communitySlug": "moss-farm",
+   "builder": "Goodall Homes",
+   "builderSlug": "goodall-homes",
+   "city": "White House"
+  },
+  {
+   "address": "2098 Layla Ln",
+   "plan": "The Stanford",
+   "price": 439642,
+   "priceText": "$439,642",
+   "sqft": 2264,
+   "sqftText": "2,264",
+   "beds": 4,
+   "baths": 3,
+   "ppsf": 194,
+   "ready": true,
+   "moveIn": "2026-09",
+   "moveInText": "Ready now",
+   "reduction": 37000,
+   "reductionText": "$37,000",
+   "firstSeen": "2026-08-20",
+   "firstSeenText": "Aug 20, 2026",
+   "sinceTrackingStart": true,
+   "daysTracked": 112,
+   "priceChanges": 3,
+   "firstPrice": 459647,
+   "firstPriceText": "$459,647",
+   "cutTotal": 22000,
+   "cutTotalText": "$22,000",
+   "lastChangeText": "Cut $7,000 on Nov 20, 2026",
+   "community": "Moss Farm",
+   "communitySlug": "moss-farm",
+   "builder": "Goodall Homes",
+   "builderSlug": "goodall-homes",
+   "city": "White House"
+  },
+  {
+   "address": "441 Charlie Place",
+   "plan": "The Oxford",
+   "price": 440476,
+   "priceText": "$440,476",
+   "sqft": 2341,
+   "sqftText": "2,341",
+   "beds": 3,
+   "baths": 3,
+   "ppsf": 188,
+   "ready": true,
+   "moveIn": "2026-12",
+   "moveInText": "Ready now",
+   "reduction": 20000,
+   "reductionText": "$20,000",
+   "firstSeen": "2026-09-22",
+   "firstSeenText": "Sep 22, 2026",
+   "sinceTrackingStart": false,
+   "daysTracked": 79,
+   "priceChanges": 0,
+   "firstPrice": 440476,
+   "firstPriceText": "$440,476",
+   "cutTotal": null,
+   "cutTotalText": null,
+   "lastChangeText": null,
+   "community": "Dorris Farm at Willow Springs",
+   "communitySlug": "dorris-farm-at-willow-springs",
+   "builder": "Goodall Homes",
+   "builderSlug": "goodall-homes",
+   "city": "White House"
+  },
+  {
+   "address": "153 Yuma Ln",
+   "plan": "The Winston",
+   "price": 449914,
+   "priceText": "$449,914",
+   "sqft": 2584,
+   "sqftText": "2,584",
+   "beds": 5,
+   "baths": 3,
+   "ppsf": 174,
+   "ready": true,
+   "moveIn": "2026-12",
+   "moveInText": "Ready now",
+   "reduction": 40100,
+   "reductionText": "$40,100",
+   "firstSeen": "2026-08-20",
+   "firstSeenText": "Aug 20, 2026",
+   "sinceTrackingStart": true,
+   "daysTracked": 112,
+   "priceChanges": 2,
+   "firstPrice": 473719,
+   "firstPriceText": "$473,719",
+   "cutTotal": 25000,
+   "cutTotalText": "$25,000",
+   "lastChangeText": "Raised $1,195 on Nov 19, 2026",
+   "community": "Dorris Farm at Willow Springs",
+   "communitySlug": "dorris-farm-at-willow-springs",
+   "builder": "Goodall Homes",
+   "builderSlug": "goodall-homes",
+   "city": "White House"
+  },
+  {
+   "address": "141 Yuma Ln",
+   "plan": "The Winston",
+   "price": 452564,
+   "priceText": "$452,564",
+   "sqft": 2584,
+   "sqftText": "2,584",
+   "beds": 5,
+   "baths": 3,
+   "ppsf": 175,
+   "ready": true,
+   "moveIn": "2026-12",
+   "moveInText": "Ready now",
+   "reduction": 40000,
+   "reductionText": "$40,000",
+   "firstSeen": "2026-08-20",
+   "firstSeenText": "Aug 20, 2026",
+   "sinceTrackingStart": true,
+   "daysTracked": 112,
+   "priceChanges": 5,
+   "firstPrice": 488069,
+   "firstPriceText": "$488,069",
+   "cutTotal": 40000,
+   "cutTotalText": "$40,000",
+   "lastChangeText": "Raised $3,200 on Dec 5, 2026",
+   "community": "Dorris Farm at Willow Springs",
+   "communitySlug": "dorris-farm-at-willow-springs",
+   "builder": "Goodall Homes",
+   "builderSlug": "goodall-homes",
+   "city": "White House"
+  },
+  {
+   "address": "145 Yuma Ln",
+   "plan": "The Stanford",
+   "price": 457286,
+   "priceText": "$457,286",
+   "sqft": 2264,
+   "sqftText": "2,264",
+   "beds": 4,
+   "baths": 3,
+   "ppsf": 202,
+   "ready": true,
+   "moveIn": "2026-12",
+   "moveInText": "Ready now",
+   "reduction": 15000,
+   "reductionText": "$15,000",
+   "firstSeen": "2026-08-20",
+   "firstSeenText": "Aug 20, 2026",
+   "sinceTrackingStart": true,
+   "daysTracked": 112,
+   "priceChanges": 2,
+   "firstPrice": 457286,
+   "firstPriceText": "$457,286",
+   "cutTotal": 10000,
+   "cutTotalText": "$10,000",
+   "lastChangeText": "Raised $10,000 on Dec 5, 2026",
+   "community": "Dorris Farm at Willow Springs",
+   "communitySlug": "dorris-farm-at-willow-springs",
+   "builder": "Goodall Homes",
+   "builderSlug": "goodall-homes",
+   "city": "White House"
+  },
+  {
+   "address": "3244 Dewberry Ridge Lane",
+   "plan": "Mayflower",
+   "price": 462990,
+   "priceText": "$462,990",
+   "sqft": 2476,
+   "sqftText": "2,476",
+   "beds": 4,
+   "baths": 3,
+   "ppsf": 187,
+   "ready": true,
+   "moveIn": null,
+   "moveInText": "Ready now",
+   "reduction": 30995,
+   "reductionText": "$30,995",
+   "firstSeen": "2026-11-01",
+   "firstSeenText": "Nov 1, 2026",
+   "sinceTrackingStart": false,
+   "daysTracked": 39,
+   "priceChanges": 0,
+   "firstPrice": 462990,
+   "firstPriceText": "$462,990",
+   "cutTotal": null,
+   "cutTotalText": null,
+   "lastChangeText": null,
+   "community": "Blackwood Farms",
+   "communitySlug": "blackwood-farms",
+   "builder": "Lennar",
+   "builderSlug": "lennar",
+   "city": "Springfield"
+  },
+  {
+   "address": "2076 Layla Ln",
+   "plan": "The Brooke",
+   "price": 470123,
+   "priceText": "$470,123",
+   "sqft": 2417,
+   "sqftText": "2,417",
+   "beds": 4,
+   "baths": 3,
+   "ppsf": 195,
+   "ready": true,
+   "moveIn": "2026-10",
+   "moveInText": "Ready now",
+   "reduction": 27000,
+   "reductionText": "$27,000",
+   "firstSeen": "2026-08-20",
+   "firstSeenText": "Aug 20, 2026",
+   "sinceTrackingStart": true,
+   "daysTracked": 112,
+   "priceChanges": 2,
+   "firstPrice": 481370,
+   "firstPriceText": "$481,370",
+   "cutTotal": 12000,
+   "cutTotalText": "$12,000",
+   "lastChangeText": "Cut $12,000 on Dec 5, 2026",
+   "community": "Moss Farm",
+   "communitySlug": "moss-farm",
+   "builder": "Goodall Homes",
+   "builderSlug": "goodall-homes",
+   "city": "White House"
+  },
+  {
+   "address": "161 Yuma Lane",
+   "plan": "The Cascade",
+   "price": 473674,
+   "priceText": "$473,674",
+   "sqft": 2884,
+   "sqftText": "2,884",
+   "beds": 5,
+   "baths": 4,
+   "ppsf": 164,
+   "ready": true,
+   "moveIn": "2026-12",
+   "moveInText": "Ready now",
+   "reduction": 40000,
+   "reductionText": "$40,000",
+   "firstSeen": "2026-08-20",
+   "firstSeenText": "Aug 20, 2026",
+   "sinceTrackingStart": true,
+   "daysTracked": 112,
+   "priceChanges": 2,
+   "firstPrice": 497999,
+   "firstPriceText": "$497,999",
+   "cutTotal": 25120,
+   "cutTotalText": "$25,120",
+   "lastChangeText": "Raised $795 on Nov 19, 2026",
+   "community": "Dorris Farm at Willow Springs",
+   "communitySlug": "dorris-farm-at-willow-springs",
+   "builder": "Goodall Homes",
+   "builderSlug": "goodall-homes",
+   "city": "White House"
+  },
+  {
+   "address": "221 Hampshire Way",
+   "plan": "The Canyon",
+   "price": 475465,
+   "priceText": "$475,465",
+   "sqft": 2561,
+   "sqftText": "2,561",
+   "beds": 4,
+   "baths": 2,
+   "ppsf": 186,
+   "ready": true,
+   "moveIn": "2026-12",
+   "moveInText": "Ready now",
+   "reduction": 15000,
+   "reductionText": "$15,000",
+   "firstSeen": "2026-08-26",
+   "firstSeenText": "Aug 26, 2026",
+   "sinceTrackingStart": false,
+   "daysTracked": 106,
+   "priceChanges": 0,
+   "firstPrice": 475465,
+   "firstPriceText": "$475,465",
+   "cutTotal": null,
+   "cutTotalText": null,
+   "lastChangeText": null,
+   "community": "Dorris Farm at Willow Springs",
+   "communitySlug": "dorris-farm-at-willow-springs",
+   "builder": "Goodall Homes",
+   "builderSlug": "goodall-homes",
+   "city": "White House"
+  },
+  {
+   "address": "225 Hampshire Way",
+   "plan": "The Brooke",
+   "price": 484625,
+   "priceText": "$484,625",
+   "sqft": 2417,
+   "sqftText": "2,417",
+   "beds": 4,
+   "baths": 3,
+   "ppsf": 201,
+   "ready": true,
+   "moveIn": "2026-12",
+   "moveInText": "Ready now",
+   "reduction": 15000,
+   "reductionText": "$15,000",
+   "firstSeen": "2026-08-26",
+   "firstSeenText": "Aug 26, 2026",
+   "sinceTrackingStart": false,
+   "daysTracked": 106,
+   "priceChanges": 1,
+   "firstPrice": 484567,
+   "firstPriceText": "$484,567",
+   "cutTotal": null,
+   "cutTotalText": null,
+   "lastChangeText": "Raised $58 on Nov 19, 2026",
+   "community": "Dorris Farm at Willow Springs",
+   "communitySlug": "dorris-farm-at-willow-springs",
+   "builder": "Goodall Homes",
+   "builderSlug": "goodall-homes",
+   "city": "White House"
+  },
+  {
+   "address": "3258 Dewberry Ridge Lane",
+   "plan": "Kingston",
+   "price": 484990,
+   "priceText": "$484,990",
+   "sqft": 2769,
+   "sqftText": "2,769",
+   "beds": 5,
+   "baths": 3,
+   "ppsf": 175,
+   "ready": true,
+   "moveIn": null,
+   "moveInText": "Ready now",
+   "reduction": 30995,
+   "reductionText": "$30,995",
+   "firstSeen": "2026-11-01",
+   "firstSeenText": "Nov 1, 2026",
+   "sinceTrackingStart": false,
+   "daysTracked": 39,
+   "priceChanges": 0,
+   "firstPrice": 484990,
+   "firstPriceText": "$484,990",
+   "cutTotal": null,
+   "cutTotalText": null,
+   "lastChangeText": null,
+   "community": "Blackwood Farms",
+   "communitySlug": "blackwood-farms",
+   "builder": "Lennar",
+   "builderSlug": "lennar",
+   "city": "Springfield"
+  },
+  {
+   "address": "233 Hampshire Way",
+   "plan": "The Cascade",
+   "price": 499159,
+   "priceText": "$499,159",
+   "sqft": 2884,
+   "sqftText": "2,884",
+   "beds": 5,
+   "baths": 4,
+   "ppsf": 173,
+   "ready": true,
+   "moveIn": "2026-11",
+   "moveInText": "Ready now",
+   "reduction": 26000,
+   "reductionText": "$26,000",
+   "firstSeen": "2026-08-20",
+   "firstSeenText": "Aug 20, 2026",
+   "sinceTrackingStart": true,
+   "daysTracked": 112,
+   "priceChanges": 1,
+   "firstPrice": 510159,
+   "firstPriceText": "$510,159",
+   "cutTotal": 11000,
+   "cutTotalText": "$11,000",
+   "lastChangeText": "Cut $11,000 on Dec 5, 2026",
+   "community": "Dorris Farm at Willow Springs",
+   "communitySlug": "dorris-farm-at-willow-springs",
+   "builder": "Goodall Homes",
+   "builderSlug": "goodall-homes",
+   "city": "White House"
+  },
+  {
+   "address": "232 Hampshire Way",
+   "plan": "The Canyon",
+   "price": 499695,
+   "priceText": "$499,695",
+   "sqft": 2561,
+   "sqftText": "2,561",
+   "beds": 3,
+   "baths": 2,
+   "ppsf": 195,
+   "ready": true,
+   "moveIn": "2026-12",
+   "moveInText": "Ready now",
+   "reduction": 17000,
+   "reductionText": "$17,000",
+   "firstSeen": "2026-08-20",
+   "firstSeenText": "Aug 20, 2026",
+   "sinceTrackingStart": true,
+   "daysTracked": 112,
+   "priceChanges": 1,
+   "firstPrice": 493201,
+   "firstPriceText": "$493,201",
+   "cutTotal": null,
+   "cutTotalText": null,
+   "lastChangeText": "Raised $6,494 on Nov 19, 2026",
+   "community": "Dorris Farm at Willow Springs",
+   "communitySlug": "dorris-farm-at-willow-springs",
+   "builder": "Goodall Homes",
+   "builderSlug": "goodall-homes",
+   "city": "White House"
+  },
+  {
+   "address": "2088 Layla Ln",
+   "plan": "The Colburn",
+   "price": 499783,
+   "priceText": "$499,783",
+   "sqft": 2846,
+   "sqftText": "2,846",
+   "beds": 5,
+   "baths": 4,
+   "ppsf": 176,
+   "ready": true,
+   "moveIn": "2026-09",
+   "moveInText": "Ready now",
+   "reduction": 34000,
+   "reductionText": "$34,000",
+   "firstSeen": "2026-08-20",
+   "firstSeenText": "Aug 20, 2026",
+   "sinceTrackingStart": true,
+   "daysTracked": 112,
+   "priceChanges": 3,
+   "firstPrice": 514288,
+   "firstPriceText": "$514,288",
+   "cutTotal": 19000,
+   "cutTotalText": "$19,000",
+   "lastChangeText": "Cut $19,000 on Dec 5, 2026",
+   "community": "Moss Farm",
+   "communitySlug": "moss-farm",
+   "builder": "Goodall Homes",
+   "builderSlug": "goodall-homes",
+   "city": "White House"
+  },
+  {
+   "address": "Chestnut plan (address not posted)",
+   "plan": "Chestnut",
+   "price": 209990,
+   "priceText": "$209,990",
+   "sqft": 1102,
+   "sqftText": "1,102",
+   "beds": 3,
+   "baths": 2,
+   "ppsf": 191,
+   "ready": false,
+   "moveIn": "2027-04",
+   "moveInText": "Apr 2027",
+   "reduction": null,
+   "reductionText": null,
+   "firstSeen": "2026-11-17",
+   "firstSeenText": "Nov 17, 2026",
+   "sinceTrackingStart": false,
+   "daysTracked": 23,
+   "priceChanges": 1,
+   "firstPrice": 210990,
+   "firstPriceText": "$210,990",
+   "cutTotal": 1000,
+   "cutTotalText": "$1,000",
+   "lastChangeText": "Cut $1,000 on Nov 20, 2026",
+   "community": "Highland Park Condos",
+   "communitySlug": "highland-park-condos",
+   "builder": "Ryan Homes",
+   "builderSlug": "ryan-homes",
+   "city": "White House"
+  },
+  {
+   "address": "Poplar plan (address not posted)",
+   "plan": "Poplar",
+   "price": 267855,
+   "priceText": "$267,855",
+   "sqft": 1442,
+   "sqftText": "1,442",
+   "beds": 3,
+   "baths": 2,
+   "ppsf": 186,
+   "ready": false,
+   "moveIn": "2027-02",
+   "moveInText": "Feb 2027",
+   "reduction": null,
+   "reductionText": null,
+   "firstSeen": "2026-12-03",
+   "firstSeenText": "Dec 3, 2026",
+   "sinceTrackingStart": false,
+   "daysTracked": 7,
+   "priceChanges": 0,
+   "firstPrice": 267855,
+   "firstPriceText": "$267,855",
+   "cutTotal": null,
+   "cutTotalText": null,
+   "lastChangeText": null,
+   "community": "Bethel Ridge Townhomes",
+   "communitySlug": "bethel-ridge-townhomes",
+   "builder": "Ryan Homes",
+   "builderSlug": "ryan-homes",
+   "city": "Goodlettsville"
+  },
+  {
+   "address": "Roxbury plan (address not posted)",
+   "plan": "Roxbury",
+   "price": 268000,
+   "priceText": "$268,000",
+   "sqft": 1503,
+   "sqftText": "1,503",
+   "beds": 3,
+   "baths": 2,
+   "ppsf": 178,
+   "ready": false,
+   "moveIn": "2027-04",
+   "moveInText": "Apr 2027",
+   "reduction": null,
+   "reductionText": null,
+   "firstSeen": "2026-09-25",
+   "firstSeenText": "Sep 25, 2026",
+   "sinceTrackingStart": false,
+   "daysTracked": 76,
+   "priceChanges": 1,
+   "firstPrice": 298000,
+   "firstPriceText": "$298,000",
+   "cutTotal": 30000,
+   "cutTotalText": "$30,000",
+   "lastChangeText": "Cut $30,000 on Dec 4, 2026",
+   "community": "Windsong Townhomes",
+   "communitySlug": "windsong-townhomes",
+   "builder": "Ryan Homes",
+   "builderSlug": "ryan-homes",
+   "city": "Gallatin"
+  },
+  {
+   "address": "Odessa plan (address not posted)",
+   "plan": "Odessa",
+   "price": 288660,
+   "priceText": "$288,660",
+   "sqft": 1567,
+   "sqftText": "1,567",
+   "beds": 3,
+   "baths": 2,
+   "ppsf": 184,
+   "ready": false,
+   "moveIn": "2027-04",
+   "moveInText": "Apr 2027",
+   "reduction": null,
+   "reductionText": null,
+   "firstSeen": "2026-11-04",
+   "firstSeenText": "Nov 4, 2026",
+   "sinceTrackingStart": false,
+   "daysTracked": 36,
+   "priceChanges": 1,
+   "firstPrice": 286990,
+   "firstPriceText": "$286,990",
+   "cutTotal": null,
+   "cutTotalText": null,
+   "lastChangeText": "Raised $1,670 on Dec 9, 2026",
+   "community": "Cedarside Townhomes at Dry Creek",
+   "communitySlug": "cedarside-townhomes-at-dry-creek",
+   "builder": "Ryan Homes",
+   "builderSlug": "ryan-homes",
+   "city": "Goodlettsville"
+  },
+  {
+   "address": "709 Shreve Drive Lot 39",
+   "plan": null,
+   "price": 299990,
+   "priceText": "$299,990",
+   "sqft": 1912,
+   "sqftText": "1,912",
+   "beds": 3,
+   "baths": 2.5,
+   "ppsf": 157,
+   "ready": false,
+   "moveIn": null,
+   "moveInText": "Ask builder",
+   "reduction": null,
+   "reductionText": null,
+   "firstSeen": "2026-10-17",
+   "firstSeenText": "Oct 17, 2026",
+   "sinceTrackingStart": false,
+   "daysTracked": 54,
+   "priceChanges": 0,
+   "firstPrice": 299990,
+   "firstPriceText": "$299,990",
+   "cutTotal": null,
+   "cutTotalText": null,
+   "lastChangeText": null,
+   "community": "Laurelwood Park",
+   "communitySlug": "laurelwood-park",
+   "builder": "Smith Douglas Homes",
+   "builderSlug": "smith-douglas-homes",
+   "city": "Gallatin"
+  },
+  {
+   "address": "709 Shreve Drive Lot 39",
+   "plan": null,
+   "price": 299990,
+   "priceText": "$299,990",
+   "sqft": 1912,
+   "sqftText": "1,912",
+   "beds": 3,
+   "baths": 2.5,
+   "ppsf": 157,
+   "ready": false,
+   "moveIn": null,
+   "moveInText": "Ask builder",
+   "reduction": null,
+   "reductionText": null,
+   "firstSeen": "2026-10-17",
+   "firstSeenText": "Oct 17, 2026",
+   "sinceTrackingStart": false,
+   "daysTracked": 54,
+   "priceChanges": 0,
+   "firstPrice": 299990,
+   "firstPriceText": "$299,990",
+   "cutTotal": null,
+   "cutTotalText": null,
+   "lastChangeText": null,
+   "community": "Winston Place",
+   "communitySlug": "winston-place",
+   "builder": "Smith Douglas Homes",
+   "builderSlug": "smith-douglas-homes",
+   "city": "Gallatin"
+  },
+  {
+   "address": "Rosecliff plan (address not posted)",
+   "plan": "Rosecliff",
+   "price": 321000,
+   "priceText": "$321,000",
+   "sqft": 1775,
+   "sqftText": "1,775",
+   "beds": 3,
+   "baths": 2,
+   "ppsf": 181,
+   "ready": false,
+   "moveIn": "2027-03",
+   "moveInText": "Mar 2027",
+   "reduction": null,
+   "reductionText": null,
+   "firstSeen": "2026-11-21",
+   "firstSeenText": "Nov 21, 2026",
+   "sinceTrackingStart": false,
+   "daysTracked": 19,
+   "priceChanges": 0,
+   "firstPrice": 321000,
+   "firstPriceText": "$321,000",
+   "cutTotal": null,
+   "cutTotalText": null,
+   "lastChangeText": null,
+   "community": "Windsong Townhomes",
+   "communitySlug": "windsong-townhomes",
+   "builder": "Ryan Homes",
+   "builderSlug": "ryan-homes",
+   "city": "Gallatin"
+  },
+  {
+   "address": "705 Shreve Drive Lot 38",
+   "plan": null,
+   "price": 334165,
+   "priceText": "$334,165",
+   "sqft": 1710,
+   "sqftText": "1,710",
+   "beds": 3,
+   "baths": 2.5,
+   "ppsf": 195,
+   "ready": false,
+   "moveIn": null,
+   "moveInText": "Ask builder",
+   "reduction": null,
+   "reductionText": null,
+   "firstSeen": "2026-07-29",
+   "firstSeenText": "Jul 29, 2026",
+   "sinceTrackingStart": false,
+   "daysTracked": 134,
+   "priceChanges": 1,
+   "firstPrice": 344265,
+   "firstPriceText": "$344,265",
+   "cutTotal": 10100,
+   "cutTotalText": "$10,100",
+   "lastChangeText": "Cut $10,100 on Oct 11, 2026",
+   "community": "Laurelwood Park",
+   "communitySlug": "laurelwood-park",
+   "builder": "Smith Douglas Homes",
+   "builderSlug": "smith-douglas-homes",
+   "city": "Gallatin"
+  },
+  {
+   "address": "705 Shreve Drive Lot 38",
+   "plan": null,
+   "price": 334165,
+   "priceText": "$334,165",
+   "sqft": 1710,
+   "sqftText": "1,710",
+   "beds": 3,
+   "baths": 2.5,
+   "ppsf": 195,
+   "ready": false,
+   "moveIn": null,
+   "moveInText": "Ask builder",
+   "reduction": null,
+   "reductionText": null,
+   "firstSeen": "2026-07-29",
+   "firstSeenText": "Jul 29, 2026",
+   "sinceTrackingStart": false,
+   "daysTracked": 134,
+   "priceChanges": 1,
+   "firstPrice": 344265,
+   "firstPriceText": "$344,265",
+   "cutTotal": 10100,
+   "cutTotalText": "$10,100",
+   "lastChangeText": "Cut $10,100 on Oct 11, 2026",
+   "community": "Winston Place",
+   "communitySlug": "winston-place",
+   "builder": "Smith Douglas Homes",
+   "builderSlug": "smith-douglas-homes",
+   "city": "Gallatin"
+  },
+  {
+   "address": "421 Kingsbury Drive Lot 29",
+   "plan": null,
+   "price": 349775,
+   "priceText": "$349,775",
+   "sqft": 1806,
+   "sqftText": "1,806",
+   "beds": 3,
+   "baths": 2.5,
+   "ppsf": 194,
+   "ready": false,
+   "moveIn": null,
+   "moveInText": "Ask builder",
+   "reduction": null,
+   "reductionText": null,
+   "firstSeen": "2026-07-21",
+   "firstSeenText": "Jul 21, 2026",
+   "sinceTrackingStart": false,
+   "daysTracked": 142,
+   "priceChanges": 4,
+   "firstPrice": 359990,
+   "firstPriceText": "$359,990",
+   "cutTotal": 50000,
+   "cutTotalText": "$50,000",
+   "lastChangeText": "Raised $39,785 on Nov 24, 2026",
+   "community": "Laurelwood Park",
+   "communitySlug": "laurelwood-park",
+   "builder": "Smith Douglas Homes",
+   "builderSlug": "smith-douglas-homes",
+   "city": "Gallatin"
+  },
+  {
+   "address": "421 Kingsbury Drive Lot 29",
+   "plan": null,
+   "price": 349775,
+   "priceText": "$349,775",
+   "sqft": 1806,
+   "sqftText": "1,806",
+   "beds": 3,
+   "baths": 2.5,
+   "ppsf": 194,
+   "ready": false,
+   "moveIn": null,
+   "moveInText": "Ask builder",
+   "reduction": null,
+   "reductionText": null,
+   "firstSeen": "2026-07-01",
+   "firstSeenText": "Jul 1, 2026",
+   "sinceTrackingStart": false,
+   "daysTracked": 162,
+   "priceChanges": 4,
+   "firstPrice": 359990,
+   "firstPriceText": "$359,990",
+   "cutTotal": 50000,
+   "cutTotalText": "$50,000",
+   "lastChangeText": "Raised $39,785 on Nov 24, 2026",
+   "community": "Winston Place",
+   "communitySlug": "winston-place",
+   "builder": "Smith Douglas Homes",
+   "builderSlug": "smith-douglas-homes",
+   "city": "Gallatin"
+  },
+  {
+   "address": "401 Kingsbury Drive Lot 25",
+   "plan": null,
+   "price": 359990,
+   "priceText": "$359,990",
+   "sqft": 1806,
+   "sqftText": "1,806",
+   "beds": 3,
+   "baths": 2.5,
+   "ppsf": 199,
+   "ready": false,
+   "moveIn": null,
+   "moveInText": "Ask builder",
+   "reduction": null,
+   "reductionText": null,
+   "firstSeen": "2026-09-22",
+   "firstSeenText": "Sep 22, 2026",
+   "sinceTrackingStart": false,
+   "daysTracked": 79,
+   "priceChanges": 2,
+   "firstPrice": 359990,
+   "firstPriceText": "$359,990",
+   "cutTotal": 14500,
+   "cutTotalText": "$14,500",
+   "lastChangeText": "Raised $14,500 on Nov 22, 2026",
+   "community": "Laurelwood Park",
+   "communitySlug": "laurelwood-park",
+   "builder": "Smith Douglas Homes",
+   "builderSlug": "smith-douglas-homes",
+   "city": "Gallatin"
+  },
+  {
+   "address": "401 Kingsbury Drive Lot 25",
+   "plan": null,
+   "price": 359990,
+   "priceText": "$359,990",
+   "sqft": 1806,
+   "sqftText": "1,806",
+   "beds": 3,
+   "baths": 2.5,
+   "ppsf": 199,
+   "ready": false,
+   "moveIn": null,
+   "moveInText": "Ask builder",
+   "reduction": null,
+   "reductionText": null,
+   "firstSeen": "2026-09-22",
+   "firstSeenText": "Sep 22, 2026",
+   "sinceTrackingStart": false,
+   "daysTracked": 79,
+   "priceChanges": 2,
+   "firstPrice": 359990,
+   "firstPriceText": "$359,990",
+   "cutTotal": 14500,
+   "cutTotalText": "$14,500",
+   "lastChangeText": "Raised $14,500 on Nov 22, 2026",
+   "community": "Winston Place",
+   "communitySlug": "winston-place",
+   "builder": "Smith Douglas Homes",
+   "builderSlug": "smith-douglas-homes",
+   "city": "Gallatin"
+  },
+  {
+   "address": "Elder plan (address not posted)",
+   "plan": "Elder",
+   "price": 368000,
+   "priceText": "$368,000",
+   "sqft": 2176,
+   "sqftText": "2,176",
+   "beds": 4,
+   "baths": 2,
+   "ppsf": 169,
+   "ready": false,
+   "moveIn": "2027-03",
+   "moveInText": "Mar 2027",
+   "reduction": null,
+   "reductionText": null,
+   "firstSeen": "2026-11-06",
+   "firstSeenText": "Nov 6, 2026",
+   "sinceTrackingStart": false,
+   "daysTracked": 34,
+   "priceChanges": 0,
+   "firstPrice": 368000,
+   "firstPriceText": "$368,000",
+   "cutTotal": null,
+   "cutTotalText": null,
+   "lastChangeText": null,
+   "community": "Bethel Ridge Single-Family Homes",
+   "communitySlug": "bethel-ridge-single-family-homes",
+   "builder": "Ryan Homes",
+   "builderSlug": "ryan-homes",
+   "city": "Goodlettsville"
+  },
+  {
+   "address": "1571 Tisdale Drive",
+   "plan": "The Logan C",
+   "price": 424900,
+   "priceText": "$424,900",
+   "sqft": 2155,
+   "sqftText": "2,155",
+   "beds": 3,
+   "baths": 2,
+   "ppsf": 197,
+   "ready": false,
+   "moveIn": "2027-03",
+   "moveInText": "Mar 2027",
+   "reduction": null,
+   "reductionText": null,
+   "firstSeen": "2026-11-10",
+   "firstSeenText": "Nov 10, 2026",
+   "sinceTrackingStart": false,
+   "daysTracked": 30,
+   "priceChanges": 0,
+   "firstPrice": 424900,
+   "firstPriceText": "$424,900",
+   "cutTotal": null,
+   "cutTotalText": null,
+   "lastChangeText": null,
+   "community": "Calista Farms",
+   "communitySlug": "calista-farms",
+   "builder": "Davidson Homes",
+   "builderSlug": "davidson-homes",
+   "city": "White House"
+  },
+  {
+   "address": "509 Charlie Place",
+   "plan": "The Winston",
+   "price": 453203,
+   "priceText": "$453,203",
+   "sqft": 2584,
+   "sqftText": "2,584",
+   "beds": 3,
+   "baths": 2,
+   "ppsf": 175,
+   "ready": false,
+   "moveIn": "2027-01",
+   "moveInText": "Jan 2027",
+   "reduction": 40000,
+   "reductionText": "$40,000",
+   "firstSeen": "2026-08-22",
+   "firstSeenText": "Aug 22, 2026",
+   "sinceTrackingStart": false,
+   "daysTracked": 110,
+   "priceChanges": 2,
+   "firstPrice": 476908,
+   "firstPriceText": "$476,908",
+   "cutTotal": 25000,
+   "cutTotalText": "$25,000",
+   "lastChangeText": "Raised $1,295 on Nov 19, 2026",
+   "community": "Dorris Farm at Willow Springs",
+   "communitySlug": "dorris-farm-at-willow-springs",
+   "builder": "Goodall Homes",
+   "builderSlug": "goodall-homes",
+   "city": "White House"
+  },
+  {
+   "address": "Columbia plan (address not posted)",
+   "plan": "Columbia",
+   "price": 469015,
+   "priceText": "$469,015",
+   "sqft": 2423,
+   "sqftText": "2,423",
+   "beds": 3,
+   "baths": 2,
+   "ppsf": 194,
+   "ready": false,
+   "moveIn": "2027-04",
+   "moveInText": "Apr 2027",
+   "reduction": null,
+   "reductionText": null,
+   "firstSeen": "2026-12-09",
+   "firstSeenText": "Dec 9, 2026",
+   "sinceTrackingStart": false,
+   "daysTracked": 1,
+   "priceChanges": 0,
+   "firstPrice": 469015,
+   "firstPriceText": "$469,015",
+   "cutTotal": null,
+   "cutTotalText": null,
+   "lastChangeText": null,
+   "community": "The Retreat at Bridle Creek",
+   "communitySlug": "the-retreat-at-bridle-creek",
+   "builder": "Ryan Homes",
+   "builderSlug": "ryan-homes",
+   "city": "White House"
+  },
+  {
+   "address": "184 Yuma Ln",
+   "plan": "The Brooke",
+   "price": 473970,
+   "priceText": "$473,970",
+   "sqft": 2417,
+   "sqftText": "2,417",
+   "beds": 4,
+   "baths": 3,
+   "ppsf": 196,
+   "ready": false,
+   "moveIn": "2027-02",
+   "moveInText": "Feb 2027",
+   "reduction": 40000,
+   "reductionText": "$40,000",
+   "firstSeen": "2026-08-20",
+   "firstSeenText": "Aug 20, 2026",
+   "sinceTrackingStart": true,
+   "daysTracked": 112,
+   "priceChanges": 1,
+   "firstPrice": 495602,
+   "firstPriceText": "$495,602",
+   "cutTotal": 21632,
+   "cutTotalText": "$21,632",
+   "lastChangeText": "Cut $21,632 on Nov 19, 2026",
+   "community": "Dorris Farm at Willow Springs",
+   "communitySlug": "dorris-farm-at-willow-springs",
+   "builder": "Goodall Homes",
+   "builderSlug": "goodall-homes",
+   "city": "White House"
+  },
+  {
+   "address": "433 Kingsbury Drive",
+   "plan": null,
+   "price": null,
+   "priceText": "Call builder",
+   "sqft": null,
+   "sqftText": null,
+   "beds": null,
+   "baths": null,
+   "ppsf": null,
+   "ready": false,
+   "moveIn": null,
+   "moveInText": "Ask builder",
+   "reduction": null,
+   "reductionText": null,
+   "firstSeen": "2026-10-17",
+   "firstSeenText": "Oct 17, 2026",
+   "sinceTrackingStart": false,
+   "daysTracked": 54,
+   "priceChanges": 0,
+   "firstPrice": null,
+   "firstPriceText": null,
+   "cutTotal": null,
+   "cutTotalText": null,
+   "lastChangeText": null,
+   "community": "Laurelwood Park",
+   "communitySlug": "laurelwood-park",
+   "builder": "Smith Douglas Homes",
+   "builderSlug": "smith-douglas-homes",
+   "city": "Gallatin"
+  },
+  {
+   "address": "433 Kingsbury Drive",
+   "plan": null,
+   "price": null,
+   "priceText": "Call builder",
+   "sqft": null,
+   "sqftText": null,
+   "beds": null,
+   "baths": null,
+   "ppsf": null,
+   "ready": false,
+   "moveIn": null,
+   "moveInText": "Ask builder",
+   "reduction": null,
+   "reductionText": null,
+   "firstSeen": "2026-10-17",
+   "firstSeenText": "Oct 17, 2026",
+   "sinceTrackingStart": false,
+   "daysTracked": 54,
+   "priceChanges": 0,
+   "firstPrice": null,
+   "firstPriceText": null,
+   "cutTotal": null,
+   "cutTotalText": null,
+   "lastChangeText": null,
+   "community": "Winston Place",
+   "communitySlug": "winston-place",
+   "builder": "Smith Douglas Homes",
+   "builderSlug": "smith-douglas-homes",
+   "city": "Gallatin"
+  }
+ ]
+}

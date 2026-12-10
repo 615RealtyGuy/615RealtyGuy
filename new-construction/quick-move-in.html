@@ -1,0 +1,94 @@
+---
+layout: null
+permalink: /new-construction/quick-move-in/
+title: "Quick Move-In New Homes North of Nashville | 615 Realty Guy"
+description: "Every quick move-in and inventory home builders are advertising in White House, Gallatin, Goodlettsville and Springfield, TN, with price, size, move-in date and price changes. Updated weekly."
+---
+{%- assign NC = site.data.new_construction -%}
+{%- assign builders = NC.builders | where_exp: "b", "b.listedCount > 0" -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{% include nc/head.html %}
+</head>
+<body>
+{% include nc/topbar.html tab="quick" %}
+
+<main class="wrap">
+  <div class="page-head">
+    <div class="eyebrow">New construction · Quick move-in</div>
+    <h1>Quick move-in homes</h1>
+    <p class="dek">Homes builders have already started or finished, so you can move in within weeks or a few months instead of waiting on a build. Sort by any column, or filter by city, builder and price.</p>
+    <p class="stamp">{{ NC.stats.homes }} homes · {{ NC.stats.readyNow }} ready now · updated {{ NC.asOfText }}</p>
+  </div>
+
+  <form class="filters" data-filters="#homes" aria-label="Filter homes">
+    <label>City
+      <select name="city">
+        <option value="">All cities</option>
+        {%- for city in NC.cities %}{% if city.homes > 0 %}<option>{{ city.name }}</option>{% endif %}{% endfor %}
+      </select>
+    </label>
+    <label>Builder
+      <select name="builder">
+        <option value="">All builders</option>
+        {%- for b in builders %}{% if b.homes > 0 %}<option>{{ b.name }}</option>{% endif %}{% endfor %}
+      </select>
+    </label>
+    <label>Max price
+      <select name="maxprice">
+        <option value="">Any</option>
+        <option value="300000">$300,000</option>
+        <option value="350000">$350,000</option>
+        <option value="400000">$400,000</option>
+        <option value="450000">$450,000</option>
+        <option value="500000">$500,000</option>
+        <option value="600000">$600,000</option>
+      </select>
+    </label>
+    <label class="check"><input type="checkbox" name="ready" value="1"> Ready now only</label>
+    <div class="count"><b data-count>{{ NC.stats.homes }}</b> homes shown</div>
+  </form>
+
+  <div class="tbl-wrap">
+    <table id="homes" data-sortable>
+      <thead><tr>
+        <th><button type="button" data-sort="address">Home</button></th>
+        <th><button type="button" data-sort="community">Community</button></th>
+        <th class="num"><button type="button" data-sort="price" data-type="num">Price</button></th>
+        <th class="num"><button type="button" data-sort="sqft" data-type="num">Sq ft</button></th>
+        <th class="num"><button type="button" data-sort="ppsf" data-type="num">$/sq ft</button></th>
+        <th class="num">Bd / Ba</th>
+        <th><button type="button" data-sort="movein">Move-in</button></th>
+        <th class="num"><button type="button" data-sort="days" data-type="num">Listed</button></th>
+        <th>Price changes</th>
+      </tr></thead>
+      <tbody>
+        {%- for h in NC.homes %}
+        <tr data-row data-city="{{ h.city }}" data-builder="{{ h.builder }}" data-price="{{ h.price }}" data-sqft="{{ h.sqft }}" data-ppsf="{{ h.ppsf }}" data-ready="{% if h.ready %}1{% else %}0{% endif %}" data-movein="{% if h.ready %}0000{% else %}{{ h.moveIn | default: '9999' }}{% endif %}" data-days="{{ h.daysTracked }}" data-address="{{ h.address }}" data-community="{{ h.community }}">
+          <td>{{ h.address }}{% if h.plan %}<span class="small">{{ h.plan }} plan</span>{% endif %}</td>
+          <td><a href="/new-construction/{{ h.communitySlug }}/">{{ h.community }}</a><span class="small">{{ h.builder }} · {{ h.city }}</span></td>
+          <td class="num">{{ h.priceText }}{% if h.reductionText %}<span class="small">reduced {{ h.reductionText }}</span>{% endif %}</td>
+          <td class="num">{{ h.sqftText | default: "—" }}</td>
+          <td class="num">{% if h.ppsf %}${{ h.ppsf }}{% else %}—{% endif %}</td>
+          <td class="num">{% if h.beds %}{{ h.beds }} / {{ h.baths }}{% else %}—{% endif %}</td>
+          <td>{% if h.ready %}<span class="tag green">Ready now</span>{% else %}{{ h.moveInText }}{% endif %}</td>
+          <td class="num">{{ h.daysTracked }} days<span class="small">{% if h.sinceTrackingStart %}since at least {{ h.firstSeenText }}{% else %}since {{ h.firstSeenText }}{% endif %}</span></td>
+          <td class="wrap-cell">{% if h.priceChanges > 0 %}{{ h.lastChangeText }}<span class="small">{{ h.priceChanges }} change{% if h.priceChanges > 1 %}s{% endif %}, first seen at {{ h.firstPriceText }}</span>{% else %}<span class="muted">None seen</span>{% endif %}</td>
+        </tr>
+        {%- endfor %}
+      </tbody>
+    </table>
+    <p class="empty" hidden>No homes match those filters. Try a higher price or another city.</p>
+  </div>
+  <p class="note"><b>Listed</b> counts days since the home first appeared on the builder's website in our nightly reads. "Since at least" means it was already listed when we started tracking that community. A home that sits a long time or has been cut more than once can leave more room to negotiate.</p>
+
+  {% include nc/cta.html %}
+
+  <p class="disclaimer">Prices, move-in dates and availability are as advertised on each builder's website on {{ NC.asOfText }} and change often; a home may already be under contract. Information is believed accurate but not guaranteed; verify all details with the builder.</p>
+</main>
+
+{% include nc/footer.html %}
+<script src="/assets/js/nc.js" defer></script>
+</body>
+</html>

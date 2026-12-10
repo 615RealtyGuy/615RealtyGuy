@@ -1,0 +1,90 @@
+---
+layout: null
+permalink: /new-construction/
+title: "New Construction Homes North of Nashville: Communities, Prices & Incentives | 615 Realty Guy"
+description: "Every new-construction community we track in White House, Gallatin, Hendersonville, Goodlettsville and Springfield, TN: starting prices, quick move-in homes, builder incentives and price history, read from builders' websites nightly."
+---
+{%- assign NC = site.data.new_construction -%}
+{%- assign TD = site.data.builder_trends.display -%}
+{%- assign listed = NC.communities | where: "listed", true -%}
+{%- assign ready = NC.homes | where: "ready", true -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{% include nc/head.html %}
+</head>
+<body>
+{% include nc/topbar.html tab="hub" %}
+
+<main class="wrap">
+  <div class="page-head">
+    <div class="eyebrow">New construction · North of Nashville</div>
+    <h1>New-construction homes north of Nashville</h1>
+    <p class="dek">Every community from {{ NC.stats.builders }} builders in White House, Gallatin, Hendersonville, Goodlettsville and Springfield: starting prices, homes you can move into soon, and the incentives builders are advertising, checked against their websites every night.</p>
+    <p class="stamp">Updated {{ NC.asOfText }}</p>
+  </div>
+
+  <section class="kpis" aria-label="At a glance">
+    <a class="kpi" href="/new-construction/communities/"><div class="kpi-label">Communities</div><div class="kpi-val">{{ NC.stats.communities }}</div><div class="kpi-sub">from {{ NC.stats.builders }} builders</div></a>
+    <a class="kpi" href="/new-construction/quick-move-in/"><div class="kpi-label">Quick move-in homes</div><div class="kpi-val">{{ NC.stats.homes }}</div><div class="kpi-sub">{{ NC.stats.readyNow }} ready now</div></a>
+    <a class="kpi" href="/new-construction/communities/"><div class="kpi-label">Advertising an incentive</div><div class="kpi-val">{{ NC.stats.withIncentive }}</div><div class="kpi-sub">communities{% if NC.stats.maxIncentiveText %}, up to {{ NC.stats.maxIncentiveText }} off{% endif %}</div></a>
+    <a class="kpi" href="/new-construction-trends/"><div class="kpi-label">30-yr mortgage rate</div><div class="kpi-val">{{ TD.rateNow }}</div><div class="kpi-sub">week of {{ TD.rateNowDate }} · see trends</div></a>
+  </section>
+
+  <section class="section" id="cities">
+    <h2>Browse by city</h2>
+    <div class="chips">
+      {%- for city in NC.cities %}
+      <a class="chip" href="/new-construction/communities/?city={{ city.name | uri_escape }}">{{ city.name }} <b>{{ city.communities }}</b></a>
+      {%- endfor %}
+    </div>
+  </section>
+
+  {%- if ready.size > 0 %}
+  <section class="section" id="ready">
+    <h2>Ready now</h2>
+    <p class="sub">Finished or finishing this month, so you could close in weeks rather than months.</p>
+    <div class="cards">
+      {%- for h in ready limit: 6 %}
+      <a class="card" href="/new-construction/{{ h.communitySlug }}/#homes">
+        <div class="card-top"><span>{{ h.city }}</span>{% if h.reductionText %}<span class="tag gold">Reduced {{ h.reductionText }}</span>{% endif %}</div>
+        <h3>{{ h.address }}</h3>
+        <div class="by">{{ h.community }} · {{ h.builder }}</div>
+        <div class="price">{{ h.priceText }}</div>
+        <div class="meta">
+          {%- if h.beds %}<span><b>{{ h.beds }}</b> bd · <b>{{ h.baths }}</b> ba</span>{% endif %}
+          {%- if h.sqftText %}<span>{{ h.sqftText }} sq ft</span>{% endif %}
+        </div>
+      </a>
+      {%- endfor %}
+    </div>
+    <p class="note"><a href="/new-construction/quick-move-in/?ready=1">See all {{ ready.size }} ready-now homes →</a></p>
+  </section>
+  {%- endif %}
+
+  <section class="section" id="communities">
+    <h2>Communities</h2>
+    <p class="sub">Sorted by city. Tap a community for its homes, floor plans, incentives and price history.</p>
+    <div class="cards">
+      {%- for c in listed %}
+      {% include nc/community-card.html c=c %}
+      {%- endfor %}
+    </div>
+    <p class="note"><a href="/new-construction/communities/">Compare all communities in a table →</a></p>
+  </section>
+
+  <section class="section" id="trends">
+    <h2>The market right now</h2>
+    <p class="sub">{{ site.data.builder_trends_notes.headline }}</p>
+    <p class="note"><a href="/new-construction-trends/">Read this week's trends: prices, incentives, inventory and mortgage rates →</a></p>
+  </section>
+
+  {% include nc/cta.html %}
+
+  <p class="disclaimer">Prices, incentives and availability are as advertised on each builder's website on {{ NC.asOfText }} and change often. This page does not include every builder in the area. Information is believed accurate but not guaranteed; verify all details with the builder.</p>
+</main>
+
+{% include nc/footer.html %}
+<script src="/assets/js/nc.js" defer></script>
+</body>
+</html>

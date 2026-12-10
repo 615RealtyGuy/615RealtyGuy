@@ -1,0 +1,45 @@
+---
+layout: null
+permalink: /new-construction/builders/
+title: "Home Builders North of Nashville: Communities, Prices & Incentives | 615 Realty Guy"
+description: "The home builders active in White House, Gallatin, Hendersonville, Goodlettsville and Springfield, TN: their communities, starting prices, quick move-in homes and how often they change prices."
+---
+{%- assign NC = site.data.new_construction -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{% include nc/head.html %}
+</head>
+<body>
+{% include nc/topbar.html tab="builders" %}
+
+<main class="wrap">
+  <div class="page-head">
+    <div class="eyebrow">New construction · Builders</div>
+    <h1>Builders</h1>
+    <p class="dek">The builders we track north of Nashville, what they're building and where, and how they've moved prices and incentives since June.</p>
+    <p class="stamp">Updated {{ NC.asOfText }}</p>
+  </div>
+
+  <div class="cards">
+    {%- for b in NC.builders %}{% if b.listedCount > 0 %}
+    <a class="card" href="/new-construction/builders/{{ b.slug }}/">
+      <div class="card-top"><span>{{ b.cities | join: " · " }}</span>{% if b.maxIncentiveText %}<span class="tag gold">Incentives to {{ b.maxIncentiveText }}</span>{% endif %}</div>
+      <h3>{{ b.name }}</h3>
+      <div class="by">{{ b.listedCount }} communit{% if b.listedCount == 1 %}y{% else %}ies{% endif %}</div>
+      <div class="price">{% if b.priceFromText %}From {{ b.priceFromText }}{% else %}Prices not posted{% endif %}</div>
+      <div class="meta">
+        <span><b>{{ b.homes }}</b> quick move-in</span>
+        <span><b>{{ b.cuts }}</b> price cuts · <b>{{ b.raises }}</b> increases</span>
+      </div>
+    </a>
+    {%- endif %}{% endfor %}
+  </div>
+  <p class="note">Price cuts and increases count changes to a community's advertised starting price since {{ site.data.builder_trends.display.start }}. They describe what builders advertised, not closed sales.</p>
+
+  {% include nc/cta.html %}
+</main>
+
+{% include nc/footer.html %}
+</body>
+</html>

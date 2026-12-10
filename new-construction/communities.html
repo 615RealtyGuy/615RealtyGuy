@@ -1,0 +1,98 @@
+---
+layout: null
+permalink: /new-construction/communities/
+title: "New Construction Communities North of Nashville: Compare Prices & Incentives | 615 Realty Guy"
+description: "Compare new-construction communities in White House, Gallatin, Hendersonville, Goodlettsville and Springfield, TN: starting prices, price changes, homes available, incentives and HOA dues."
+---
+{%- assign NC = site.data.new_construction -%}
+{%- assign builders = NC.builders | where_exp: "b", "b.listedCount > 0" -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{% include nc/head.html %}
+</head>
+<body>
+{% include nc/topbar.html tab="communities" %}
+
+<main class="wrap">
+  <div class="page-head">
+    <div class="eyebrow">New construction · Communities</div>
+    <h1>Compare communities</h1>
+    <p class="dek">Starting prices, how they've moved since we began tracking, homes available now, advertised incentives and HOA dues, side by side. Tap a name for the full community page.</p>
+    <p class="stamp">{{ NC.stats.communities }} communities · updated {{ NC.asOfText }}</p>
+  </div>
+
+  <div class="chips" aria-label="Quick city filter">
+    <button type="button" class="chip" data-city-chip="">All cities</button>
+    {%- for city in NC.cities %}
+    <button type="button" class="chip" data-city-chip="{{ city.name }}">{{ city.name }} <b>{{ city.communities }}</b></button>
+    {%- endfor %}
+  </div>
+
+  <form class="filters" data-filters="#comms" aria-label="Filter communities">
+    <label>City
+      <select name="city">
+        <option value="">All cities</option>
+        {%- for city in NC.cities %}<option>{{ city.name }}</option>{% endfor %}
+      </select>
+    </label>
+    <label>Builder
+      <select name="builder">
+        <option value="">All builders</option>
+        {%- for b in builders %}<option>{{ b.name }}</option>{% endfor %}
+      </select>
+    </label>
+    <label>Starting under
+      <select name="maxprice">
+        <option value="">Any</option>
+        <option value="300000">$300,000</option>
+        <option value="350000">$350,000</option>
+        <option value="400000">$400,000</option>
+        <option value="450000">$450,000</option>
+        <option value="500000">$500,000</option>
+      </select>
+    </label>
+    <label class="check"><input type="checkbox" name="listed" value="1" checked> Hide communities no longer listed</label>
+    <div class="count"><b data-count>{{ NC.stats.communities }}</b> communities shown</div>
+  </form>
+
+  <div class="tbl-wrap">
+    <table id="comms" data-sortable>
+      <thead><tr>
+        <th><button type="button" data-sort="name">Community</button></th>
+        <th><button type="button" data-sort="city">City</button></th>
+        <th class="num"><button type="button" data-sort="price" data-type="num">From</button></th>
+        <th class="num"><button type="button" data-sort="change" data-type="num">Since tracking began</button></th>
+        <th class="num"><button type="button" data-sort="homes" data-type="num">Quick move-in</button></th>
+        <th class="num"><button type="button" data-sort="incentive" data-type="num">Incentive</button></th>
+        <th class="num"><button type="button" data-sort="hoa" data-type="num">HOA / mo</button></th>
+        <th>Status</th>
+      </tr></thead>
+      <tbody>
+        {%- for c in NC.communities %}
+        <tr data-row data-name="{{ c.name }}" data-city="{{ c.city }}" data-builder="{{ c.builder }}" data-price="{{ c.priceFrom }}" data-change="{{ c.changePct }}" data-homes="{{ c.homes.size }}" data-incentive="{{ c.incentive }}" data-hoa="{{ c.hoa }}" data-listed="{% if c.listed %}1{% else %}0{% endif %}">
+          <td><a href="/new-construction/{{ c.slug }}/">{{ c.name }}</a><span class="small">{{ c.builder }}</span></td>
+          <td>{{ c.city }}</td>
+          <td class="num">{{ c.priceFromText | default: "—" }}</td>
+          <td class="num{% if c.changePct < 0 %} down{% elsif c.changePct > 0 %} up{% endif %}">{{ c.changeText | default: "—" }}{% if c.firstPriceText and c.changeText %}<span class="small">from {{ c.firstPriceText }}</span>{% endif %}</td>
+          <td class="num">{% if c.listed %}{{ c.homes.size }}{% if c.readyNow > 0 %}<span class="small">{{ c.readyNow }} ready now</span>{% endif %}{% else %}—{% endif %}</td>
+          <td class="num">{{ c.incentiveText | default: "—" }}</td>
+          <td class="num">{{ c.hoaText | default: "—" }}</td>
+          <td>{% if c.listed %}{{ c.status }}{% else %}<span class="muted">No longer listed</span>{% endif %}</td>
+        </tr>
+        {%- endfor %}
+      </tbody>
+    </table>
+    <p class="empty" hidden>No communities match those filters.</p>
+  </div>
+  <p class="note"><b>Since tracking began</b> compares today's advertised starting price with the first price we recorded for that community ({{ site.data.builder_trends.display.start }} for most builders). <b>Incentive</b> is the largest dollar reduction the builder advertises on a home there.</p>
+
+  {% include nc/cta.html %}
+
+  <p class="disclaimer">Prices, incentives and availability are as advertised on each builder's website on {{ NC.asOfText }} and change often. Information is believed accurate but not guaranteed; verify all details with the builder.</p>
+</main>
+
+{% include nc/footer.html %}
+<script src="/assets/js/nc.js" defer></script>
+</body>
+</html>
