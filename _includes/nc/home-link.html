@@ -1,0 +1,5 @@
+{%- comment -%} A home's address, linked to the builder's listing (or its community page when the
+builder has no page per home). Usage: {% include nc/home-link.html h=home %} {%- endcomment -%}
+{%- if include.h.builderUrl -%}
+<a href="{{ include.h.builderUrl }}" target="_blank" rel="noopener nofollow" title="{% if include.h.builderUrlExact %}See this home{% else %}See this community{% endif %} on the builder's website">{{ include.h.address }} ↗</a>{% unless include.h.builderUrlExact %}<span class="small">listing on the community page</span>{% endunless %}
+{%- else -%}{{ include.h.address }}{%- endif -%}

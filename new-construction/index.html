@@ -8,6 +8,7 @@ description: "Every new-construction community we track in White House, Gallatin
 {%- assign TD = site.data.builder_trends.display -%}
 {%- assign listed = NC.communities | where: "listed", true -%}
 {%- assign ready = NC.homes | where: "ready", true -%}
+{%- assign soon = NC.communities | where: "comingSoon", true -%}
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -39,6 +40,30 @@ description: "Every new-construction community we track in White House, Gallatin
       {%- endfor %}
     </div>
   </section>
+
+  {%- if soon.size > 0 %}
+  <section class="section" id="coming-soon">
+    <h2>Coming soon</h2>
+    <p class="sub">Communities builders have announced but haven't priced yet. Open one to get its pricing the day it's released.</p>
+    <div class="cards">
+      {%- for c in soon %}
+      {% include nc/community-card.html c=c %}
+      {%- endfor %}
+    </div>
+  </section>
+  {%- endif %}
+
+  {%- if NC.announcements.size > 0 %}
+  <section class="section" id="whats-new">
+    <h2>What's new</h2>
+    <p class="sub">New communities, openings and sell-outs, as they appeared on builders' websites in our nightly checks.</p>
+    <ul class="news">
+      {%- for a in NC.announcements limit: 8 %}
+      <li><time datetime="{{ a.date }}">{{ a.dateText }}</time>{% if a.kind == "new" %}<span class="tag gold">New</span>{% elsif a.kind == "opened" %}<span class="tag green">Now selling</span>{% else %}<span class="tag dim">Off market</span>{% endif %}<a href="/new-construction/{{ a.slug }}/">{{ a.text }}</a></li>
+      {%- endfor %}
+    </ul>
+  </section>
+  {%- endif %}
 
   {%- if ready.size > 0 %}
   <section class="section" id="ready">
@@ -79,12 +104,17 @@ description: "Every new-construction community we track in White House, Gallatin
     <p class="note"><a href="/new-construction-trends/">Read this week's trends: prices, incentives, inventory and mortgage rates →</a></p>
   </section>
 
+  {% include nc/answers.html faq=NC.faq title="Quick answers" %}
+
+  {% include nc/notify.html %}
+
   {% include nc/cta.html %}
 
   <p class="disclaimer">Prices, incentives and availability are as advertised on each builder's website on {{ NC.asOfText }} and change often. This page does not include every builder in the area. Information is believed accurate but not guaranteed; verify all details with the builder.</p>
 </main>
 
 {% include nc/footer.html %}
+{% include nc/jsonld.html kind="hub" comms=listed faq=NC.faq %}
 <script src="/assets/js/nc.js" defer></script>
 </body>
 </html>

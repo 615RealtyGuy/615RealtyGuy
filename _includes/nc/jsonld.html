@@ -1,0 +1,155 @@
+{%- comment -%}
+  Structured data for the New Construction section. One @graph per page:
+    WebPage (+ dateModified, author/publisher = the homepage's #agent entity), BreadcrumbList,
+    FAQPage when the page shows quick answers, plus per-type items:
+      kind="community"  Place, homes as Offers, price-history Dataset
+      kind="builder"    ItemList of the builder's communities
+      kind="list"       ItemList passed in as items (communities or homes)
+  Usage:
+    {% include nc/jsonld.html kind="community" c=c %}
+    {% include nc/jsonld.html kind="builder" b=b comms=listed %}
+    {% include nc/jsonld.html kind="list" crumb="Communities" comms=NC.communities faq=NC.faq %}
+  Everything here mirrors what the page shows; nothing is added for search engines only.
+{%- endcomment -%}
+{%- assign NC = site.data.new_construction -%}
+{%- assign SITE_URL = "https://615realtyguy.com" -%}
+{%- assign url = SITE_URL | append: page.url -%}
+{%- assign jc = include.c -%}
+{%- assign jb = include.b -%}
+{%- if include.kind == "community" -%}{%- assign jfaq = jc.faq -%}
+{%- elsif include.kind == "builder" -%}{%- assign jfaq = jb.faq -%}
+{%- else -%}{%- assign jfaq = include.faq -%}{%- endif -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "{% if include.kind == 'list' or include.kind == 'hub' %}CollectionPage{% else %}WebPage{% endif %}",
+      "@id": "{{ url }}#webpage",
+      "url": "{{ url }}",
+      "name": {{ page.title | jsonify }},
+      "description": {{ page.description | jsonify }},
+      "dateModified": "{{ NC.asOf }}",
+      "inLanguage": "en-US",
+      "isPartOf": { "@id": "{{ SITE_URL }}/#website" },
+      "author": { "@id": "{{ SITE_URL }}/#agent" },
+      "publisher": { "@id": "{{ SITE_URL }}/#agent" },
+      "breadcrumb": { "@id": "{{ url }}#breadcrumb" }
+      {%- if include.kind == "community" %},
+      "about": { "@id": "{{ url }}#community" },
+      "mainEntity": { "@id": "{{ url }}#community" }
+      {%- endif %}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "{{ url }}#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ SITE_URL }}/" },
+        { "@type": "ListItem", "position": 2, "name": "New Construction", "item": "{{ SITE_URL }}/new-construction/" }
+        {%- if include.kind == "community" %},
+        { "@type": "ListItem", "position": 3, "name": {{ jc.builder | jsonify }}, "item": "{{ SITE_URL }}/new-construction/builders/{{ jc.builderSlug }}/" },
+        { "@type": "ListItem", "position": 4, "name": {{ jc.name | jsonify }}, "item": "{{ url }}" }
+        {%- elsif include.kind == "builder" %},
+        { "@type": "ListItem", "position": 3, "name": "Builders", "item": "{{ SITE_URL }}/new-construction/builders/" },
+        { "@type": "ListItem", "position": 4, "name": {{ jb.name | jsonify }}, "item": "{{ url }}" }
+        {%- elsif include.crumb %},
+        { "@type": "ListItem", "position": 3, "name": {{ include.crumb | jsonify }}, "item": "{{ url }}" }
+        {%- endif %}
+      ]
+    }
+    {%- if include.kind == "community" %},
+    {
+      "@type": "Place",
+      "@id": "{{ url }}#community",
+      "name": {{ jc.name | jsonify }},
+      "description": {{ page.description | jsonify }},
+      "address": { "@type": "PostalAddress", "addressLocality": {{ jc.city | jsonify }}, "addressRegion": "TN", "addressCountry": "US" },
+      "containedInPlace": { "@type": "City", "name": {{ jc.city | append: ", Tennessee" | jsonify }} }
+      {%- if jc.sourceUrl %},
+      "sameAs": {{ jc.sourceUrl | jsonify }}
+      {%- endif %}
+    }
+    {%- if jc.homes.size > 0 %},
+    {
+      "@type": "ItemList",
+      "@id": "{{ url }}#homes",
+      "name": {{ "Quick move-in homes at " | append: jc.name | jsonify }},
+      "numberOfItems": {{ jc.homes.size }},
+      "itemListElement": [
+        {%- for h in jc.homes %}
+        {
+          "@type": "ListItem",
+          "position": {{ forloop.index }},
+          "item": {
+            "@type": "Offer",
+            {%- if h.price %}
+            "price": {{ h.price }},
+            "priceCurrency": "USD",
+            {%- endif %}
+            "availability": "https://schema.org/InStock",
+            "seller": { "@type": "Organization", "name": {{ jc.builder | jsonify }} },
+            {%- if h.builderUrlExact %}
+            "url": {{ h.builderUrl | jsonify }},
+            {%- endif %}
+            "itemOffered": {
+              "@type": "Accommodation",
+              "name": {{ h.address | jsonify }},
+              {%- if h.sqft %}
+              "floorSize": { "@type": "QuantitativeValue", "value": {{ h.sqft }}, "unitCode": "FTK" },
+              {%- endif %}
+              {%- if h.beds %}
+              "numberOfBedrooms": {{ h.beds }},
+              {%- endif %}
+              {%- if h.baths %}
+              "numberOfBathroomsTotal": {{ h.baths }},
+              {%- endif %}
+              "containedInPlace": { "@id": "{{ url }}#community" }
+            }
+          }
+        }{% unless forloop.last %},{% endunless %}
+        {%- endfor %}
+      ]
+    }
+    {%- endif %}
+    {%- if jc.priceHistory.size > 0 %},
+    {
+      "@type": "Dataset",
+      "@id": "{{ url }}#price-history",
+      "name": {{ "Advertised starting-price history for " | append: jc.name | append: " (" | append: jc.builder | append: ", " | append: jc.city | append: ", TN)" | jsonify }},
+      "description": {{ "The lowest home price " | append: jc.builder | append: " advertised for " | append: jc.name | append: " on its website, recorded each night by 615 Realty Guy's tracking of new-construction builders north of Nashville. Reflects advertised prices, not closed sales." | jsonify }},
+      "creator": { "@id": "{{ SITE_URL }}/#agent" },
+      "isAccessibleForFree": true,
+      "temporalCoverage": "{{ jc.firstPriceDate }}/{% if jc.listed %}{{ NC.asOf }}{% else %}{{ jc.lastSeen }}{% endif %}",
+      "spatialCoverage": { "@id": "{{ url }}#community" },
+      "variableMeasured": "Advertised starting price (USD)",
+      "dateModified": "{{ NC.asOf }}"
+    }
+    {%- endif %}
+    {%- endif %}
+    {%- if include.comms %},
+    {
+      "@type": "ItemList",
+      "@id": "{{ url }}#communities",
+      "name": {% if include.kind == "builder" %}{{ jb.name | append: " communities north of Nashville" | jsonify }}{% else %}"New-construction communities north of Nashville"{% endif %},
+      "numberOfItems": {{ include.comms.size }},
+      "itemListElement": [
+        {%- for n in include.comms %}
+        { "@type": "ListItem", "position": {{ forloop.index }}, "name": {{ n.name | jsonify }}, "url": "{{ SITE_URL }}/new-construction/{{ n.slug }}/" }{% unless forloop.last %},{% endunless %}
+        {%- endfor %}
+      ]
+    }
+    {%- endif %}
+    {%- if jfaq and jfaq.size > 0 %},
+    {
+      "@type": "FAQPage",
+      "@id": "{{ url }}#faq",
+      "mainEntity": [
+        {%- for f in jfaq %}
+        { "@type": "Question", "name": {{ f.q | jsonify }}, "acceptedAnswer": { "@type": "Answer", "text": {{ f.a | jsonify }} } }{% unless forloop.last %},{% endunless %}
+        {%- endfor %}
+      ]
+    }
+    {%- endif %}
+  ]
+}
+</script>

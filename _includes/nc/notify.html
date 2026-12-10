@@ -1,0 +1,69 @@
+{%- comment -%}
+  Alert signup. One per page.
+    {% include nc/notify.html community=c %}   pricing/release alert for one community
+    {% include nc/notify.html %}               alerts for new communities anywhere we track
+  Sends through the same FormSubmit endpoint and anti-spam checks as the listing pages.
+{%- endcomment -%}
+{%- assign nc_c = include.community -%}
+{%- if nc_c -%}
+  {%- capture nc_subject %}Pricing alert: {{ nc_c.name }} ({{ nc_c.builder }}, {{ nc_c.city }}){% endcapture -%}
+{%- else -%}
+  {%- assign nc_subject = "New construction alerts: new communities" -%}
+{%- endif -%}
+<section class="notify" id="notify">
+  {%- if nc_c %}
+  <h2>Get pricing for {{ nc_c.name }} first</h2>
+  <p class="sub">{{ nc_c.builder }} hasn't released prices here yet. Builders often offer their best pricing and lot choice to the people already on their list. Leave your email and I'll send you the prices, plans and any incentives the day {{ nc_c.builder }} posts them.</p>
+  {%- else %}
+  <h2>Hear about new communities first</h2>
+  <p class="sub">Get an email when a builder lists a new community or releases pricing for a coming-soon one north of Nashville. A few emails a month at most.</p>
+  {%- endif %}
+  <form id="nc-notify" class="notify-form" action="" method="POST" novalidate>
+    <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="display:none">
+    <input type="text" name="company" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_subject" value="{{ nc_subject | strip | escape }}">
+    <input type="hidden" name="_next" value="https://615realtyguy.com/thankyou.html">
+    <input type="hidden" name="lead_intent" value="{% if nc_c %}nc_pricing_alert{% else %}nc_new_community_alert{% endif %}">
+    {%- if nc_c %}
+    <input type="hidden" name="community" value="{{ nc_c.name | escape }}">
+    <input type="hidden" name="builder" value="{{ nc_c.builder | escape }}">
+    <input type="hidden" name="city" value="{{ nc_c.city | escape }}">
+    {%- endif %}
+    <input type="hidden" name="page" value="https://615realtyguy.com{{ page.url }}">
+    <label>Name<input name="name" type="text" autocomplete="name" required></label>
+    <label>Email<input name="email" type="email" autocomplete="email" required></label>
+    <label>Phone<input name="phone" type="tel" autocomplete="tel" placeholder="Optional"></label>
+    {%- unless nc_c %}
+    <label>Cities you're watching<input name="cities" type="text" placeholder="Optional, e.g. Gallatin"></label>
+    {%- endunless %}
+    <button class="btn" type="submit">{% if nc_c %}Send me the pricing{% else %}Send me alerts{% endif %}</button>
+    <p class="form-msg" role="status"></p>
+  </form>
+  <p class="note">I'm John Crowder, a Realtor with SixOneFive Real Estate Advisors, not the builder. I'll only use your email for these alerts and to answer your questions.</p>
+</section>
+<script>
+(function () {
+  var form = document.getElementById('nc-notify');
+  if (!form) return;
+  var msg = form.querySelector('.form-msg');
+  // Endpoint assembled at runtime so scrapers can't lift a static action URL (same as listings).
+  var FS_ENDPOINT = 'https://' + 'formsubmit' + '.co/' + '83702f691ccf936247e5971732f874a1';
+  var armedAt = Date.now();
+  form.addEventListener('submit', function (e) {
+    if (form._honey.value || form.company.value) { e.preventDefault(); return; }
+    if (Date.now() - armedAt < 3000) { e.preventDefault(); return; }
+    var name = form.name.value.trim(), email = form.email.value.trim();
+    if (!name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      e.preventDefault();
+      msg.textContent = 'Please enter your name and a valid email.';
+      msg.className = 'form-msg err';
+      return;
+    }
+    form.action = FS_ENDPOINT;
+    msg.textContent = 'Thanks! Sending now…';
+    msg.className = 'form-msg ok';
+  });
+})();
+</script>

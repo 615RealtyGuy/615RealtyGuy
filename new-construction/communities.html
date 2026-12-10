@@ -6,6 +6,7 @@ description: "Compare new-construction communities in White House, Gallatin, Hen
 ---
 {%- assign NC = site.data.new_construction -%}
 {%- assign builders = NC.builders | where_exp: "b", "b.listedCount > 0" -%}
+{%- assign listed = NC.communities | where: "listed", true -%}
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -93,6 +94,7 @@ description: "Compare new-construction communities in White House, Gallatin, Hen
 </main>
 
 {% include nc/footer.html %}
+{% include nc/jsonld.html kind="list" crumb="Communities" comms=listed %}
 <script src="/assets/js/nc.js" defer></script>
 </body>
 </html>

@@ -84,6 +84,19 @@ Homes John Crowder is currently representing. This list updates automatically; t
 - [Goodlettsville, TN Real Estate](https://615realtyguy.com/goodlettsville-tn-real-estate.html): Goodlettsville (37072) — closest-in north suburb spanning Davidson and Sumner counties
 - [Cottontown, TN Real Estate](https://615realtyguy.com/cottontown-tn-real-estate.html): Cottontown (37048) — rural northern Sumner County, acreage and quiet
 
+## New Construction North of Nashville
+
+John tracks the new-construction communities of {{ site.data.new_construction.stats.builders }} builders north of Nashville by reading their websites each night: advertised prices, quick move-in homes, incentives, and every price change since June 2026. Pages are regenerated weekly from that data, with the date shown on each page. Figures are what builders advertise, not closed sales.
+
+- [New construction overview](https://615realtyguy.com/new-construction/) — {{ site.data.new_construction.stats.communities }} communities from {{ site.data.new_construction.stats.builders }} builders, {{ site.data.new_construction.stats.homes }} quick move-in homes (as of {{ site.data.new_construction.asOfText }}), coming-soon communities and recent openings
+- [Quick move-in homes](https://615realtyguy.com/new-construction/quick-move-in/) — every inventory home with price, price per sq ft, move-in date, days listed and price changes
+- [Compare communities](https://615realtyguy.com/new-construction/communities/) — starting prices, change since tracking began, incentives, HOA dues
+- [Builders](https://615realtyguy.com/new-construction/builders/) — each builder's communities and how often it cuts or raises prices
+- [New-construction trends](https://615realtyguy.com/new-construction-trends/) — weekly analysis of local builder pricing and incentives against mortgage rates and builder sentiment
+{%- for c in site.data.new_construction.communities %}{% if c.listed %}
+- [{{ c.name }}](https://615realtyguy.com/new-construction/{{ c.slug }}/) — {{ c.builder }}, {{ c.city }}{% if c.priceFromText %}, from {{ c.priceFromText }}{% elsif c.comingSoon %}, coming soon{% endif %}
+{%- endif %}{% endfor %}
+
 ## Market Reports
 
 Original local data, updated regularly, built for the specific towns John serves rather than broad national or statewide numbers.
