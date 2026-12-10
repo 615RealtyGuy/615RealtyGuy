@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-10T17:42:32.789Z",
+ "generated": "2026-12-10T18:06:39.781Z",
  "asOf": "2026-12-10",
  "asOfText": "Dec 10, 2026",
  "stats": {
-  "communities": 21,
-  "builders": 7,
-  "homes": 40,
-  "readyNow": 20,
-  "withIncentive": 4,
-  "maxIncentiveText": "$52,000"
+  "communities": 24,
+  "builders": 8,
+  "homes": 47,
+  "readyNow": 24,
+  "withIncentive": 5,
+  "maxIncentiveText": "$55,000"
  },
  "comingSoon": [
   "caldwell-place",
@@ -16,6 +16,13 @@
   "langford-farms"
  ],
  "announcements": [
+  {
+   "date": "2026-12-10",
+   "kind": "added",
+   "slug": "builders/norfleet-builders",
+   "text": "Now tracking Norfleet Builders, a local builder from White House: Chapel Farms, Cambria and The Tate Reserve",
+   "dateText": "Dec 10, 2026"
+  },
   {
    "date": "2026-11-13",
    "kind": "gone",
@@ -48,7 +55,7 @@
  "faq": [
   {
    "q": "How many new-construction communities are north of Nashville?",
-   "a": "As of Dec 10, 2026, we track 21 communities from 7 builders in Gallatin, Goodlettsville, Hendersonville, Springfield and White House. That isn't every builder in the area."
+   "a": "As of Dec 10, 2026, we track 24 communities from 8 builders in Gallatin, Goodlettsville, Hendersonville, Springfield and White House. That isn't every builder in the area."
   },
   {
    "q": "What are the cheapest new-construction homes north of Nashville?",
@@ -56,7 +63,11 @@
   },
   {
    "q": "Where can I find move-in ready new homes north of Nashville?",
-   "a": "Builders list 40 quick move-in homes across the communities we track, 20 of them ready now; White House has the most ready now (16). See the quick move-in page for every home with prices and move-in dates."
+   "a": "Builders list 47 quick move-in homes across the communities we track, 24 of them ready now; White House has the most ready now (19). See the quick move-in page for every home with prices and move-in dates."
+  },
+  {
+   "q": "Are there local home builders north of Nashville?",
+   "a": "Yes. Norfleet Builders describes itself as a family-owned builder based in White House, TN; we track its communities in Springfield and White House. Local builders carry a Local tag throughout this section."
   }
  ],
  "cities": [
@@ -81,14 +92,14 @@
   {
    "name": "Springfield",
    "slug": "springfield",
-   "communities": 1,
-   "homes": 2
+   "communities": 2,
+   "homes": 4
   },
   {
    "name": "White House",
    "slug": "white-house",
-   "communities": 7,
-   "homes": 21
+   "communities": 9,
+   "homes": 26
   }
  ],
  "builders": [
@@ -124,6 +135,9 @@
    "maxIncentiveText": null,
    "trackedSince": "2026-06-15",
    "trackedSinceText": "Jun 15, 2026",
+   "local": false,
+   "hometown": null,
+   "about": null,
    "faq": [
     {
      "q": "Where is Ryan Homes building north of Nashville?",
@@ -164,6 +178,9 @@
    "maxIncentiveText": "$52,000",
    "trackedSince": "2026-08-20",
    "trackedSinceText": "Aug 20, 2026",
+   "local": false,
+   "hometown": null,
+   "about": null,
    "faq": [
     {
      "q": "Where is Goodall Homes building north of Nashville?",
@@ -188,22 +205,25 @@
     "blackwood-farms",
     "parkside-estates"
    ],
-   "cuts": 8,
+   "cuts": 9,
    "raises": 4,
-   "incentivesAdded": 13,
+   "incentivesAdded": 14,
    "incentivesPulled": 8,
    "listedCount": 3,
-   "homes": 3,
-   "readyNow": 3,
+   "homes": 4,
+   "readyNow": 4,
    "cities": [
     "Gallatin",
     "Springfield"
    ],
-   "priceFrom": 419990,
-   "priceFromText": "$419,990",
-   "maxIncentiveText": "$35,995",
+   "priceFrom": 399990,
+   "priceFromText": "$399,990",
+   "maxIncentiveText": "$55,000",
    "trackedSince": "2026-06-15",
    "trackedSinceText": "Jun 15, 2026",
+   "local": false,
+   "hometown": null,
+   "about": null,
    "faq": [
     {
      "q": "Where is Lennar building north of Nashville?",
@@ -211,11 +231,57 @@
     },
     {
      "q": "How much are new homes from Lennar north of Nashville?",
-     "a": "The lowest starting price Lennar advertises across the communities we track is $419,990, as of Dec 10, 2026. It lists 3 quick move-in homes, 3 ready now."
+     "a": "The lowest starting price Lennar advertises across the communities we track is $399,990, as of Dec 10, 2026. It lists 4 quick move-in homes, 4 ready now."
     },
     {
      "q": "Has Lennar been cutting prices?",
-     "a": "Since Jun 15, 2026, we've seen Lennar cut a community's advertised starting price 8 times and raise one 4 times, and add or deepen incentives 13 times. These are changes to advertised prices, not sale prices."
+     "a": "Since Jun 15, 2026, we've seen Lennar cut a community's advertised starting price 9 times and raise one 4 times, and add or deepen incentives 14 times. These are changes to advertised prices, not sale prices."
+    }
+   ]
+  },
+  {
+   "slug": "norfleet-builders",
+   "name": "Norfleet Builders",
+   "communities": [
+    "chapel-farms",
+    "cambria",
+    "the-tate-reserve"
+   ],
+   "cuts": 0,
+   "raises": 0,
+   "incentivesAdded": 0,
+   "incentivesPulled": 0,
+   "listedCount": 3,
+   "homes": 4,
+   "readyNow": 1,
+   "cities": [
+    "Springfield",
+    "White House"
+   ],
+   "priceFrom": 519990,
+   "priceFromText": "$519,990",
+   "maxIncentiveText": null,
+   "trackedSince": "2026-12-10",
+   "trackedSinceText": "Dec 10, 2026",
+   "local": true,
+   "hometown": "White House",
+   "about": "a family-owned builder based in White House, TN",
+   "faq": [
+    {
+     "q": "Is Norfleet Builders a local builder?",
+     "a": "Yes. Norfleet Builders describes itself as a family-owned builder based in White House, TN."
+    },
+    {
+     "q": "Where is Norfleet Builders building north of Nashville?",
+     "a": "As of Dec 10, 2026, we track 3 Norfleet Builders communities in Springfield and White House: Chapel Farms, Cambria and The Tate Reserve."
+    },
+    {
+     "q": "How much are new homes from Norfleet Builders north of Nashville?",
+     "a": "The lowest starting price Norfleet Builders advertises across the communities we track is $519,990, as of Dec 10, 2026. It lists 4 quick move-in homes, 1 ready now."
+    },
+    {
+     "q": "Has Norfleet Builders been cutting prices?",
+     "a": "We started tracking Norfleet Builders on Dec 10, 2026, so there isn't enough history yet to say. Every change to its advertised prices and incentives will show on this page."
     }
    ]
   },
@@ -242,6 +308,9 @@
    "maxIncentiveText": null,
    "trackedSince": "2026-06-15",
    "trackedSinceText": "Jun 15, 2026",
+   "local": false,
+   "hometown": null,
+   "about": null,
    "faq": [
     {
      "q": "Where is LGI Homes building north of Nashville?",
@@ -279,6 +348,9 @@
    "maxIncentiveText": null,
    "trackedSince": "2026-06-15",
    "trackedSinceText": "Jun 15, 2026",
+   "local": false,
+   "hometown": null,
+   "about": null,
    "faq": [
     {
      "q": "Where is Smith Douglas Homes building north of Nashville?",
@@ -315,6 +387,9 @@
    "maxIncentiveText": null,
    "trackedSince": "2026-08-20",
    "trackedSinceText": "Aug 20, 2026",
+   "local": false,
+   "hometown": null,
+   "about": null,
    "faq": [
     {
      "q": "Where is D.R. Horton (Freedom Homes) building north of Nashville?",
@@ -338,19 +413,22 @@
    ],
    "cuts": 0,
    "raises": 0,
-   "incentivesAdded": 9,
+   "incentivesAdded": 10,
    "incentivesPulled": 8,
    "listedCount": 1,
-   "homes": 1,
-   "readyNow": 0,
+   "homes": 3,
+   "readyNow": 2,
    "cities": [
     "White House"
    ],
    "priceFrom": 336900,
    "priceFromText": "$336,900",
-   "maxIncentiveText": null,
+   "maxIncentiveText": "$28,560",
    "trackedSince": "2026-08-20",
    "trackedSinceText": "Aug 20, 2026",
+   "local": false,
+   "hometown": null,
+   "about": null,
    "faq": [
     {
      "q": "Where is Davidson Homes building north of Nashville?",
@@ -358,11 +436,11 @@
     },
     {
      "q": "How much are new homes from Davidson Homes north of Nashville?",
-     "a": "The lowest starting price Davidson Homes advertises across the communities we track is $336,900, as of Dec 10, 2026. It lists 1 quick move-in home."
+     "a": "The lowest starting price Davidson Homes advertises across the communities we track is $336,900, as of Dec 10, 2026. It lists 3 quick move-in homes, 2 ready now."
     },
     {
      "q": "Has Davidson Homes been cutting prices?",
-     "a": "Since Aug 20, 2026, we've seen Davidson Homes cut a community's advertised starting price 0 times and raise one 0 times, and add or deepen incentives 9 times. These are changes to advertised prices, not sale prices."
+     "a": "Since Aug 20, 2026, we've seen Davidson Homes cut a community's advertised starting price 0 times and raise one 0 times, and add or deepen incentives 10 times. These are changes to advertised prices, not sale prices."
     }
    ]
   }
@@ -374,6 +452,7 @@
    "name": "Avery Trace",
    "builder": "Lennar",
    "builderSlug": "lennar",
+   "local": false,
    "city": "Gallatin",
    "county": "Sumner",
    "status": "Now Selling",
@@ -591,6 +670,7 @@
    "name": "Caldwell Place",
    "builder": "Lennar",
    "builderSlug": "lennar",
+   "local": false,
    "city": "Gallatin",
    "county": "Sumner",
    "status": "Coming Soon",
@@ -663,6 +743,7 @@
    "name": "Kensington Downs Single Family",
    "builder": "Goodall Homes",
    "builderSlug": "goodall-homes",
+   "local": false,
    "city": "Gallatin",
    "county": "Sumner",
    "status": "Coming Soon",
@@ -728,6 +809,7 @@
    "name": "Langford Farms",
    "builder": "Goodall Homes",
    "builderSlug": "goodall-homes",
+   "local": false,
    "city": "Gallatin",
    "county": "Sumner",
    "status": "Coming Soon",
@@ -793,6 +875,7 @@
    "name": "Laurelwood Park",
    "builder": "Smith Douglas Homes",
    "builderSlug": "smith-douglas-homes",
+   "local": false,
    "city": "Gallatin",
    "county": "Sumner",
    "status": "Active",
@@ -1118,6 +1201,7 @@
    "name": "McCain's Station Townhomes",
    "builder": "Ryan Homes",
    "builderSlug": "ryan-homes",
+   "local": false,
    "city": "Gallatin",
    "county": "Sumner",
    "status": "Now Selling",
@@ -1274,6 +1358,7 @@
    "name": "Windsong Townhomes",
    "builder": "Ryan Homes",
    "builderSlug": "ryan-homes",
+   "local": false,
    "city": "Gallatin",
    "county": "Sumner",
    "status": "Now Selling",
@@ -1497,6 +1582,7 @@
    "name": "Winston Place",
    "builder": "Smith Douglas Homes",
    "builderSlug": "smith-douglas-homes",
+   "local": false,
    "city": "Gallatin",
    "county": "Sumner",
    "status": "Closeout",
@@ -1821,6 +1907,7 @@
    "name": "Bethel Ridge Single-Family Homes",
    "builder": "Ryan Homes",
    "builderSlug": "ryan-homes",
+   "local": false,
    "city": "Goodlettsville",
    "county": "Sumner",
    "status": "Now Selling",
@@ -2062,6 +2149,7 @@
    "name": "Bethel Ridge Townhomes",
    "builder": "Ryan Homes",
    "builderSlug": "ryan-homes",
+   "local": false,
    "city": "Goodlettsville",
    "county": "Sumner",
    "status": "Now Selling",
@@ -2271,6 +2359,7 @@
    "name": "Cedarside Townhomes at Dry Creek",
    "builder": "Ryan Homes",
    "builderSlug": "ryan-homes",
+   "local": false,
    "city": "Goodlettsville",
    "county": "Sumner",
    "status": "Now Selling",
@@ -2500,6 +2589,7 @@
    "name": "Crutcher Station",
    "builder": "Ryan Homes",
    "builderSlug": "ryan-homes",
+   "local": false,
    "city": "Hendersonville",
    "county": "Sumner",
    "status": "Now Selling",
@@ -2708,6 +2798,7 @@
    "name": "Hickory Knoll",
    "builder": "LGI Homes",
    "builderSlug": "lgi-homes",
+   "local": false,
    "city": "Hendersonville",
    "county": "Sumner",
    "status": "Active",
@@ -2876,6 +2967,7 @@
    "name": "Blackwood Farms",
    "builder": "Lennar",
    "builderSlug": "lennar",
+   "local": false,
    "city": "Springfield",
    "county": "Robertson",
    "status": "Now Selling",
@@ -2889,25 +2981,25 @@
    "trackedSince": "2026-06-15",
    "trackedSinceText": "Jun 15, 2026",
    "sourceUrl": "https://www.lennar.com/new-homes/tennessee/nashville/springfield/blackwood-farms",
-   "priceFrom": 462990,
-   "priceFromText": "$462,990",
+   "priceFrom": 399990,
+   "priceFromText": "$399,990",
    "priceTo": 484990,
    "priceToText": "$484,990",
    "firstPrice": 414990,
    "firstPriceText": "$414,990",
    "firstPriceDate": "2026-09-25",
    "firstPriceDateText": "Sep 25, 2026",
-   "lastPriceText": "$462,990",
-   "changePct": 11.6,
+   "lastPriceText": "$399,990",
+   "changePct": -3.6,
    "sqftMin": 1673,
    "sqftMax": 2769,
    "sqftText": "1,673–2,769",
    "hoa": null,
    "hoaText": null,
-   "available": 2,
-   "readyNow": 2,
-   "incentive": 30995,
-   "incentiveText": "$30,995",
+   "available": 3,
+   "readyNow": 3,
+   "incentive": 55000,
+   "incentiveText": "$55,000",
    "salesOffice": {
     "address": "Memorial Blvd & Blackwood Rd",
     "city": "Springfield",
@@ -2944,11 +3036,39 @@
     ],
     [
      "2026-12-10",
-     462990
+     399990
     ]
    ],
-   "priceChangeCount": 6,
+   "priceChangeCount": 7,
    "homes": [
+    {
+     "address": "2026 Mossy Creek Hollow Lane",
+     "plan": "Ironwood",
+     "price": 399990,
+     "priceText": "$399,990",
+     "sqft": 2460,
+     "sqftText": "2,460",
+     "beds": 5,
+     "baths": 3,
+     "ppsf": 163,
+     "ready": true,
+     "moveIn": null,
+     "moveInText": "Ready now",
+     "reduction": 55000,
+     "reductionText": "$55,000",
+     "firstSeen": "2026-11-09",
+     "firstSeenText": "Nov 9, 2026",
+     "sinceTrackingStart": false,
+     "daysTracked": 31,
+     "priceChanges": 0,
+     "firstPrice": 399990,
+     "firstPriceText": "$399,990",
+     "cutTotal": null,
+     "cutTotalText": null,
+     "builderUrl": "https://www.lennar.com/new-homes/tennessee/nashville/springfield/blackwood-farms",
+     "builderUrlExact": false,
+     "lastChangeText": null
+    },
     {
      "address": "3244 Dewberry Ridge Lane",
      "plan": "Mayflower",
@@ -3010,6 +3130,18 @@
     {
      "builderUrl": "https://www.lennar.com/new-homes/tennessee/nashville/springfield/blackwood-farms",
      "builderUrlExact": false,
+     "name": "Ironwood",
+     "price": 454990,
+     "priceText": "$454,990",
+     "sqft": 2460,
+     "sqftText": "2,460",
+     "beds": 5,
+     "baths": 3,
+     "stories": null
+    },
+    {
+     "builderUrl": "https://www.lennar.com/new-homes/tennessee/nashville/springfield/blackwood-farms",
+     "builderUrlExact": false,
      "name": "Mayflower",
      "price": 479990,
      "priceText": "$479,990",
@@ -3033,6 +3165,30 @@
     }
    ],
    "events": [
+    {
+     "date": "2026-12-10",
+     "dateText": "Dec 10, 2026",
+     "summary": "Deepest price cut grew ($30,995 → $55,000)",
+     "type": "incentive_deepened"
+    },
+    {
+     "date": "2026-12-10",
+     "dateText": "Dec 10, 2026",
+     "summary": "1 new move-in-ready home(s) (2 → 3)",
+     "type": "new_move_in_ready"
+    },
+    {
+     "date": "2026-12-10",
+     "dateText": "Dec 10, 2026",
+     "summary": "1 more home available (2 → 3)",
+     "type": "inventory_up"
+    },
+    {
+     "date": "2026-12-10",
+     "dateText": "Dec 10, 2026",
+     "summary": "Starting price dropped $63,000 ($462,990 → $399,990)",
+     "type": "price_drop"
+    },
     {
      "date": "2026-11-10",
      "dateText": "Nov 10, 2026",
@@ -3068,45 +3224,21 @@
      "dateText": "Nov 9, 2026",
      "summary": "1 more home available (2 → 3)",
      "type": "inventory_up"
-    },
-    {
-     "date": "2026-11-09",
-     "dateText": "Nov 9, 2026",
-     "summary": "Starting price dropped $63,000 ($462,990 → $399,990)",
-     "type": "price_drop"
-    },
-    {
-     "date": "2026-11-01",
-     "dateText": "Nov 1, 2026",
-     "summary": "New incentive: “Limited-time offer”",
-     "type": "new_incentive"
-    },
-    {
-     "date": "2026-11-01",
-     "dateText": "Nov 1, 2026",
-     "summary": "Deepest price cut grew ($0 → $30,995)",
-     "type": "incentive_deepened"
-    },
-    {
-     "date": "2026-11-01",
-     "dateText": "Nov 1, 2026",
-     "summary": "2 new move-in-ready home(s) (0 → 2)",
-     "type": "new_move_in_ready"
     }
    ],
-   "changeText": "+11.6%",
+   "changeText": "-3.6%",
    "faq": [
     {
      "q": "How much do homes cost in Blackwood Farms?",
-     "a": "As of Dec 10, 2026, Lennar advertises homes in Blackwood Farms from $462,990 to $484,990. The starting price has changed 6 times since Sep 25, 2026, when it was $414,990 (+11.6%)."
+     "a": "As of Dec 10, 2026, Lennar advertises homes in Blackwood Farms from $399,990 to $484,990. The starting price has changed 7 times since Sep 25, 2026, when it was $414,990 (-3.6%)."
     },
     {
      "q": "Are there move-in ready homes in Blackwood Farms?",
-     "a": "Lennar lists 2 quick move-in homes in Blackwood Farms, 2 of them ready now. The lowest-priced is 3244 Dewberry Ridge Lane at $462,990."
+     "a": "Lennar lists 3 quick move-in homes in Blackwood Farms, 3 of them ready now. The lowest-priced is 2026 Mossy Creek Hollow Lane at $399,990."
     },
     {
      "q": "Does Lennar offer incentives at Blackwood Farms?",
-     "a": "Yes. As of Dec 10, 2026, the largest price reduction Lennar advertises on a home in Blackwood Farms is $30,995. Incentives change often and may depend on using the builder's preferred lender, so confirm the terms in writing."
+     "a": "Yes. As of Dec 10, 2026, the largest price reduction Lennar advertises on a home in Blackwood Farms is $55,000. Incentives change often and may depend on using the builder's preferred lender, so confirm the terms in writing."
     },
     {
      "q": "Where is Blackwood Farms?",
@@ -3120,11 +3252,157 @@
    ]
   },
   {
+   "id": "chapel-farms",
+   "slug": "chapel-farms",
+   "name": "Chapel Farms",
+   "builder": "Norfleet Builders",
+   "builderSlug": "norfleet-builders",
+   "local": true,
+   "city": "Springfield",
+   "county": "Robertson",
+   "status": "Active",
+   "comingSoon": false,
+   "firstEver": "2026-12-10",
+   "firstEverText": "Dec 10, 2026",
+   "isNew": false,
+   "listed": true,
+   "lastSeen": "2026-12-10",
+   "lastSeenText": "Dec 10, 2026",
+   "trackedSince": "2026-12-10",
+   "trackedSinceText": "Dec 10, 2026",
+   "sourceUrl": "https://www.buildnorfleet.com/communities/springfield-tn/chapel-farms",
+   "priceFrom": 674990,
+   "priceFromText": "$674,990",
+   "priceTo": 754990,
+   "priceToText": "$754,990",
+   "firstPrice": 674990,
+   "firstPriceText": "$674,990",
+   "firstPriceDate": "2026-12-10",
+   "firstPriceDateText": "Dec 10, 2026",
+   "lastPriceText": "$674,990",
+   "changePct": 0,
+   "sqftMin": 2815,
+   "sqftMax": 3316,
+   "sqftText": "2,815–3,316",
+   "hoa": null,
+   "hoaText": null,
+   "available": 1,
+   "readyNow": 0,
+   "incentive": null,
+   "incentiveText": null,
+   "salesOffice": {
+    "address": "5932 Brown Road",
+    "city": "Springfield",
+    "phone": null
+   },
+   "priceHistory": [
+    [
+     "2026-12-10",
+     674990
+    ]
+   ],
+   "priceChangeCount": 0,
+   "homes": [
+    {
+     "address": "Green Rd",
+     "plan": "Cassie",
+     "price": 679990,
+     "priceText": "$679,990",
+     "sqft": 2805,
+     "sqftText": "2,805",
+     "beds": null,
+     "baths": null,
+     "ppsf": 242,
+     "ready": false,
+     "moveIn": "2027-08",
+     "moveInText": "Aug 2027",
+     "reduction": null,
+     "reductionText": null,
+     "firstSeen": "2026-12-10",
+     "firstSeenText": "Dec 10, 2026",
+     "sinceTrackingStart": true,
+     "daysTracked": 0,
+     "priceChanges": 0,
+     "firstPrice": 679990,
+     "firstPriceText": "$679,990",
+     "cutTotal": null,
+     "cutTotalText": null,
+     "builderUrl": "https://www.buildnorfleet.com/homes/springfield-tn/chapel-farms/green-rd",
+     "builderUrlExact": true,
+     "lastChangeText": null
+    }
+   ],
+   "plans": [
+    {
+     "builderUrl": "https://www.buildnorfleet.com/plan/cassie",
+     "builderUrlExact": true,
+     "name": "Cassie",
+     "price": null,
+     "priceText": "—",
+     "sqft": 2805,
+     "sqftText": "2,805",
+     "beds": 5,
+     "baths": 2,
+     "stories": 2
+    },
+    {
+     "builderUrl": "https://www.buildnorfleet.com/plan/bonnie",
+     "builderUrlExact": true,
+     "name": "Bonnie",
+     "price": null,
+     "priceText": "—",
+     "sqft": 3297,
+     "sqftText": "3,297",
+     "beds": 5,
+     "baths": 3,
+     "stories": 2
+    },
+    {
+     "builderUrl": "https://www.buildnorfleet.com/plan/westbrook",
+     "builderUrlExact": true,
+     "name": "Westbrook",
+     "price": null,
+     "priceText": "—",
+     "sqft": 3053,
+     "sqftText": "3,053",
+     "beds": 5,
+     "baths": 4,
+     "stories": 2
+    }
+   ],
+   "events": [],
+   "changeText": "0.0%",
+   "faq": [
+    {
+     "q": "How much do homes cost in Chapel Farms?",
+     "a": "As of Dec 10, 2026, Norfleet Builders advertises homes in Chapel Farms from $674,990 to $754,990. It hasn't changed since we started tracking it on Dec 10, 2026."
+    },
+    {
+     "q": "Are there move-in ready homes in Chapel Farms?",
+     "a": "Norfleet Builders lists 1 quick move-in home in Chapel Farms. The lowest-priced is Green Rd at $679,990."
+    },
+    {
+     "q": "Does Norfleet Builders offer incentives at Chapel Farms?",
+     "a": "As of Dec 10, 2026, Norfleet Builders isn't advertising a dollar price reduction on homes in Chapel Farms. Builders can still negotiate or offer closing-cost help, so it's worth asking."
+    },
+    {
+     "q": "Where is Chapel Farms?",
+     "a": "Chapel Farms is in Springfield, Tennessee, in Robertson County. The sales office is at 5932 Brown Road, Springfield."
+    },
+    {
+     "q": "Can I use my own real estate agent at Chapel Farms?",
+     "a": "Usually yes, but many builders require your agent to come with you, or be registered, on your first visit. The on-site sales team represents the builder. I'm John Crowder, a Realtor with SixOneFive Real Estate Advisors, and I represent buyers in new construction north of Nashville.",
+     "link": "/blog/do-i-need-agent-buying-new-construction-middle-tennessee/"
+    }
+   ]
+  },
+  {
    "id": "calista-farms",
    "slug": "calista-farms",
    "name": "Calista Farms",
    "builder": "Davidson Homes",
    "builderSlug": "davidson-homes",
+   "local": false,
    "city": "White House",
    "county": "Robertson",
    "status": "New Phase",
@@ -3153,10 +3431,10 @@
    "sqftText": "1,428–2,938",
    "hoa": 25,
    "hoaText": "$25",
-   "available": 1,
-   "readyNow": 0,
-   "incentive": null,
-   "incentiveText": null,
+   "available": 3,
+   "readyNow": 2,
+   "incentive": 28560,
+   "incentiveText": "$28,560",
    "salesOffice": {
     "address": "1030 Tisdale Drive",
     "city": "White House",
@@ -3201,6 +3479,62 @@
      "builderUrl": "https://www.davidsonhomes.com/states/tennessee/nashville-market-area/white-house/calista-farms/",
      "builderUrlExact": false,
      "lastChangeText": null
+    },
+    {
+     "address": "8238 Netterfield Drive",
+     "plan": "The Willow A",
+     "price": 449000,
+     "priceText": "$449,000",
+     "sqft": 2416,
+     "sqftText": "2,416",
+     "beds": 4,
+     "baths": 2,
+     "ppsf": 186,
+     "ready": true,
+     "moveIn": "2026-11",
+     "moveInText": "Ready now",
+     "reduction": 10900,
+     "reductionText": "$10,900",
+     "firstSeen": "2026-09-11",
+     "firstSeenText": "Sep 11, 2026",
+     "sinceTrackingStart": false,
+     "daysTracked": 90,
+     "priceChanges": 2,
+     "firstPrice": 459900,
+     "firstPriceText": "$459,900",
+     "cutTotal": 10900,
+     "cutTotalText": "$10,900",
+     "builderUrl": "https://www.davidsonhomes.com/states/tennessee/nashville-market-area/white-house/calista-farms/",
+     "builderUrlExact": false,
+     "lastChangeText": "Cut $900 on Dec 10, 2026"
+    },
+    {
+     "address": "8198 Netterfield Drive",
+     "plan": "The Henry C",
+     "price": 449900,
+     "priceText": "$449,900",
+     "sqft": 2666,
+     "sqftText": "2,666",
+     "beds": 4,
+     "baths": 2,
+     "ppsf": 169,
+     "ready": true,
+     "moveIn": "2026-11",
+     "moveInText": "Ready now",
+     "reduction": 28560,
+     "reductionText": "$28,560",
+     "firstSeen": "2026-08-20",
+     "firstSeenText": "Aug 20, 2026",
+     "sinceTrackingStart": true,
+     "daysTracked": 112,
+     "priceChanges": 1,
+     "firstPrice": 459900,
+     "firstPriceText": "$459,900",
+     "cutTotal": 10000,
+     "cutTotalText": "$10,000",
+     "builderUrl": "https://www.davidsonhomes.com/states/tennessee/nashville-market-area/white-house/calista-farms/",
+     "builderUrlExact": false,
+     "lastChangeText": "Cut $10,000 on Aug 23, 2026"
     }
    ],
    "plans": [
@@ -3339,6 +3673,18 @@
    ],
    "events": [
     {
+     "date": "2026-12-10",
+     "dateText": "Dec 10, 2026",
+     "summary": "Deepest price cut grew ($0 → $28,560)",
+     "type": "incentive_deepened"
+    },
+    {
+     "date": "2026-12-10",
+     "dateText": "Dec 10, 2026",
+     "summary": "2 more homes available (1 → 3)",
+     "type": "inventory_up"
+    },
+    {
      "date": "2026-11-10",
      "dateText": "Nov 10, 2026",
      "summary": "1 more home available (0 → 1)",
@@ -3385,18 +3731,6 @@
      "dateText": "Oct 13, 2026",
      "summary": "Incentive ended: “Rates as Low as 3.99% (5.656%APR)!”",
      "type": "incentive_removed"
-    },
-    {
-     "date": "2026-10-13",
-     "dateText": "Oct 13, 2026",
-     "summary": "New incentive: “Rates as Low as 4.50% (6.091% APR)!”",
-     "type": "new_incentive"
-    },
-    {
-     "date": "2026-10-11",
-     "dateText": "Oct 11, 2026",
-     "summary": "1 more home available (1 → 2)",
-     "type": "inventory_up"
     }
    ],
    "changeText": "0.0%",
@@ -3407,11 +3741,11 @@
     },
     {
      "q": "Are there move-in ready homes in Calista Farms?",
-     "a": "Davidson Homes lists 1 quick move-in home in Calista Farms. The lowest-priced is 1571 Tisdale Drive at $424,900."
+     "a": "Davidson Homes lists 3 quick move-in homes in Calista Farms, 2 of them ready now. The lowest-priced is 1571 Tisdale Drive at $424,900."
     },
     {
      "q": "Does Davidson Homes offer incentives at Calista Farms?",
-     "a": "As of Dec 10, 2026, Davidson Homes isn't advertising a dollar price reduction on homes in Calista Farms. Builders can still negotiate or offer closing-cost help, so it's worth asking."
+     "a": "Yes. As of Dec 10, 2026, the largest price reduction Davidson Homes advertises on a home in Calista Farms is $28,560. Incentives change often and may depend on using the builder's preferred lender, so confirm the terms in writing."
     },
     {
      "q": "What are the HOA dues in Calista Farms?",
@@ -3429,11 +3763,193 @@
    ]
   },
   {
+   "id": "cambria",
+   "slug": "cambria",
+   "name": "Cambria",
+   "builder": "Norfleet Builders",
+   "builderSlug": "norfleet-builders",
+   "local": true,
+   "city": "White House",
+   "county": "Sumner",
+   "status": "Active",
+   "comingSoon": false,
+   "firstEver": "2026-12-10",
+   "firstEverText": "Dec 10, 2026",
+   "isNew": false,
+   "listed": true,
+   "lastSeen": "2026-12-10",
+   "lastSeenText": "Dec 10, 2026",
+   "trackedSince": "2026-12-10",
+   "trackedSinceText": "Dec 10, 2026",
+   "sourceUrl": "https://www.buildnorfleet.com/communities/white-house-tn/cambria",
+   "priceFrom": 519990,
+   "priceFromText": "$519,990",
+   "priceTo": 629990,
+   "priceToText": "$629,990",
+   "firstPrice": 519990,
+   "firstPriceText": "$519,990",
+   "firstPriceDate": "2026-12-10",
+   "firstPriceDateText": "Dec 10, 2026",
+   "lastPriceText": "$519,990",
+   "changePct": 0,
+   "sqftMin": 2050,
+   "sqftMax": 3116,
+   "sqftText": "2,050–3,116",
+   "hoa": null,
+   "hoaText": null,
+   "available": 1,
+   "readyNow": 1,
+   "incentive": null,
+   "incentiveText": null,
+   "salesOffice": {
+    "address": "Cambria Dr",
+    "city": "White House",
+    "phone": null
+   },
+   "priceHistory": [
+    [
+     "2026-12-10",
+     519990
+    ]
+   ],
+   "priceChangeCount": 0,
+   "homes": [
+    {
+     "address": "305 Trefethen DR",
+     "plan": "Rosewood",
+     "price": 529990,
+     "priceText": "$529,990",
+     "sqft": 2368,
+     "sqftText": "2,368",
+     "beds": 5,
+     "baths": 2,
+     "ppsf": 224,
+     "ready": true,
+     "moveIn": "2026-12",
+     "moveInText": "Ready now",
+     "reduction": null,
+     "reductionText": null,
+     "firstSeen": "2026-12-10",
+     "firstSeenText": "Dec 10, 2026",
+     "sinceTrackingStart": true,
+     "daysTracked": 0,
+     "priceChanges": 0,
+     "firstPrice": 529990,
+     "firstPriceText": "$529,990",
+     "cutTotal": null,
+     "cutTotalText": null,
+     "builderUrl": "https://www.buildnorfleet.com/homes/white-house-tn/cambria/305-trefethen-dr",
+     "builderUrlExact": true,
+     "lastChangeText": null
+    }
+   ],
+   "plans": [
+    {
+     "builderUrl": "https://www.buildnorfleet.com/plan/rosewood",
+     "builderUrlExact": true,
+     "name": "Rosewood",
+     "price": 529990,
+     "priceText": "$529,990",
+     "sqft": 2305,
+     "sqftText": "2,305",
+     "beds": 5,
+     "baths": 2,
+     "stories": 2
+    },
+    {
+     "builderUrl": "https://www.buildnorfleet.com/plan/magnolia",
+     "builderUrlExact": true,
+     "name": "Magnolia",
+     "price": 534990,
+     "priceText": "$534,990",
+     "sqft": null,
+     "sqftText": null,
+     "beds": 4,
+     "baths": 3,
+     "stories": null
+    },
+    {
+     "builderUrl": "https://www.buildnorfleet.com/plan/ivy",
+     "builderUrlExact": true,
+     "name": "Ivy",
+     "price": 569990,
+     "priceText": "$569,990",
+     "sqft": 2404,
+     "sqftText": "2,404",
+     "beds": 4,
+     "baths": 3,
+     "stories": 2
+    },
+    {
+     "builderUrl": "https://www.buildnorfleet.com/plan/oakmont",
+     "builderUrlExact": true,
+     "name": "Oakmont",
+     "price": 584999,
+     "priceText": "$584,999",
+     "sqft": 2736,
+     "sqftText": "2,736",
+     "beds": 5,
+     "baths": 3,
+     "stories": 2
+    },
+    {
+     "builderUrl": "https://www.buildnorfleet.com/plan/cassie",
+     "builderUrlExact": true,
+     "name": "Cassie",
+     "price": 589990,
+     "priceText": "$589,990",
+     "sqft": 2805,
+     "sqftText": "2,805",
+     "beds": 5,
+     "baths": 2,
+     "stories": 2
+    },
+    {
+     "builderUrl": "https://www.buildnorfleet.com/plan/maggie",
+     "builderUrlExact": true,
+     "name": "Maggie",
+     "price": 599990,
+     "priceText": "$599,990",
+     "sqft": 3056,
+     "sqftText": "3,056",
+     "beds": 5,
+     "baths": 3,
+     "stories": 2
+    }
+   ],
+   "events": [],
+   "changeText": "0.0%",
+   "faq": [
+    {
+     "q": "How much do homes cost in Cambria?",
+     "a": "As of Dec 10, 2026, Norfleet Builders advertises homes in Cambria from $519,990 to $629,990. It hasn't changed since we started tracking it on Dec 10, 2026."
+    },
+    {
+     "q": "Are there move-in ready homes in Cambria?",
+     "a": "Norfleet Builders lists 1 quick move-in home in Cambria, 1 of them ready now. The lowest-priced is 305 Trefethen DR at $529,990."
+    },
+    {
+     "q": "Does Norfleet Builders offer incentives at Cambria?",
+     "a": "As of Dec 10, 2026, Norfleet Builders isn't advertising a dollar price reduction on homes in Cambria. Builders can still negotiate or offer closing-cost help, so it's worth asking."
+    },
+    {
+     "q": "Where is Cambria?",
+     "a": "Cambria is in White House, Tennessee, in Sumner County. The sales office is at Cambria Dr, White House."
+    },
+    {
+     "q": "Can I use my own real estate agent at Cambria?",
+     "a": "Usually yes, but many builders require your agent to come with you, or be registered, on your first visit. The on-site sales team represents the builder. I'm John Crowder, a Realtor with SixOneFive Real Estate Advisors, and I represent buyers in new construction north of Nashville.",
+     "link": "/blog/do-i-need-agent-buying-new-construction-middle-tennessee/"
+    }
+   ]
+  },
+  {
    "id": "dorris-farm-at-willow-springs",
    "slug": "dorris-farm-at-willow-springs",
    "name": "Dorris Farm at Willow Springs",
    "builder": "Goodall Homes",
    "builderSlug": "goodall-homes",
+   "local": false,
    "city": "White House",
    "county": "Sumner",
    "status": "Active",
@@ -4039,6 +4555,7 @@
    "name": "Highland Park Condos",
    "builder": "Ryan Homes",
    "builderSlug": "ryan-homes",
+   "local": false,
    "city": "White House",
    "county": "Robertson",
    "status": "Now Selling",
@@ -4264,6 +4781,7 @@
    "name": "Legacy Farms",
    "builder": "D.R. Horton (Freedom Homes)",
    "builderSlug": "dr-horton-freedom-homes",
+   "local": false,
    "city": "White House",
    "county": "Robertson",
    "status": "Now Selling",
@@ -4462,6 +4980,7 @@
    "name": "Moss Farm",
    "builder": "Goodall Homes",
    "builderSlug": "goodall-homes",
+   "local": false,
    "city": "White House",
    "county": "Robertson",
    "status": "Active",
@@ -4983,6 +5502,7 @@
    "name": "Springbrook Reserve",
    "builder": "LGI Homes",
    "builderSlug": "lgi-homes",
+   "local": false,
    "city": "White House",
    "county": "Robertson",
    "status": "Move-in Ready",
@@ -5169,6 +5689,7 @@
    "name": "The Retreat at Bridle Creek",
    "builder": "Ryan Homes",
    "builderSlug": "ryan-homes",
+   "local": false,
    "city": "White House",
    "county": "Robertson",
    "status": "Now Selling",
@@ -5405,11 +5926,173 @@
    ]
   },
   {
+   "id": "the-tate-reserve",
+   "slug": "the-tate-reserve",
+   "name": "The Tate Reserve",
+   "builder": "Norfleet Builders",
+   "builderSlug": "norfleet-builders",
+   "local": true,
+   "city": "White House",
+   "county": "Robertson",
+   "status": "Grand Opening",
+   "comingSoon": false,
+   "firstEver": "2026-12-10",
+   "firstEverText": "Dec 10, 2026",
+   "isNew": false,
+   "listed": true,
+   "lastSeen": "2026-12-10",
+   "lastSeenText": "Dec 10, 2026",
+   "trackedSince": "2026-12-10",
+   "trackedSinceText": "Dec 10, 2026",
+   "sourceUrl": "https://www.buildnorfleet.com/communities/white-house-tn/the-tate-reserve",
+   "priceFrom": 849990,
+   "priceFromText": "$849,990",
+   "priceTo": 949990,
+   "priceToText": "$949,990",
+   "firstPrice": 849990,
+   "firstPriceText": "$849,990",
+   "firstPriceDate": "2026-12-10",
+   "firstPriceDateText": "Dec 10, 2026",
+   "lastPriceText": "$849,990",
+   "changePct": 0,
+   "sqftMin": 3056,
+   "sqftMax": 3297,
+   "sqftText": "3,056–3,297",
+   "hoa": null,
+   "hoaText": null,
+   "available": 2,
+   "readyNow": 0,
+   "incentive": null,
+   "incentiveText": null,
+   "salesOffice": {
+    "address": "6931 Herbert Shannon RD",
+    "city": "White House",
+    "phone": null
+   },
+   "priceHistory": [
+    [
+     "2026-12-10",
+     849990
+    ]
+   ],
+   "priceChangeCount": 0,
+   "homes": [
+    {
+     "address": "6946 Herbert Shannon RD",
+     "plan": "Bonnie",
+     "price": 899990,
+     "priceText": "$899,990",
+     "sqft": 3316,
+     "sqftText": "3,316",
+     "beds": 5,
+     "baths": 3,
+     "ppsf": 271,
+     "ready": false,
+     "moveIn": "2027-01",
+     "moveInText": "Jan 2027",
+     "reduction": null,
+     "reductionText": null,
+     "firstSeen": "2026-12-10",
+     "firstSeenText": "Dec 10, 2026",
+     "sinceTrackingStart": true,
+     "daysTracked": 0,
+     "priceChanges": 0,
+     "firstPrice": 899990,
+     "firstPriceText": "$899,990",
+     "cutTotal": null,
+     "cutTotalText": null,
+     "builderUrl": "https://www.buildnorfleet.com/homes/white-house-tn/the-tate-reserve/6946-herbert-shannon-rd",
+     "builderUrlExact": true,
+     "lastChangeText": null
+    },
+    {
+     "address": "6968 Herbert Shannon RD",
+     "plan": "Bonnie",
+     "price": 899990,
+     "priceText": "$899,990",
+     "sqft": 3316,
+     "sqftText": "3,316",
+     "beds": 5,
+     "baths": 3,
+     "ppsf": 271,
+     "ready": false,
+     "moveIn": "2027-02",
+     "moveInText": "Feb 2027",
+     "reduction": null,
+     "reductionText": null,
+     "firstSeen": "2026-12-10",
+     "firstSeenText": "Dec 10, 2026",
+     "sinceTrackingStart": true,
+     "daysTracked": 0,
+     "priceChanges": 0,
+     "firstPrice": 899990,
+     "firstPriceText": "$899,990",
+     "cutTotal": null,
+     "cutTotalText": null,
+     "builderUrl": "https://www.buildnorfleet.com/homes/white-house-tn/the-tate-reserve/6968-herbert-shannon-rd",
+     "builderUrlExact": true,
+     "lastChangeText": null
+    }
+   ],
+   "plans": [
+    {
+     "builderUrl": "https://www.buildnorfleet.com/plan/bonnie",
+     "builderUrlExact": true,
+     "name": "Bonnie",
+     "price": 849990,
+     "priceText": "$849,990",
+     "sqft": 3297,
+     "sqftText": "3,297",
+     "beds": 5,
+     "baths": 3,
+     "stories": 2
+    },
+    {
+     "builderUrl": "https://www.buildnorfleet.com/plan/westbrook",
+     "builderUrlExact": true,
+     "name": "Westbrook",
+     "price": 849990,
+     "priceText": "$849,990",
+     "sqft": 3053,
+     "sqftText": "3,053",
+     "beds": 5,
+     "baths": 4,
+     "stories": 2
+    }
+   ],
+   "events": [],
+   "changeText": "0.0%",
+   "faq": [
+    {
+     "q": "How much do homes cost in The Tate Reserve?",
+     "a": "As of Dec 10, 2026, Norfleet Builders advertises homes in The Tate Reserve from $849,990 to $949,990. It hasn't changed since we started tracking it on Dec 10, 2026."
+    },
+    {
+     "q": "Are there move-in ready homes in The Tate Reserve?",
+     "a": "Norfleet Builders lists 2 quick move-in homes in The Tate Reserve. The lowest-priced is 6946 Herbert Shannon RD at $899,990."
+    },
+    {
+     "q": "Does Norfleet Builders offer incentives at The Tate Reserve?",
+     "a": "As of Dec 10, 2026, Norfleet Builders isn't advertising a dollar price reduction on homes in The Tate Reserve. Builders can still negotiate or offer closing-cost help, so it's worth asking."
+    },
+    {
+     "q": "Where is The Tate Reserve?",
+     "a": "The Tate Reserve is in White House, Tennessee, in Robertson County. The sales office is at 6931 Herbert Shannon RD, White House."
+    },
+    {
+     "q": "Can I use my own real estate agent at The Tate Reserve?",
+     "a": "Usually yes, but many builders require your agent to come with you, or be registered, on your first visit. The on-site sales team represents the builder. I'm John Crowder, a Realtor with SixOneFive Real Estate Advisors, and I represent buyers in new construction north of Nashville.",
+     "link": "/blog/do-i-need-agent-buying-new-construction-middle-tennessee/"
+    }
+   ]
+  },
+  {
    "id": "ryan-homes-cumberland-landing",
    "slug": "cumberland-landing",
    "name": "Cumberland Landing",
    "builder": "Ryan Homes",
    "builderSlug": "ryan-homes",
+   "local": false,
    "city": "Gallatin",
    "county": "Sumner",
    "status": "No longer listed",
@@ -5478,6 +6161,7 @@
    "name": "Parkside Estates",
    "builder": "Lennar",
    "builderSlug": "lennar",
+   "local": false,
    "city": "Portland",
    "county": "Sumner",
    "status": "No longer listed",
@@ -5631,7 +6315,42 @@
    "communitySlug": "cedarside-townhomes-at-dry-creek",
    "builder": "Ryan Homes",
    "builderSlug": "ryan-homes",
+   "local": false,
    "city": "Goodlettsville"
+  },
+  {
+   "address": "2026 Mossy Creek Hollow Lane",
+   "plan": "Ironwood",
+   "price": 399990,
+   "priceText": "$399,990",
+   "sqft": 2460,
+   "sqftText": "2,460",
+   "beds": 5,
+   "baths": 3,
+   "ppsf": 163,
+   "ready": true,
+   "moveIn": null,
+   "moveInText": "Ready now",
+   "reduction": 55000,
+   "reductionText": "$55,000",
+   "firstSeen": "2026-11-09",
+   "firstSeenText": "Nov 9, 2026",
+   "sinceTrackingStart": false,
+   "daysTracked": 31,
+   "priceChanges": 0,
+   "firstPrice": 399990,
+   "firstPriceText": "$399,990",
+   "cutTotal": null,
+   "cutTotalText": null,
+   "builderUrl": "https://www.lennar.com/new-homes/tennessee/nashville/springfield/blackwood-farms",
+   "builderUrlExact": false,
+   "lastChangeText": null,
+   "community": "Blackwood Farms",
+   "communitySlug": "blackwood-farms",
+   "builder": "Lennar",
+   "builderSlug": "lennar",
+   "local": false,
+   "city": "Springfield"
   },
   {
    "address": "3011 Ventura Ave",
@@ -5664,6 +6383,7 @@
    "communitySlug": "moss-farm",
    "builder": "Goodall Homes",
    "builderSlug": "goodall-homes",
+   "local": false,
    "city": "White House"
   },
   {
@@ -5697,6 +6417,7 @@
    "communitySlug": "moss-farm",
    "builder": "Goodall Homes",
    "builderSlug": "goodall-homes",
+   "local": false,
    "city": "White House"
   },
   {
@@ -5730,6 +6451,7 @@
    "communitySlug": "avery-trace",
    "builder": "Lennar",
    "builderSlug": "lennar",
+   "local": false,
    "city": "Gallatin"
   },
   {
@@ -5763,6 +6485,7 @@
    "communitySlug": "dorris-farm-at-willow-springs",
    "builder": "Goodall Homes",
    "builderSlug": "goodall-homes",
+   "local": false,
    "city": "White House"
   },
   {
@@ -5796,6 +6519,7 @@
    "communitySlug": "moss-farm",
    "builder": "Goodall Homes",
    "builderSlug": "goodall-homes",
+   "local": false,
    "city": "White House"
   },
   {
@@ -5829,6 +6553,7 @@
    "communitySlug": "moss-farm",
    "builder": "Goodall Homes",
    "builderSlug": "goodall-homes",
+   "local": false,
    "city": "White House"
   },
   {
@@ -5862,6 +6587,75 @@
    "communitySlug": "dorris-farm-at-willow-springs",
    "builder": "Goodall Homes",
    "builderSlug": "goodall-homes",
+   "local": false,
+   "city": "White House"
+  },
+  {
+   "address": "8238 Netterfield Drive",
+   "plan": "The Willow A",
+   "price": 449000,
+   "priceText": "$449,000",
+   "sqft": 2416,
+   "sqftText": "2,416",
+   "beds": 4,
+   "baths": 2,
+   "ppsf": 186,
+   "ready": true,
+   "moveIn": "2026-11",
+   "moveInText": "Ready now",
+   "reduction": 10900,
+   "reductionText": "$10,900",
+   "firstSeen": "2026-09-11",
+   "firstSeenText": "Sep 11, 2026",
+   "sinceTrackingStart": false,
+   "daysTracked": 90,
+   "priceChanges": 2,
+   "firstPrice": 459900,
+   "firstPriceText": "$459,900",
+   "cutTotal": 10900,
+   "cutTotalText": "$10,900",
+   "builderUrl": "https://www.davidsonhomes.com/states/tennessee/nashville-market-area/white-house/calista-farms/",
+   "builderUrlExact": false,
+   "lastChangeText": "Cut $900 on Dec 10, 2026",
+   "community": "Calista Farms",
+   "communitySlug": "calista-farms",
+   "builder": "Davidson Homes",
+   "builderSlug": "davidson-homes",
+   "local": false,
+   "city": "White House"
+  },
+  {
+   "address": "8198 Netterfield Drive",
+   "plan": "The Henry C",
+   "price": 449900,
+   "priceText": "$449,900",
+   "sqft": 2666,
+   "sqftText": "2,666",
+   "beds": 4,
+   "baths": 2,
+   "ppsf": 169,
+   "ready": true,
+   "moveIn": "2026-11",
+   "moveInText": "Ready now",
+   "reduction": 28560,
+   "reductionText": "$28,560",
+   "firstSeen": "2026-08-20",
+   "firstSeenText": "Aug 20, 2026",
+   "sinceTrackingStart": true,
+   "daysTracked": 112,
+   "priceChanges": 1,
+   "firstPrice": 459900,
+   "firstPriceText": "$459,900",
+   "cutTotal": 10000,
+   "cutTotalText": "$10,000",
+   "builderUrl": "https://www.davidsonhomes.com/states/tennessee/nashville-market-area/white-house/calista-farms/",
+   "builderUrlExact": false,
+   "lastChangeText": "Cut $10,000 on Aug 23, 2026",
+   "community": "Calista Farms",
+   "communitySlug": "calista-farms",
+   "builder": "Davidson Homes",
+   "builderSlug": "davidson-homes",
+   "local": false,
    "city": "White House"
   },
   {
@@ -5895,6 +6689,7 @@
    "communitySlug": "dorris-farm-at-willow-springs",
    "builder": "Goodall Homes",
    "builderSlug": "goodall-homes",
+   "local": false,
    "city": "White House"
   },
   {
@@ -5928,6 +6723,7 @@
    "communitySlug": "dorris-farm-at-willow-springs",
    "builder": "Goodall Homes",
    "builderSlug": "goodall-homes",
+   "local": false,
    "city": "White House"
   },
   {
@@ -5961,6 +6757,7 @@
    "communitySlug": "dorris-farm-at-willow-springs",
    "builder": "Goodall Homes",
    "builderSlug": "goodall-homes",
+   "local": false,
    "city": "White House"
   },
   {
@@ -5994,6 +6791,7 @@
    "communitySlug": "blackwood-farms",
    "builder": "Lennar",
    "builderSlug": "lennar",
+   "local": false,
    "city": "Springfield"
   },
   {
@@ -6027,6 +6825,7 @@
    "communitySlug": "moss-farm",
    "builder": "Goodall Homes",
    "builderSlug": "goodall-homes",
+   "local": false,
    "city": "White House"
   },
   {
@@ -6060,6 +6859,7 @@
    "communitySlug": "dorris-farm-at-willow-springs",
    "builder": "Goodall Homes",
    "builderSlug": "goodall-homes",
+   "local": false,
    "city": "White House"
   },
   {
@@ -6093,6 +6893,7 @@
    "communitySlug": "dorris-farm-at-willow-springs",
    "builder": "Goodall Homes",
    "builderSlug": "goodall-homes",
+   "local": false,
    "city": "White House"
   },
   {
@@ -6126,6 +6927,7 @@
    "communitySlug": "dorris-farm-at-willow-springs",
    "builder": "Goodall Homes",
    "builderSlug": "goodall-homes",
+   "local": false,
    "city": "White House"
   },
   {
@@ -6159,6 +6961,7 @@
    "communitySlug": "blackwood-farms",
    "builder": "Lennar",
    "builderSlug": "lennar",
+   "local": false,
    "city": "Springfield"
   },
   {
@@ -6192,6 +6995,7 @@
    "communitySlug": "dorris-farm-at-willow-springs",
    "builder": "Goodall Homes",
    "builderSlug": "goodall-homes",
+   "local": false,
    "city": "White House"
   },
   {
@@ -6225,6 +7029,7 @@
    "communitySlug": "dorris-farm-at-willow-springs",
    "builder": "Goodall Homes",
    "builderSlug": "goodall-homes",
+   "local": false,
    "city": "White House"
   },
   {
@@ -6258,6 +7063,41 @@
    "communitySlug": "moss-farm",
    "builder": "Goodall Homes",
    "builderSlug": "goodall-homes",
+   "local": false,
+   "city": "White House"
+  },
+  {
+   "address": "305 Trefethen DR",
+   "plan": "Rosewood",
+   "price": 529990,
+   "priceText": "$529,990",
+   "sqft": 2368,
+   "sqftText": "2,368",
+   "beds": 5,
+   "baths": 2,
+   "ppsf": 224,
+   "ready": true,
+   "moveIn": "2026-12",
+   "moveInText": "Ready now",
+   "reduction": null,
+   "reductionText": null,
+   "firstSeen": "2026-12-10",
+   "firstSeenText": "Dec 10, 2026",
+   "sinceTrackingStart": true,
+   "daysTracked": 0,
+   "priceChanges": 0,
+   "firstPrice": 529990,
+   "firstPriceText": "$529,990",
+   "cutTotal": null,
+   "cutTotalText": null,
+   "builderUrl": "https://www.buildnorfleet.com/homes/white-house-tn/cambria/305-trefethen-dr",
+   "builderUrlExact": true,
+   "lastChangeText": null,
+   "community": "Cambria",
+   "communitySlug": "cambria",
+   "builder": "Norfleet Builders",
+   "builderSlug": "norfleet-builders",
+   "local": true,
    "city": "White House"
   },
   {
@@ -6291,6 +7131,7 @@
    "communitySlug": "highland-park-condos",
    "builder": "Ryan Homes",
    "builderSlug": "ryan-homes",
+   "local": false,
    "city": "White House"
   },
   {
@@ -6324,6 +7165,7 @@
    "communitySlug": "bethel-ridge-townhomes",
    "builder": "Ryan Homes",
    "builderSlug": "ryan-homes",
+   "local": false,
    "city": "Goodlettsville"
   },
   {
@@ -6357,6 +7199,7 @@
    "communitySlug": "windsong-townhomes",
    "builder": "Ryan Homes",
    "builderSlug": "ryan-homes",
+   "local": false,
    "city": "Gallatin"
   },
   {
@@ -6390,6 +7233,7 @@
    "communitySlug": "cedarside-townhomes-at-dry-creek",
    "builder": "Ryan Homes",
    "builderSlug": "ryan-homes",
+   "local": false,
    "city": "Goodlettsville"
   },
   {
@@ -6423,6 +7267,7 @@
    "communitySlug": "laurelwood-park",
    "builder": "Smith Douglas Homes",
    "builderSlug": "smith-douglas-homes",
+   "local": false,
    "city": "Gallatin"
   },
   {
@@ -6456,6 +7301,7 @@
    "communitySlug": "winston-place",
    "builder": "Smith Douglas Homes",
    "builderSlug": "smith-douglas-homes",
+   "local": false,
    "city": "Gallatin"
   },
   {
@@ -6489,6 +7335,7 @@
    "communitySlug": "windsong-townhomes",
    "builder": "Ryan Homes",
    "builderSlug": "ryan-homes",
+   "local": false,
    "city": "Gallatin"
   },
   {
@@ -6522,6 +7369,7 @@
    "communitySlug": "laurelwood-park",
    "builder": "Smith Douglas Homes",
    "builderSlug": "smith-douglas-homes",
+   "local": false,
    "city": "Gallatin"
   },
   {
@@ -6555,6 +7403,7 @@
    "communitySlug": "winston-place",
    "builder": "Smith Douglas Homes",
    "builderSlug": "smith-douglas-homes",
+   "local": false,
    "city": "Gallatin"
   },
   {
@@ -6588,6 +7437,7 @@
    "communitySlug": "laurelwood-park",
    "builder": "Smith Douglas Homes",
    "builderSlug": "smith-douglas-homes",
+   "local": false,
    "city": "Gallatin"
   },
   {
@@ -6621,6 +7471,7 @@
    "communitySlug": "winston-place",
    "builder": "Smith Douglas Homes",
    "builderSlug": "smith-douglas-homes",
+   "local": false,
    "city": "Gallatin"
   },
   {
@@ -6654,6 +7505,7 @@
    "communitySlug": "laurelwood-park",
    "builder": "Smith Douglas Homes",
    "builderSlug": "smith-douglas-homes",
+   "local": false,
    "city": "Gallatin"
   },
   {
@@ -6687,6 +7539,7 @@
    "communitySlug": "winston-place",
    "builder": "Smith Douglas Homes",
    "builderSlug": "smith-douglas-homes",
+   "local": false,
    "city": "Gallatin"
   },
   {
@@ -6720,6 +7573,7 @@
    "communitySlug": "bethel-ridge-single-family-homes",
    "builder": "Ryan Homes",
    "builderSlug": "ryan-homes",
+   "local": false,
    "city": "Goodlettsville"
   },
   {
@@ -6753,6 +7607,7 @@
    "communitySlug": "calista-farms",
    "builder": "Davidson Homes",
    "builderSlug": "davidson-homes",
+   "local": false,
    "city": "White House"
   },
   {
@@ -6786,6 +7641,7 @@
    "communitySlug": "dorris-farm-at-willow-springs",
    "builder": "Goodall Homes",
    "builderSlug": "goodall-homes",
+   "local": false,
    "city": "White House"
   },
   {
@@ -6819,6 +7675,7 @@
    "communitySlug": "the-retreat-at-bridle-creek",
    "builder": "Ryan Homes",
    "builderSlug": "ryan-homes",
+   "local": false,
    "city": "White House"
   },
   {
@@ -6852,6 +7709,109 @@
    "communitySlug": "dorris-farm-at-willow-springs",
    "builder": "Goodall Homes",
    "builderSlug": "goodall-homes",
+   "local": false,
+   "city": "White House"
+  },
+  {
+   "address": "Green Rd",
+   "plan": "Cassie",
+   "price": 679990,
+   "priceText": "$679,990",
+   "sqft": 2805,
+   "sqftText": "2,805",
+   "beds": null,
+   "baths": null,
+   "ppsf": 242,
+   "ready": false,
+   "moveIn": "2027-08",
+   "moveInText": "Aug 2027",
+   "reduction": null,
+   "reductionText": null,
+   "firstSeen": "2026-12-10",
+   "firstSeenText": "Dec 10, 2026",
+   "sinceTrackingStart": true,
+   "daysTracked": 0,
+   "priceChanges": 0,
+   "firstPrice": 679990,
+   "firstPriceText": "$679,990",
+   "cutTotal": null,
+   "cutTotalText": null,
+   "builderUrl": "https://www.buildnorfleet.com/homes/springfield-tn/chapel-farms/green-rd",
+   "builderUrlExact": true,
+   "lastChangeText": null,
+   "community": "Chapel Farms",
+   "communitySlug": "chapel-farms",
+   "builder": "Norfleet Builders",
+   "builderSlug": "norfleet-builders",
+   "local": true,
+   "city": "Springfield"
+  },
+  {
+   "address": "6946 Herbert Shannon RD",
+   "plan": "Bonnie",
+   "price": 899990,
+   "priceText": "$899,990",
+   "sqft": 3316,
+   "sqftText": "3,316",
+   "beds": 5,
+   "baths": 3,
+   "ppsf": 271,
+   "ready": false,
+   "moveIn": "2027-01",
+   "moveInText": "Jan 2027",
+   "reduction": null,
+   "reductionText": null,
+   "firstSeen": "2026-12-10",
+   "firstSeenText": "Dec 10, 2026",
+   "sinceTrackingStart": true,
+   "daysTracked": 0,
+   "priceChanges": 0,
+   "firstPrice": 899990,
+   "firstPriceText": "$899,990",
+   "cutTotal": null,
+   "cutTotalText": null,
+   "builderUrl": "https://www.buildnorfleet.com/homes/white-house-tn/the-tate-reserve/6946-herbert-shannon-rd",
+   "builderUrlExact": true,
+   "lastChangeText": null,
+   "community": "The Tate Reserve",
+   "communitySlug": "the-tate-reserve",
+   "builder": "Norfleet Builders",
+   "builderSlug": "norfleet-builders",
+   "local": true,
+   "city": "White House"
+  },
+  {
+   "address": "6968 Herbert Shannon RD",
+   "plan": "Bonnie",
+   "price": 899990,
+   "priceText": "$899,990",
+   "sqft": 3316,
+   "sqftText": "3,316",
+   "beds": 5,
+   "baths": 3,
+   "ppsf": 271,
+   "ready": false,
+   "moveIn": "2027-02",
+   "moveInText": "Feb 2027",
+   "reduction": null,
+   "reductionText": null,
+   "firstSeen": "2026-12-10",
+   "firstSeenText": "Dec 10, 2026",
+   "sinceTrackingStart": true,
+   "daysTracked": 0,
+   "priceChanges": 0,
+   "firstPrice": 899990,
+   "firstPriceText": "$899,990",
+   "cutTotal": null,
+   "cutTotalText": null,
+   "builderUrl": "https://www.buildnorfleet.com/homes/white-house-tn/the-tate-reserve/6968-herbert-shannon-rd",
+   "builderUrlExact": true,
+   "lastChangeText": null,
+   "community": "The Tate Reserve",
+   "communitySlug": "the-tate-reserve",
+   "builder": "Norfleet Builders",
+   "builderSlug": "norfleet-builders",
+   "local": true,
    "city": "White House"
   },
   {
@@ -6885,6 +7845,7 @@
    "communitySlug": "laurelwood-park",
    "builder": "Smith Douglas Homes",
    "builderSlug": "smith-douglas-homes",
+   "local": false,
    "city": "Gallatin"
   },
   {
@@ -6918,6 +7879,7 @@
    "communitySlug": "winston-place",
    "builder": "Smith Douglas Homes",
    "builderSlug": "smith-douglas-homes",
+   "local": false,
    "city": "Gallatin"
   }
  ]
