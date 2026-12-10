@@ -53,6 +53,7 @@ description: "Compare new-construction communities in White House, Gallatin, Hen
         <option value="500000">$500,000</option>
       </select>
     </label>
+    {% assign localCount = NC.communities | where: "local", true | where: "listed", true | size %}{% if localCount > 0 %}<label class="check"><input type="checkbox" name="local" value="1"> Local builders only</label>{% endif %}
     <label class="check"><input type="checkbox" name="listed" value="1" checked> Hide communities no longer listed</label>
     <div class="count"><b data-count>{{ NC.stats.communities }}</b> communities shown</div>
   </form>
@@ -71,8 +72,8 @@ description: "Compare new-construction communities in White House, Gallatin, Hen
       </tr></thead>
       <tbody>
         {%- for c in NC.communities %}
-        <tr data-row data-name="{{ c.name }}" data-city="{{ c.city }}" data-builder="{{ c.builder }}" data-price="{{ c.priceFrom }}" data-change="{{ c.changePct }}" data-homes="{{ c.homes.size }}" data-incentive="{{ c.incentive }}" data-hoa="{{ c.hoa }}" data-listed="{% if c.listed %}1{% else %}0{% endif %}">
-          <td><a href="/new-construction/{{ c.slug }}/">{{ c.name }}</a><span class="small">{{ c.builder }}</span></td>
+        <tr data-row data-name="{{ c.name }}" data-city="{{ c.city }}" data-builder="{{ c.builder }}" data-local="{% if c.local %}1{% else %}0{% endif %}" data-price="{{ c.priceFrom }}" data-change="{{ c.changePct }}" data-homes="{{ c.homes.size }}" data-incentive="{{ c.incentive }}" data-hoa="{{ c.hoa }}" data-listed="{% if c.listed %}1{% else %}0{% endif %}">
+          <td><a href="/new-construction/{{ c.slug }}/">{{ c.name }}</a><span class="small">{{ c.builder }}{% if c.local %} <span class="tag local" title="Local builder">Local</span>{% endif %}</span></td>
           <td>{{ c.city }}</td>
           <td class="num">{{ c.priceFromText | default: "—" }}</td>
           <td class="num{% if c.changePct < 0 %} down{% elsif c.changePct > 0 %} up{% endif %}">{{ c.changeText | default: "—" }}{% if c.firstPriceText and c.changeText %}<span class="small">from {{ c.firstPriceText }}</span>{% endif %}</td>

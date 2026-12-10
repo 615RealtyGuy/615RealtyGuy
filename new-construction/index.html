@@ -59,7 +59,7 @@ description: "Every new-construction community we track in White House, Gallatin
     <p class="sub">New communities, openings and sell-outs, as they appeared on builders' websites in our nightly checks.</p>
     <ul class="news">
       {%- for a in NC.announcements limit: 8 %}
-      <li><time datetime="{{ a.date }}">{{ a.dateText }}</time>{% if a.kind == "new" %}<span class="tag gold">New</span>{% elsif a.kind == "opened" %}<span class="tag green">Now selling</span>{% else %}<span class="tag dim">Off market</span>{% endif %}<a href="/new-construction/{{ a.slug }}/">{{ a.text }}</a></li>
+      <li><time datetime="{{ a.date }}">{{ a.dateText }}</time>{% if a.kind == "new" %}<span class="tag gold">New</span>{% elsif a.kind == "opened" %}<span class="tag green">Now selling</span>{% elsif a.kind == "added" %}<span class="tag blue">Added</span>{% else %}<span class="tag dim">Off market</span>{% endif %}<a href="/new-construction/{{ a.slug }}/">{{ a.text }}</a></li>
       {%- endfor %}
     </ul>
   </section>
