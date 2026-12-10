@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T17:14:28.967Z",
+ "generated": "2026-12-10T17:30:10.198Z",
  "asOf": "2026-12-10",
  "asOfText": "Dec 10, 2026",
  "stats": {
@@ -10,6 +10,55 @@
   "withIncentive": 4,
   "maxIncentiveText": "$52,000"
  },
+ "comingSoon": [
+  "caldwell-place",
+  "kensington-downs-single-family",
+  "langford-farms"
+ ],
+ "announcements": [
+  {
+   "date": "2026-11-13",
+   "kind": "gone",
+   "slug": "parkside-estates",
+   "text": "Parkside Estates (Lennar, Portland) is no longer listed on the builder's website",
+   "dateText": "Nov 13, 2026"
+  },
+  {
+   "date": "2026-09-25",
+   "kind": "opened",
+   "slug": "blackwood-farms",
+   "text": "Blackwood Farms (Lennar, Springfield) moved from Coming Soon to Now Selling",
+   "dateText": "Sep 25, 2026"
+  },
+  {
+   "date": "2026-07-21",
+   "kind": "opened",
+   "slug": "laurelwood-park",
+   "text": "Laurelwood Park (Smith Douglas Homes, Gallatin) moved from Coming Soon to Grand Opening",
+   "dateText": "Jul 21, 2026"
+  },
+  {
+   "date": "2026-07-07",
+   "kind": "gone",
+   "slug": "cumberland-landing",
+   "text": "Cumberland Landing (Ryan Homes, Gallatin) is no longer listed on the builder's website",
+   "dateText": "Jul 7, 2026"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How many new-construction communities are north of Nashville?",
+   "a": "As of Dec 10, 2026, we track 21 communities from 7 builders in Gallatin, Goodlettsville, Hendersonville, Springfield and White House. That isn't every builder in the area."
+  },
+  {
+   "q": "What are the cheapest new-construction homes north of Nashville?",
+   "a": "The lowest advertised starting price we track is $199,990 at Highland Park Condos by Ryan Homes in White House, as of Dec 10, 2026."
+  },
+  {
+   "q": "Where can I find move-in ready new homes north of Nashville?",
+   "a": "Builders list 40 quick move-in homes across the communities we track, 20 of them ready now; White House has the most ready now (16). See the quick move-in page for every home with prices and move-in dates."
+  }
+ ],
  "cities": [
   {
    "name": "Gallatin",
@@ -72,7 +121,23 @@
    ],
    "priceFrom": 199990,
    "priceFromText": "$199,990",
-   "maxIncentiveText": null
+   "maxIncentiveText": null,
+   "trackedSince": "2026-06-15",
+   "trackedSinceText": "Jun 15, 2026",
+   "faq": [
+    {
+     "q": "Where is Ryan Homes building north of Nashville?",
+     "a": "As of Dec 10, 2026, we track 8 Ryan Homes communities in Gallatin, Goodlettsville, Hendersonville and White House: McCain's Station Townhomes, Windsong Townhomes, Bethel Ridge Single-Family Homes, Bethel Ridge Townhomes, Cedarside Townhomes at Dry Creek, Crutcher Station, Highland Park Condos and The Retreat at Bridle Creek."
+    },
+    {
+     "q": "How much are new homes from Ryan Homes north of Nashville?",
+     "a": "The lowest starting price Ryan Homes advertises across the communities we track is $199,990, as of Dec 10, 2026. It lists 8 quick move-in homes, 1 ready now."
+    },
+    {
+     "q": "Has Ryan Homes been cutting prices?",
+     "a": "Since Jun 15, 2026, we've seen Ryan Homes cut a community's advertised starting price 18 times and raise one 15 times, and add or deepen incentives 0 times. These are changes to advertised prices, not sale prices."
+    }
+   ]
   },
   {
    "slug": "goodall-homes",
@@ -96,7 +161,23 @@
    ],
    "priceFrom": 424914,
    "priceFromText": "$424,914",
-   "maxIncentiveText": "$52,000"
+   "maxIncentiveText": "$52,000",
+   "trackedSince": "2026-08-20",
+   "trackedSinceText": "Aug 20, 2026",
+   "faq": [
+    {
+     "q": "Where is Goodall Homes building north of Nashville?",
+     "a": "As of Dec 10, 2026, we track 4 Goodall Homes communities in Gallatin and White House: Kensington Downs Single Family, Langford Farms, Dorris Farm at Willow Springs and Moss Farm."
+    },
+    {
+     "q": "How much are new homes from Goodall Homes north of Nashville?",
+     "a": "The lowest starting price Goodall Homes advertises across the communities we track is $424,914, as of Dec 10, 2026. It lists 18 quick move-in homes, 16 ready now."
+    },
+    {
+     "q": "Has Goodall Homes been cutting prices?",
+     "a": "Since Aug 20, 2026, we've seen Goodall Homes cut a community's advertised starting price 7 times and raise one 6 times, and add or deepen incentives 83 times. These are changes to advertised prices, not sale prices."
+    }
+   ]
   },
   {
    "slug": "lennar",
@@ -120,7 +201,23 @@
    ],
    "priceFrom": 419990,
    "priceFromText": "$419,990",
-   "maxIncentiveText": "$35,995"
+   "maxIncentiveText": "$35,995",
+   "trackedSince": "2026-06-15",
+   "trackedSinceText": "Jun 15, 2026",
+   "faq": [
+    {
+     "q": "Where is Lennar building north of Nashville?",
+     "a": "As of Dec 10, 2026, we track 3 Lennar communities in Gallatin and Springfield: Avery Trace, Caldwell Place and Blackwood Farms."
+    },
+    {
+     "q": "How much are new homes from Lennar north of Nashville?",
+     "a": "The lowest starting price Lennar advertises across the communities we track is $419,990, as of Dec 10, 2026. It lists 3 quick move-in homes, 3 ready now."
+    },
+    {
+     "q": "Has Lennar been cutting prices?",
+     "a": "Since Jun 15, 2026, we've seen Lennar cut a community's advertised starting price 8 times and raise one 4 times, and add or deepen incentives 13 times. These are changes to advertised prices, not sale prices."
+    }
+   ]
   },
   {
    "slug": "lgi-homes",
@@ -142,7 +239,23 @@
    ],
    "priceFrom": 459900,
    "priceFromText": "$459,900",
-   "maxIncentiveText": null
+   "maxIncentiveText": null,
+   "trackedSince": "2026-06-15",
+   "trackedSinceText": "Jun 15, 2026",
+   "faq": [
+    {
+     "q": "Where is LGI Homes building north of Nashville?",
+     "a": "As of Dec 10, 2026, we track 2 LGI Homes communities in Hendersonville and White House: Hickory Knoll and Springbrook Reserve."
+    },
+    {
+     "q": "How much are new homes from LGI Homes north of Nashville?",
+     "a": "The lowest starting price LGI Homes advertises across the communities we track is $459,900, as of Dec 10, 2026."
+    },
+    {
+     "q": "Has LGI Homes been cutting prices?",
+     "a": "Since Jun 15, 2026, we've seen LGI Homes cut a community's advertised starting price once and raise one once, and add or deepen incentives 0 times. These are changes to advertised prices, not sale prices."
+    }
+   ]
   },
   {
    "slug": "smith-douglas-homes",
@@ -163,7 +276,23 @@
    ],
    "priceFrom": 299990,
    "priceFromText": "$299,990",
-   "maxIncentiveText": null
+   "maxIncentiveText": null,
+   "trackedSince": "2026-06-15",
+   "trackedSinceText": "Jun 15, 2026",
+   "faq": [
+    {
+     "q": "Where is Smith Douglas Homes building north of Nashville?",
+     "a": "As of Dec 10, 2026, we track 2 Smith Douglas Homes communities in Gallatin: Laurelwood Park and Winston Place."
+    },
+    {
+     "q": "How much are new homes from Smith Douglas Homes north of Nashville?",
+     "a": "The lowest starting price Smith Douglas Homes advertises across the communities we track is $299,990, as of Dec 10, 2026. It lists 10 quick move-in homes."
+    },
+    {
+     "q": "Has Smith Douglas Homes been cutting prices?",
+     "a": "Since Jun 15, 2026, we've seen Smith Douglas Homes cut a community's advertised starting price 9 times and raise one twice, and add or deepen incentives 0 times. These are changes to advertised prices, not sale prices."
+    }
+   ]
   },
   {
    "slug": "dr-horton-freedom-homes",
@@ -183,7 +312,23 @@
    ],
    "priceFrom": 340990,
    "priceFromText": "$340,990",
-   "maxIncentiveText": null
+   "maxIncentiveText": null,
+   "trackedSince": "2026-08-20",
+   "trackedSinceText": "Aug 20, 2026",
+   "faq": [
+    {
+     "q": "Where is D.R. Horton (Freedom Homes) building north of Nashville?",
+     "a": "As of Dec 10, 2026, we track 1 D.R. Horton (Freedom Homes) community in White House: Legacy Farms."
+    },
+    {
+     "q": "How much are new homes from D.R. Horton (Freedom Homes) north of Nashville?",
+     "a": "The lowest starting price D.R. Horton (Freedom Homes) advertises across the communities we track is $340,990, as of Dec 10, 2026."
+    },
+    {
+     "q": "Has D.R. Horton (Freedom Homes) been cutting prices?",
+     "a": "Since Aug 20, 2026, we've seen D.R. Horton (Freedom Homes) cut a community's advertised starting price 0 times and raise one 0 times, and add or deepen incentives 0 times. These are changes to advertised prices, not sale prices."
+    }
+   ]
   },
   {
    "slug": "davidson-homes",
@@ -203,7 +348,23 @@
    ],
    "priceFrom": 336900,
    "priceFromText": "$336,900",
-   "maxIncentiveText": null
+   "maxIncentiveText": null,
+   "trackedSince": "2026-08-20",
+   "trackedSinceText": "Aug 20, 2026",
+   "faq": [
+    {
+     "q": "Where is Davidson Homes building north of Nashville?",
+     "a": "As of Dec 10, 2026, we track 1 Davidson Homes community in White House: Calista Farms."
+    },
+    {
+     "q": "How much are new homes from Davidson Homes north of Nashville?",
+     "a": "The lowest starting price Davidson Homes advertises across the communities we track is $336,900, as of Dec 10, 2026. It lists 1 quick move-in home."
+    },
+    {
+     "q": "Has Davidson Homes been cutting prices?",
+     "a": "Since Aug 20, 2026, we've seen Davidson Homes cut a community's advertised starting price 0 times and raise one 0 times, and add or deepen incentives 9 times. These are changes to advertised prices, not sale prices."
+    }
+   ]
   }
  ],
  "communities": [
@@ -216,6 +377,10 @@
    "city": "Gallatin",
    "county": "Sumner",
    "status": "Now Selling",
+   "comingSoon": false,
+   "firstEver": "2026-06-15",
+   "firstEverText": "Jun 15, 2026",
+   "isNew": false,
    "listed": true,
    "lastSeen": "2026-12-10",
    "lastSeenText": "Dec 10, 2026",
@@ -314,11 +479,15 @@
      "firstPriceText": "$494,990",
      "cutTotal": 65000,
      "cutTotalText": "$65,000",
+     "builderUrl": "https://www.lennar.com/new-homes/tennessee/nashville/gallatin/avery-trace",
+     "builderUrlExact": false,
      "lastChangeText": "Cut $10,000 on Oct 20, 2026"
     }
    ],
    "plans": [
     {
+     "builderUrl": "https://www.lennar.com/new-homes/tennessee/nashville/gallatin/avery-trace",
+     "builderUrlExact": false,
      "name": "Mayflower",
      "price": 449990,
      "priceText": "$449,990",
@@ -391,7 +560,30 @@
      "type": "inventory_down"
     }
    ],
-   "changeText": "-1.2%"
+   "changeText": "-1.2%",
+   "faq": [
+    {
+     "q": "How much do homes cost in Avery Trace?",
+     "a": "As of Dec 10, 2026, Lennar advertises homes in Avery Trace from $419,990 to $429,990. The starting price has changed 8 times since Jun 15, 2026, when it was $424,990 (-1.2%)."
+    },
+    {
+     "q": "Are there move-in ready homes in Avery Trace?",
+     "a": "Lennar lists 1 quick move-in home in Avery Trace, 1 of them ready now. The lowest-priced is 253 Dante Drive at $429,990."
+    },
+    {
+     "q": "Does Lennar offer incentives at Avery Trace?",
+     "a": "Yes. As of Dec 10, 2026, the largest price reduction Lennar advertises on a home in Avery Trace is $35,995. Incentives change often and may depend on using the builder's preferred lender, so confirm the terms in writing."
+    },
+    {
+     "q": "Where is Avery Trace?",
+     "a": "Avery Trace is in Gallatin, Tennessee, in Sumner County. The sales office is at 212 Dante Drive, Gallatin."
+    },
+    {
+     "q": "Can I use my own real estate agent at Avery Trace?",
+     "a": "Usually yes, but many builders require your agent to come with you, or be registered, on your first visit. The on-site sales team represents the builder. I'm John Crowder, a Realtor with SixOneFive Real Estate Advisors, and I represent buyers in new construction north of Nashville.",
+     "link": "/blog/do-i-need-agent-buying-new-construction-middle-tennessee/"
+    }
+   ]
   },
   {
    "id": "lennar-caldwell-place",
@@ -402,6 +594,10 @@
    "city": "Gallatin",
    "county": "Sumner",
    "status": "Coming Soon",
+   "comingSoon": true,
+   "firstEver": "2026-06-15",
+   "firstEverText": "Jun 15, 2026",
+   "isNew": false,
    "listed": true,
    "lastSeen": "2026-12-10",
    "lastSeenText": "Dec 10, 2026",
@@ -444,7 +640,22 @@
      "type": "new_community"
     }
    ],
-   "changeText": null
+   "changeText": null,
+   "faq": [
+    {
+     "q": "How much will homes cost in Caldwell Place?",
+     "a": "Lennar lists Caldwell Place in Gallatin as coming soon and hadn't posted prices as of Dec 10, 2026. Sign up on this page to get pricing the day it's released."
+    },
+    {
+     "q": "Where is Caldwell Place?",
+     "a": "Caldwell Place is in Gallatin, Tennessee, in Sumner County. The sales office is at 109 Miss B Blvd, Gallatin."
+    },
+    {
+     "q": "Can I use my own real estate agent at Caldwell Place?",
+     "a": "Usually yes, but many builders require your agent to come with you, or be registered, on your first visit. The on-site sales team represents the builder. I'm John Crowder, a Realtor with SixOneFive Real Estate Advisors, and I represent buyers in new construction north of Nashville.",
+     "link": "/blog/do-i-need-agent-buying-new-construction-middle-tennessee/"
+    }
+   ]
   },
   {
    "id": "kensington-downs-single-family",
@@ -455,6 +666,10 @@
    "city": "Gallatin",
    "county": "Sumner",
    "status": "Coming Soon",
+   "comingSoon": true,
+   "firstEver": "2026-08-19",
+   "firstEverText": "Aug 19, 2026",
+   "isNew": false,
    "listed": true,
    "lastSeen": "2026-12-10",
    "lastSeenText": "Dec 10, 2026",
@@ -490,7 +705,22 @@
    "homes": [],
    "plans": [],
    "events": [],
-   "changeText": null
+   "changeText": null,
+   "faq": [
+    {
+     "q": "How much will homes cost in Kensington Downs Single Family?",
+     "a": "Goodall Homes lists Kensington Downs Single Family in Gallatin as coming soon and hadn't posted prices as of Dec 10, 2026. Sign up on this page to get pricing the day it's released."
+    },
+    {
+     "q": "Where is Kensington Downs Single Family?",
+     "a": "Kensington Downs Single Family is in Gallatin, Tennessee, in Sumner County. The sales office is at Grandstand Blvd, Gallatin."
+    },
+    {
+     "q": "Can I use my own real estate agent at Kensington Downs Single Family?",
+     "a": "Usually yes, but many builders require your agent to come with you, or be registered, on your first visit. The on-site sales team represents the builder. I'm John Crowder, a Realtor with SixOneFive Real Estate Advisors, and I represent buyers in new construction north of Nashville.",
+     "link": "/blog/do-i-need-agent-buying-new-construction-middle-tennessee/"
+    }
+   ]
   },
   {
    "id": "langford-farms",
@@ -501,6 +731,10 @@
    "city": "Gallatin",
    "county": "Sumner",
    "status": "Coming Soon",
+   "comingSoon": true,
+   "firstEver": "2026-08-19",
+   "firstEverText": "Aug 19, 2026",
+   "isNew": false,
    "listed": true,
    "lastSeen": "2026-12-10",
    "lastSeenText": "Dec 10, 2026",
@@ -536,7 +770,22 @@
    "homes": [],
    "plans": [],
    "events": [],
-   "changeText": null
+   "changeText": null,
+   "faq": [
+    {
+     "q": "How much will homes cost in Langford Farms?",
+     "a": "Goodall Homes lists Langford Farms in Gallatin as coming soon and hadn't posted prices as of Dec 10, 2026. Sign up on this page to get pricing the day it's released."
+    },
+    {
+     "q": "Where is Langford Farms?",
+     "a": "Langford Farms is in Gallatin, Tennessee, in Sumner County. The sales office is at Mattieton Lane, Gallatin."
+    },
+    {
+     "q": "Can I use my own real estate agent at Langford Farms?",
+     "a": "Usually yes, but many builders require your agent to come with you, or be registered, on your first visit. The on-site sales team represents the builder. I'm John Crowder, a Realtor with SixOneFive Real Estate Advisors, and I represent buyers in new construction north of Nashville.",
+     "link": "/blog/do-i-need-agent-buying-new-construction-middle-tennessee/"
+    }
+   ]
   },
   {
    "id": "smith-douglas-laurelwood-park",
@@ -547,6 +796,10 @@
    "city": "Gallatin",
    "county": "Sumner",
    "status": "Active",
+   "comingSoon": false,
+   "firstEver": "2026-06-15",
+   "firstEverText": "Jun 15, 2026",
+   "isNew": false,
    "listed": true,
    "lastSeen": "2026-12-10",
    "lastSeenText": "Dec 10, 2026",
@@ -617,6 +870,8 @@
      "firstPriceText": "$299,990",
      "cutTotal": null,
      "cutTotalText": null,
+     "builderUrl": "https://www.smithdouglas.com/communities/nashville-tn/gallatin/laurelwood-park",
+     "builderUrlExact": false,
      "lastChangeText": null
     },
     {
@@ -643,6 +898,8 @@
      "firstPriceText": "$344,265",
      "cutTotal": 10100,
      "cutTotalText": "$10,100",
+     "builderUrl": "https://www.smithdouglas.com/communities/nashville-tn/gallatin/laurelwood-park",
+     "builderUrlExact": false,
      "lastChangeText": "Cut $10,100 on Oct 11, 2026"
     },
     {
@@ -669,6 +926,8 @@
      "firstPriceText": "$359,990",
      "cutTotal": 50000,
      "cutTotalText": "$50,000",
+     "builderUrl": "https://www.smithdouglas.com/communities/nashville-tn/gallatin/laurelwood-park",
+     "builderUrlExact": false,
      "lastChangeText": "Raised $39,785 on Nov 24, 2026"
     },
     {
@@ -695,6 +954,8 @@
      "firstPriceText": "$359,990",
      "cutTotal": 14500,
      "cutTotalText": "$14,500",
+     "builderUrl": "https://www.smithdouglas.com/communities/nashville-tn/gallatin/laurelwood-park",
+     "builderUrlExact": false,
      "lastChangeText": "Raised $14,500 on Nov 22, 2026"
     },
     {
@@ -721,11 +982,15 @@
      "firstPriceText": null,
      "cutTotal": null,
      "cutTotalText": null,
+     "builderUrl": "https://www.smithdouglas.com/communities/nashville-tn/gallatin/laurelwood-park",
+     "builderUrlExact": false,
      "lastChangeText": null
     }
    ],
    "plans": [
     {
+     "builderUrl": "https://www.smithdouglas.com/communities/nashville-tn/gallatin/laurelwood-park",
+     "builderUrlExact": false,
      "name": "The Ellison II",
      "price": null,
      "priceText": "—",
@@ -736,6 +1001,8 @@
      "stories": 2
     },
     {
+     "builderUrl": "https://www.smithdouglas.com/communities/nashville-tn/gallatin/laurelwood-park",
+     "builderUrlExact": false,
      "name": "The Maddux II",
      "price": null,
      "priceText": "—",
@@ -746,6 +1013,8 @@
      "stories": 2
     },
     {
+     "builderUrl": "https://www.smithdouglas.com/communities/nashville-tn/gallatin/laurelwood-park",
+     "builderUrlExact": false,
      "name": "The Norwood II",
      "price": null,
      "priceText": "—",
@@ -818,7 +1087,30 @@
      "type": "inventory_up"
     }
    ],
-   "changeText": "-3.2%"
+   "changeText": "-3.2%",
+   "faq": [
+    {
+     "q": "How much do homes cost in Laurelwood Park?",
+     "a": "As of Dec 10, 2026, Smith Douglas Homes advertises homes in Laurelwood Park from $299,990 to $359,990. The starting price has changed once since Jul 21, 2026, when it was $309,990 (-3.2%)."
+    },
+    {
+     "q": "Are there move-in ready homes in Laurelwood Park?",
+     "a": "Smith Douglas Homes lists 5 quick move-in homes in Laurelwood Park. The lowest-priced is 709 Shreve Drive Lot 39 at $299,990."
+    },
+    {
+     "q": "Does Smith Douglas Homes offer incentives at Laurelwood Park?",
+     "a": "As of Dec 10, 2026, Smith Douglas Homes isn't advertising a dollar price reduction on homes in Laurelwood Park. Builders can still negotiate or offer closing-cost help, so it's worth asking."
+    },
+    {
+     "q": "Where is Laurelwood Park?",
+     "a": "Laurelwood Park is in Gallatin, Tennessee, in Sumner County. The sales office is at 433 Kingsbury Dr, Gallatin."
+    },
+    {
+     "q": "Can I use my own real estate agent at Laurelwood Park?",
+     "a": "Usually yes, but many builders require your agent to come with you, or be registered, on your first visit. The on-site sales team represents the builder. I'm John Crowder, a Realtor with SixOneFive Real Estate Advisors, and I represent buyers in new construction north of Nashville.",
+     "link": "/blog/do-i-need-agent-buying-new-construction-middle-tennessee/"
+    }
+   ]
   },
   {
    "id": "ryan-homes-mccain-s-station-townhomes",
@@ -829,6 +1121,10 @@
    "city": "Gallatin",
    "county": "Sumner",
    "status": "Now Selling",
+   "comingSoon": false,
+   "firstEver": "2026-06-15",
+   "firstEverText": "Jun 15, 2026",
+   "isNew": false,
    "listed": true,
    "lastSeen": "2026-12-10",
    "lastSeenText": "Dec 10, 2026",
@@ -885,6 +1181,8 @@
    "homes": [],
    "plans": [
     {
+     "builderUrl": "https://www.ryanhomes.com/new-homes/communities/10222120152104/products/61524/tennessee/gallatin/mccainsstation/roxbury",
+     "builderUrlExact": true,
      "name": "Roxbury",
      "price": 281990,
      "priceText": "$281,990",
@@ -895,6 +1193,8 @@
      "stories": null
     },
     {
+     "builderUrl": "https://www.ryanhomes.com/new-homes/communities/10222120152104/products/62519/tennessee/gallatin/mccainsstation/roxburyextension",
+     "builderUrlExact": true,
      "name": "Roxbury Grande",
      "price": 306990,
      "priceText": "$306,990",
@@ -943,7 +1243,30 @@
      "type": "price_increase"
     }
    ],
-   "changeText": "-2.8%"
+   "changeText": "-2.8%",
+   "faq": [
+    {
+     "q": "How much do homes cost in McCain's Station Townhomes?",
+     "a": "As of Dec 10, 2026, Ryan Homes advertises homes in McCain's Station Townhomes from $281,990 to $306,990. The starting price has changed 3 times since Jun 15, 2026, when it was $289,990 (-2.8%)."
+    },
+    {
+     "q": "Are there move-in ready homes in McCain's Station Townhomes?",
+     "a": "Not as of Dec 10, 2026. Ryan Homes isn't advertising any quick move-in homes in McCain's Station Townhomes; buyers would build one of its 2 floor plans."
+    },
+    {
+     "q": "Does Ryan Homes offer incentives at McCain's Station Townhomes?",
+     "a": "As of Dec 10, 2026, Ryan Homes isn't advertising a dollar price reduction on homes in McCain's Station Townhomes. Builders can still negotiate or offer closing-cost help, so it's worth asking."
+    },
+    {
+     "q": "Where is McCain's Station Townhomes?",
+     "a": "McCain's Station Townhomes is in Gallatin, Tennessee, in Sumner County."
+    },
+    {
+     "q": "Can I use my own real estate agent at McCain's Station Townhomes?",
+     "a": "Usually yes, but many builders require your agent to come with you, or be registered, on your first visit. The on-site sales team represents the builder. I'm John Crowder, a Realtor with SixOneFive Real Estate Advisors, and I represent buyers in new construction north of Nashville.",
+     "link": "/blog/do-i-need-agent-buying-new-construction-middle-tennessee/"
+    }
+   ]
   },
   {
    "id": "ryan-homes-windsong-townhomes",
@@ -954,6 +1277,10 @@
    "city": "Gallatin",
    "county": "Sumner",
    "status": "Now Selling",
+   "comingSoon": false,
+   "firstEver": "2026-06-15",
+   "firstEverText": "Jun 15, 2026",
+   "isNew": false,
    "listed": true,
    "lastSeen": "2026-12-10",
    "lastSeenText": "Dec 10, 2026",
@@ -1036,6 +1363,8 @@
      "firstPriceText": "$298,000",
      "cutTotal": 30000,
      "cutTotalText": "$30,000",
+     "builderUrl": "https://www.ryanhomes.com/new-homes/communities/10222120151921/specs/31405/tennessee/gallatin/windsong",
+     "builderUrlExact": true,
      "lastChangeText": "Cut $30,000 on Dec 4, 2026"
     },
     {
@@ -1062,11 +1391,15 @@
      "firstPriceText": "$321,000",
      "cutTotal": null,
      "cutTotalText": null,
+     "builderUrl": "https://www.ryanhomes.com/new-homes/communities/10222120151921/specs/32211/tennessee/gallatin/windsong",
+     "builderUrlExact": true,
      "lastChangeText": null
     }
    ],
    "plans": [
     {
+     "builderUrl": "https://www.ryanhomes.com/new-homes/communities/10222120151921/products/60366/tennessee/gallatin/windsong/roxbury",
+     "builderUrlExact": true,
      "name": "Roxbury",
      "price": 264990,
      "priceText": "$264,990",
@@ -1077,6 +1410,8 @@
      "stories": null
     },
     {
+     "builderUrl": "https://www.ryanhomes.com/new-homes/communities/10222120151921/products/60465/tennessee/gallatin/windsong/rosecliff",
+     "builderUrlExact": true,
      "name": "Rosecliff",
      "price": 299990,
      "priceText": "$299,990",
@@ -1129,15 +1464,32 @@
      "dateText": "Aug 7, 2026",
      "summary": "Starting price rose $5,000 ($269,990 → $274,990)",
      "type": "price_increase"
-    },
-    {
-     "date": "2026-06-15",
-     "dateText": "Jun 15, 2026",
-     "summary": "Top of range rose ($269,990 → $299,990)",
-     "type": "price_ceiling_change"
     }
    ],
-   "changeText": "-1.9%"
+   "changeText": "-1.9%",
+   "faq": [
+    {
+     "q": "How much do homes cost in Windsong Townhomes?",
+     "a": "As of Dec 10, 2026, Ryan Homes advertises homes in Windsong Townhomes from $264,990 to $299,990. The starting price has changed 4 times since Jun 15, 2026, when it was $269,990 (-1.9%)."
+    },
+    {
+     "q": "Are there move-in ready homes in Windsong Townhomes?",
+     "a": "Ryan Homes lists 2 quick move-in homes in Windsong Townhomes. The lowest-priced is Roxbury plan (address not posted) at $268,000."
+    },
+    {
+     "q": "Does Ryan Homes offer incentives at Windsong Townhomes?",
+     "a": "As of Dec 10, 2026, Ryan Homes isn't advertising a dollar price reduction on homes in Windsong Townhomes. Builders can still negotiate or offer closing-cost help, so it's worth asking."
+    },
+    {
+     "q": "Where is Windsong Townhomes?",
+     "a": "Windsong Townhomes is in Gallatin, Tennessee, in Sumner County."
+    },
+    {
+     "q": "Can I use my own real estate agent at Windsong Townhomes?",
+     "a": "Usually yes, but many builders require your agent to come with you, or be registered, on your first visit. The on-site sales team represents the builder. I'm John Crowder, a Realtor with SixOneFive Real Estate Advisors, and I represent buyers in new construction north of Nashville.",
+     "link": "/blog/do-i-need-agent-buying-new-construction-middle-tennessee/"
+    }
+   ]
   },
   {
    "id": "smith-douglas-winston-place",
@@ -1148,6 +1500,10 @@
    "city": "Gallatin",
    "county": "Sumner",
    "status": "Closeout",
+   "comingSoon": false,
+   "firstEver": "2026-06-15",
+   "firstEverText": "Jun 15, 2026",
+   "isNew": false,
    "listed": true,
    "lastSeen": "2026-12-10",
    "lastSeenText": "Dec 10, 2026",
@@ -1250,6 +1606,8 @@
      "firstPriceText": "$299,990",
      "cutTotal": null,
      "cutTotalText": null,
+     "builderUrl": "https://www.smithdouglas.com/communities/nashville-tn/gallatin/winston-place",
+     "builderUrlExact": false,
      "lastChangeText": null
     },
     {
@@ -1276,6 +1634,8 @@
      "firstPriceText": "$344,265",
      "cutTotal": 10100,
      "cutTotalText": "$10,100",
+     "builderUrl": "https://www.smithdouglas.com/communities/nashville-tn/gallatin/winston-place",
+     "builderUrlExact": false,
      "lastChangeText": "Cut $10,100 on Oct 11, 2026"
     },
     {
@@ -1302,6 +1662,8 @@
      "firstPriceText": "$359,990",
      "cutTotal": 50000,
      "cutTotalText": "$50,000",
+     "builderUrl": "https://www.smithdouglas.com/communities/nashville-tn/gallatin/winston-place",
+     "builderUrlExact": false,
      "lastChangeText": "Raised $39,785 on Nov 24, 2026"
     },
     {
@@ -1328,6 +1690,8 @@
      "firstPriceText": "$359,990",
      "cutTotal": 14500,
      "cutTotalText": "$14,500",
+     "builderUrl": "https://www.smithdouglas.com/communities/nashville-tn/gallatin/winston-place",
+     "builderUrlExact": false,
      "lastChangeText": "Raised $14,500 on Nov 22, 2026"
     },
     {
@@ -1354,6 +1718,8 @@
      "firstPriceText": null,
      "cutTotal": null,
      "cutTotalText": null,
+     "builderUrl": "https://www.smithdouglas.com/communities/nashville-tn/gallatin/winston-place",
+     "builderUrlExact": false,
      "lastChangeText": null
     }
    ],
@@ -1420,7 +1786,34 @@
      "type": "price_drop"
     }
    ],
-   "changeText": "-20.0%"
+   "changeText": "-20.0%",
+   "faq": [
+    {
+     "q": "How much do homes cost in Winston Place?",
+     "a": "As of Dec 10, 2026, Smith Douglas Homes advertises homes in Winston Place from $299,990 to $359,990. The starting price has changed 9 times since Jun 15, 2026, when it was $374,990 (-20.0%)."
+    },
+    {
+     "q": "Are there move-in ready homes in Winston Place?",
+     "a": "Smith Douglas Homes lists 5 quick move-in homes in Winston Place. The lowest-priced is 709 Shreve Drive Lot 39 at $299,990."
+    },
+    {
+     "q": "Does Smith Douglas Homes offer incentives at Winston Place?",
+     "a": "As of Dec 10, 2026, Smith Douglas Homes isn't advertising a dollar price reduction on homes in Winston Place. Builders can still negotiate or offer closing-cost help, so it's worth asking."
+    },
+    {
+     "q": "What are the HOA dues in Winston Place?",
+     "a": "Smith Douglas Homes lists HOA dues of $54 per month for Winston Place. Confirm what they cover with the builder."
+    },
+    {
+     "q": "Where is Winston Place?",
+     "a": "Winston Place is in Gallatin, Tennessee, in Sumner County. The sales office is at 504 Coffee Ct, Gallatin."
+    },
+    {
+     "q": "Can I use my own real estate agent at Winston Place?",
+     "a": "Usually yes, but many builders require your agent to come with you, or be registered, on your first visit. The on-site sales team represents the builder. I'm John Crowder, a Realtor with SixOneFive Real Estate Advisors, and I represent buyers in new construction north of Nashville.",
+     "link": "/blog/do-i-need-agent-buying-new-construction-middle-tennessee/"
+    }
+   ]
   },
   {
    "id": "ryan-homes-bethel-ridge-single-family-homes",
@@ -1431,6 +1824,10 @@
    "city": "Goodlettsville",
    "county": "Sumner",
    "status": "Now Selling",
+   "comingSoon": false,
+   "firstEver": "2026-06-15",
+   "firstEverText": "Jun 15, 2026",
+   "isNew": false,
    "listed": true,
    "lastSeen": "2026-12-10",
    "lastSeenText": "Dec 10, 2026",
@@ -1517,11 +1914,15 @@
      "firstPriceText": "$368,000",
      "cutTotal": null,
      "cutTotalText": null,
+     "builderUrl": "https://www.ryanhomes.com/new-homes/communities/10222120152428/specs/32017/tennessee/goodlettsville/bethelridgesf",
+     "builderUrlExact": true,
      "lastChangeText": null
     }
    ],
    "plans": [
     {
+     "builderUrl": "https://www.ryanhomes.com/new-homes/communities/10222120152428/products/70456/tennessee/goodlettsville/bethelridgesf/tupelo",
+     "builderUrlExact": true,
      "name": "Tupelo",
      "price": 329990,
      "priceText": "$329,990",
@@ -1532,6 +1933,8 @@
      "stories": null
     },
     {
+     "builderUrl": "https://www.ryanhomes.com/new-homes/communities/10222120152428/products/64440/tennessee/goodlettsville/bethelridgesf/cedar",
+     "builderUrlExact": true,
      "name": "Cedar",
      "price": 344990,
      "priceText": "$344,990",
@@ -1542,6 +1945,8 @@
      "stories": null
     },
     {
+     "builderUrl": "https://www.ryanhomes.com/new-homes/communities/10222120152428/products/64444/tennessee/goodlettsville/bethelridgesf/elder",
+     "builderUrlExact": true,
      "name": "Elder",
      "price": 365990,
      "priceText": "$365,990",
@@ -1552,6 +1957,8 @@
      "stories": null
     },
     {
+     "builderUrl": "https://www.ryanhomes.com/new-homes/communities/10222120152428/products/64443/tennessee/goodlettsville/bethelridgesf/hazel",
+     "builderUrlExact": true,
      "name": "Hazel",
      "price": 377990,
      "priceText": "$377,990",
@@ -1624,7 +2031,30 @@
      "type": "price_drop"
     }
    ],
-   "changeText": "-6.5%"
+   "changeText": "-6.5%",
+   "faq": [
+    {
+     "q": "How much do homes cost in Bethel Ridge Single-Family Homes?",
+     "a": "As of Dec 10, 2026, Ryan Homes advertises homes in Bethel Ridge Single-Family Homes from $329,990 to $377,990. The starting price has changed 5 times since Jun 15, 2026, when it was $352,990 (-6.5%)."
+    },
+    {
+     "q": "Are there move-in ready homes in Bethel Ridge Single-Family Homes?",
+     "a": "Ryan Homes lists 1 quick move-in home in Bethel Ridge Single-Family Homes. The lowest-priced is Elder plan (address not posted) at $368,000."
+    },
+    {
+     "q": "Does Ryan Homes offer incentives at Bethel Ridge Single-Family Homes?",
+     "a": "As of Dec 10, 2026, Ryan Homes isn't advertising a dollar price reduction on homes in Bethel Ridge Single-Family Homes. Builders can still negotiate or offer closing-cost help, so it's worth asking."
+    },
+    {
+     "q": "Where is Bethel Ridge Single-Family Homes?",
+     "a": "Bethel Ridge Single-Family Homes is in Goodlettsville, Tennessee, in Sumner County."
+    },
+    {
+     "q": "Can I use my own real estate agent at Bethel Ridge Single-Family Homes?",
+     "a": "Usually yes, but many builders require your agent to come with you, or be registered, on your first visit. The on-site sales team represents the builder. I'm John Crowder, a Realtor with SixOneFive Real Estate Advisors, and I represent buyers in new construction north of Nashville.",
+     "link": "/blog/do-i-need-agent-buying-new-construction-middle-tennessee/"
+    }
+   ]
   },
   {
    "id": "ryan-homes-bethel-ridge-townhomes",
@@ -1635,6 +2065,10 @@
    "city": "Goodlettsville",
    "county": "Sumner",
    "status": "Now Selling",
+   "comingSoon": false,
+   "firstEver": "2026-06-15",
+   "firstEverText": "Jun 15, 2026",
+   "isNew": false,
    "listed": true,
    "lastSeen": "2026-12-10",
    "lastSeenText": "Dec 10, 2026",
@@ -1725,11 +2159,15 @@
      "firstPriceText": "$267,855",
      "cutTotal": null,
      "cutTotalText": null,
+     "builderUrl": "https://www.ryanhomes.com/new-homes/communities/10222120152604/specs/31532/tennessee/goodlettsville/bethelridgetownhomes",
+     "builderUrlExact": true,
      "lastChangeText": null
     }
    ],
    "plans": [
     {
+     "builderUrl": "https://www.ryanhomes.com/new-homes/communities/10222120152604/products/66094/tennessee/goodlettsville/bethelridgetownhomes/poplar",
+     "builderUrlExact": true,
      "name": "Poplar",
      "price": 257990,
      "priceText": "$257,990",
@@ -1802,7 +2240,30 @@
      "type": "inventory_down"
     }
    ],
-   "changeText": "-2.6%"
+   "changeText": "-2.6%",
+   "faq": [
+    {
+     "q": "How much do homes cost in Bethel Ridge Townhomes?",
+     "a": "As of Dec 10, 2026, Ryan Homes advertises homes in Bethel Ridge Townhomes from $257,990. The starting price has changed 6 times since Jun 15, 2026, when it was $264,990 (-2.6%)."
+    },
+    {
+     "q": "Are there move-in ready homes in Bethel Ridge Townhomes?",
+     "a": "Ryan Homes lists 1 quick move-in home in Bethel Ridge Townhomes. The lowest-priced is Poplar plan (address not posted) at $267,855."
+    },
+    {
+     "q": "Does Ryan Homes offer incentives at Bethel Ridge Townhomes?",
+     "a": "As of Dec 10, 2026, Ryan Homes isn't advertising a dollar price reduction on homes in Bethel Ridge Townhomes. Builders can still negotiate or offer closing-cost help, so it's worth asking."
+    },
+    {
+     "q": "Where is Bethel Ridge Townhomes?",
+     "a": "Bethel Ridge Townhomes is in Goodlettsville, Tennessee, in Sumner County."
+    },
+    {
+     "q": "Can I use my own real estate agent at Bethel Ridge Townhomes?",
+     "a": "Usually yes, but many builders require your agent to come with you, or be registered, on your first visit. The on-site sales team represents the builder. I'm John Crowder, a Realtor with SixOneFive Real Estate Advisors, and I represent buyers in new construction north of Nashville.",
+     "link": "/blog/do-i-need-agent-buying-new-construction-middle-tennessee/"
+    }
+   ]
   },
   {
    "id": "ryan-homes-cedarside-townhomes-at-dry-creek",
@@ -1813,6 +2274,10 @@
    "city": "Goodlettsville",
    "county": "Sumner",
    "status": "Now Selling",
+   "comingSoon": false,
+   "firstEver": "2026-06-15",
+   "firstEverText": "Jun 15, 2026",
+   "isNew": false,
    "listed": true,
    "lastSeen": "2026-12-10",
    "lastSeenText": "Dec 10, 2026",
@@ -1895,6 +2360,8 @@
      "firstPriceText": "$285,000",
      "cutTotal": null,
      "cutTotalText": null,
+     "builderUrl": "https://www.ryanhomes.com/new-homes/communities/10222120152550/specs/30412/tennessee/goodlettsville/cedarside",
+     "builderUrlExact": true,
      "lastChangeText": null
     },
     {
@@ -1921,11 +2388,15 @@
      "firstPriceText": "$286,990",
      "cutTotal": null,
      "cutTotalText": null,
+     "builderUrl": "https://www.ryanhomes.com/new-homes/communities/10222120152550/specs/31953/tennessee/goodlettsville/cedarside",
+     "builderUrlExact": true,
      "lastChangeText": "Raised $1,670 on Dec 9, 2026"
     }
    ],
    "plans": [
     {
+     "builderUrl": "https://www.ryanhomes.com/new-homes/communities/10222120152550/products/65537/tennessee/goodlettsville/cedarside/odessa",
+     "builderUrlExact": true,
      "name": "Odessa",
      "price": 284990,
      "priceText": "$284,990",
@@ -1998,7 +2469,30 @@
      "type": "inventory_up"
     }
    ],
-   "changeText": "-1.7%"
+   "changeText": "-1.7%",
+   "faq": [
+    {
+     "q": "How much do homes cost in Cedarside Townhomes at Dry Creek?",
+     "a": "As of Dec 10, 2026, Ryan Homes advertises homes in Cedarside Townhomes at Dry Creek from $284,990. The starting price has changed 4 times since Jun 15, 2026, when it was $289,990 (-1.7%)."
+    },
+    {
+     "q": "Are there move-in ready homes in Cedarside Townhomes at Dry Creek?",
+     "a": "Ryan Homes lists 2 quick move-in homes in Cedarside Townhomes at Dry Creek, 1 of them ready now. The lowest-priced is Odessa plan (address not posted) at $285,000."
+    },
+    {
+     "q": "Does Ryan Homes offer incentives at Cedarside Townhomes at Dry Creek?",
+     "a": "As of Dec 10, 2026, Ryan Homes isn't advertising a dollar price reduction on homes in Cedarside Townhomes at Dry Creek. Builders can still negotiate or offer closing-cost help, so it's worth asking."
+    },
+    {
+     "q": "Where is Cedarside Townhomes at Dry Creek?",
+     "a": "Cedarside Townhomes at Dry Creek is in Goodlettsville, Tennessee, in Sumner County."
+    },
+    {
+     "q": "Can I use my own real estate agent at Cedarside Townhomes at Dry Creek?",
+     "a": "Usually yes, but many builders require your agent to come with you, or be registered, on your first visit. The on-site sales team represents the builder. I'm John Crowder, a Realtor with SixOneFive Real Estate Advisors, and I represent buyers in new construction north of Nashville.",
+     "link": "/blog/do-i-need-agent-buying-new-construction-middle-tennessee/"
+    }
+   ]
   },
   {
    "id": "ryan-homes-crutcher-station",
@@ -2009,6 +2503,10 @@
    "city": "Hendersonville",
    "county": "Sumner",
    "status": "Now Selling",
+   "comingSoon": false,
+   "firstEver": "2026-06-15",
+   "firstEverText": "Jun 15, 2026",
+   "isNew": false,
    "listed": true,
    "lastSeen": "2026-12-10",
    "lastSeenText": "Dec 10, 2026",
@@ -2069,6 +2567,8 @@
    "homes": [],
    "plans": [
     {
+     "builderUrl": "https://www.ryanhomes.com/new-homes/communities/10222120153144/products/70944/tennessee/hendersonville/crutcher-station/hudson_",
+     "builderUrlExact": true,
      "name": "Hudson",
      "price": 544990,
      "priceText": "$544,990",
@@ -2079,6 +2579,8 @@
      "stories": null
     },
     {
+     "builderUrl": "https://www.ryanhomes.com/new-homes/communities/10222120153144/products/70933/tennessee/hendersonville/crutcher-station/greenwood",
+     "builderUrlExact": true,
      "name": "Greenwood",
      "price": 556990,
      "priceText": "$556,990",
@@ -2089,6 +2591,8 @@
      "stories": null
     },
     {
+     "builderUrl": "https://www.ryanhomes.com/new-homes/communities/10222120153144/products/70945/tennessee/hendersonville/crutcher-station/lehigh",
+     "builderUrlExact": true,
      "name": "Lehigh",
      "price": 592990,
      "priceText": "$592,990",
@@ -2099,6 +2603,8 @@
      "stories": null
     },
     {
+     "builderUrl": "https://www.ryanhomes.com/new-homes/communities/10222120153144/products/70948/tennessee/hendersonville/crutcher-station/seneca",
+     "builderUrlExact": true,
      "name": "Seneca",
      "price": 614990,
      "priceText": "$614,990",
@@ -2171,7 +2677,30 @@
      "type": "inventory_down"
     }
    ],
-   "changeText": "-4.4%"
+   "changeText": "-4.4%",
+   "faq": [
+    {
+     "q": "How much do homes cost in Crutcher Station?",
+     "a": "As of Dec 10, 2026, Ryan Homes advertises homes in Crutcher Station from $544,990 to $614,990. The starting price has changed 4 times since Jun 15, 2026, when it was $569,990 (-4.4%)."
+    },
+    {
+     "q": "Are there move-in ready homes in Crutcher Station?",
+     "a": "Not as of Dec 10, 2026. Ryan Homes isn't advertising any quick move-in homes in Crutcher Station; buyers would build one of its 4 floor plans."
+    },
+    {
+     "q": "Does Ryan Homes offer incentives at Crutcher Station?",
+     "a": "As of Dec 10, 2026, Ryan Homes isn't advertising a dollar price reduction on homes in Crutcher Station. Builders can still negotiate or offer closing-cost help, so it's worth asking."
+    },
+    {
+     "q": "Where is Crutcher Station?",
+     "a": "Crutcher Station is in Hendersonville, Tennessee, in Sumner County."
+    },
+    {
+     "q": "Can I use my own real estate agent at Crutcher Station?",
+     "a": "Usually yes, but many builders require your agent to come with you, or be registered, on your first visit. The on-site sales team represents the builder. I'm John Crowder, a Realtor with SixOneFive Real Estate Advisors, and I represent buyers in new construction north of Nashville.",
+     "link": "/blog/do-i-need-agent-buying-new-construction-middle-tennessee/"
+    }
+   ]
   },
   {
    "id": "lgi-hickory-knoll",
@@ -2182,6 +2711,10 @@
    "city": "Hendersonville",
    "county": "Sumner",
    "status": "Active",
+   "comingSoon": false,
+   "firstEver": "2026-06-15",
+   "firstEverText": "Jun 15, 2026",
+   "isNew": false,
    "listed": true,
    "lastSeen": "2026-12-10",
    "lastSeenText": "Dec 10, 2026",
@@ -2226,6 +2759,8 @@
    "homes": [],
    "plans": [
     {
+     "builderUrl": "https://www.lgihomes.com/tennessee/nashville/hickory-knoll",
+     "builderUrlExact": false,
      "name": "Dolly",
      "price": null,
      "priceText": "—",
@@ -2236,6 +2771,8 @@
      "stories": 1
     },
     {
+     "builderUrl": "https://www.lgihomes.com/tennessee/nashville/hickory-knoll",
+     "builderUrlExact": false,
      "name": "Johnson",
      "price": null,
      "priceText": "—",
@@ -2246,6 +2783,8 @@
      "stories": 2
     },
     {
+     "builderUrl": "https://www.lgihomes.com/tennessee/nashville/hickory-knoll",
+     "builderUrlExact": false,
      "name": "Morris",
      "price": null,
      "priceText": "—",
@@ -2256,6 +2795,8 @@
      "stories": 2
     },
     {
+     "builderUrl": "https://www.lgihomes.com/tennessee/nashville/hickory-knoll",
+     "builderUrlExact": false,
      "name": "Paisley",
      "price": null,
      "priceText": "—",
@@ -2266,6 +2807,8 @@
      "stories": 1
     },
     {
+     "builderUrl": "https://www.lgihomes.com/tennessee/nashville/hickory-knoll",
+     "builderUrlExact": false,
      "name": "Stapleton",
      "price": null,
      "priceText": "—",
@@ -2276,6 +2819,8 @@
      "stories": 2
     },
     {
+     "builderUrl": "https://www.lgihomes.com/tennessee/nashville/hickory-knoll",
+     "builderUrlExact": false,
      "name": "Wilson",
      "price": null,
      "priceText": "—",
@@ -2300,7 +2845,30 @@
      "type": "price_ceiling_change"
     }
    ],
-   "changeText": "0.0%"
+   "changeText": "0.0%",
+   "faq": [
+    {
+     "q": "How much do homes cost in Hickory Knoll?",
+     "a": "As of Dec 10, 2026, LGI Homes advertises homes in Hickory Knoll from $499,900 to $570,900. It hasn't changed since we started tracking it on Aug 19, 2026."
+    },
+    {
+     "q": "Are there move-in ready homes in Hickory Knoll?",
+     "a": "Not as of Dec 10, 2026. LGI Homes isn't advertising any quick move-in homes in Hickory Knoll; buyers would build one of its 6 floor plans."
+    },
+    {
+     "q": "Does LGI Homes offer incentives at Hickory Knoll?",
+     "a": "As of Dec 10, 2026, LGI Homes isn't advertising a dollar price reduction on homes in Hickory Knoll. Builders can still negotiate or offer closing-cost help, so it's worth asking."
+    },
+    {
+     "q": "Where is Hickory Knoll?",
+     "a": "Hickory Knoll is in Hendersonville, Tennessee, in Sumner County."
+    },
+    {
+     "q": "Can I use my own real estate agent at Hickory Knoll?",
+     "a": "Usually yes, but many builders require your agent to come with you, or be registered, on your first visit. The on-site sales team represents the builder. I'm John Crowder, a Realtor with SixOneFive Real Estate Advisors, and I represent buyers in new construction north of Nashville.",
+     "link": "/blog/do-i-need-agent-buying-new-construction-middle-tennessee/"
+    }
+   ]
   },
   {
    "id": "lennar-blackwood-farms",
@@ -2311,6 +2879,10 @@
    "city": "Springfield",
    "county": "Robertson",
    "status": "Now Selling",
+   "comingSoon": false,
+   "firstEver": "2026-06-15",
+   "firstEverText": "Jun 15, 2026",
+   "isNew": false,
    "listed": true,
    "lastSeen": "2026-12-10",
    "lastSeenText": "Dec 10, 2026",
@@ -2401,6 +2973,8 @@
      "firstPriceText": "$462,990",
      "cutTotal": null,
      "cutTotalText": null,
+     "builderUrl": "https://www.lennar.com/new-homes/tennessee/nashville/springfield/blackwood-farms",
+     "builderUrlExact": false,
      "lastChangeText": null
     },
     {
@@ -2427,11 +3001,15 @@
      "firstPriceText": "$484,990",
      "cutTotal": null,
      "cutTotalText": null,
+     "builderUrl": "https://www.lennar.com/new-homes/tennessee/nashville/springfield/blackwood-farms",
+     "builderUrlExact": false,
      "lastChangeText": null
     }
    ],
    "plans": [
     {
+     "builderUrl": "https://www.lennar.com/new-homes/tennessee/nashville/springfield/blackwood-farms",
+     "builderUrlExact": false,
      "name": "Mayflower",
      "price": 479990,
      "priceText": "$479,990",
@@ -2442,6 +3020,8 @@
      "stories": null
     },
     {
+     "builderUrl": "https://www.lennar.com/new-homes/tennessee/nashville/springfield/blackwood-farms",
+     "builderUrlExact": false,
      "name": "Kingston",
      "price": 499990,
      "priceText": "$499,990",
@@ -2514,7 +3094,30 @@
      "type": "new_move_in_ready"
     }
    ],
-   "changeText": "+11.6%"
+   "changeText": "+11.6%",
+   "faq": [
+    {
+     "q": "How much do homes cost in Blackwood Farms?",
+     "a": "As of Dec 10, 2026, Lennar advertises homes in Blackwood Farms from $462,990 to $484,990. The starting price has changed 6 times since Sep 25, 2026, when it was $414,990 (+11.6%)."
+    },
+    {
+     "q": "Are there move-in ready homes in Blackwood Farms?",
+     "a": "Lennar lists 2 quick move-in homes in Blackwood Farms, 2 of them ready now. The lowest-priced is 3244 Dewberry Ridge Lane at $462,990."
+    },
+    {
+     "q": "Does Lennar offer incentives at Blackwood Farms?",
+     "a": "Yes. As of Dec 10, 2026, the largest price reduction Lennar advertises on a home in Blackwood Farms is $30,995. Incentives change often and may depend on using the builder's preferred lender, so confirm the terms in writing."
+    },
+    {
+     "q": "Where is Blackwood Farms?",
+     "a": "Blackwood Farms is in Springfield, Tennessee, in Robertson County. The sales office is at Memorial Blvd & Blackwood Rd, Springfield."
+    },
+    {
+     "q": "Can I use my own real estate agent at Blackwood Farms?",
+     "a": "Usually yes, but many builders require your agent to come with you, or be registered, on your first visit. The on-site sales team represents the builder. I'm John Crowder, a Realtor with SixOneFive Real Estate Advisors, and I represent buyers in new construction north of Nashville.",
+     "link": "/blog/do-i-need-agent-buying-new-construction-middle-tennessee/"
+    }
+   ]
   },
   {
    "id": "calista-farms",
@@ -2525,6 +3128,10 @@
    "city": "White House",
    "county": "Robertson",
    "status": "New Phase",
+   "comingSoon": false,
+   "firstEver": "2026-06-15",
+   "firstEverText": "Jun 15, 2026",
+   "isNew": false,
    "listed": true,
    "lastSeen": "2026-12-10",
    "lastSeenText": "Dec 10, 2026",
@@ -2591,11 +3198,15 @@
      "firstPriceText": "$424,900",
      "cutTotal": null,
      "cutTotalText": null,
+     "builderUrl": "https://www.davidsonhomes.com/states/tennessee/nashville-market-area/white-house/calista-farms/",
+     "builderUrlExact": false,
      "lastChangeText": null
     }
    ],
    "plans": [
     {
+     "builderUrl": "https://www.davidsonhomes.com/states/tennessee/nashville-market-area/white-house/calista-farms/",
+     "builderUrlExact": false,
      "name": "The Asheville C",
      "price": 336900,
      "priceText": "$336,900",
@@ -2606,6 +3217,8 @@
      "stories": null
     },
     {
+     "builderUrl": "https://www.davidsonhomes.com/states/tennessee/nashville-market-area/white-house/calista-farms/",
+     "builderUrlExact": false,
      "name": "The Franklin C",
      "price": 344900,
      "priceText": "$344,900",
@@ -2616,6 +3229,8 @@
      "stories": null
     },
     {
+     "builderUrl": "https://www.davidsonhomes.com/states/tennessee/nashville-market-area/white-house/calista-farms/",
+     "builderUrlExact": false,
      "name": "The Gordon A",
      "price": 364900,
      "priceText": "$364,900",
@@ -2626,6 +3241,8 @@
      "stories": null
     },
     {
+     "builderUrl": "https://www.davidsonhomes.com/states/tennessee/nashville-market-area/white-house/calista-farms/",
+     "builderUrlExact": false,
      "name": "The Logan A",
      "price": 376900,
      "priceText": "$376,900",
@@ -2636,6 +3253,8 @@
      "stories": null
     },
     {
+     "builderUrl": "https://www.davidsonhomes.com/states/tennessee/nashville-market-area/white-house/calista-farms/",
+     "builderUrlExact": false,
      "name": "The Willow C",
      "price": 394900,
      "priceText": "$394,900",
@@ -2646,6 +3265,8 @@
      "stories": null
     },
     {
+     "builderUrl": "https://www.davidsonhomes.com/states/tennessee/nashville-market-area/white-house/calista-farms/",
+     "builderUrlExact": false,
      "name": "The Ash A",
      "price": 396900,
      "priceText": "$396,900",
@@ -2656,6 +3277,8 @@
      "stories": null
     },
     {
+     "builderUrl": "https://www.davidsonhomes.com/states/tennessee/nashville-market-area/white-house/calista-farms/",
+     "builderUrlExact": false,
      "name": "The Ash A Side-Entry",
      "price": 403900,
      "priceText": "$403,900",
@@ -2666,6 +3289,8 @@
      "stories": null
     },
     {
+     "builderUrl": "https://www.davidsonhomes.com/states/tennessee/nashville-market-area/white-house/calista-farms/",
+     "builderUrlExact": false,
      "name": "The Henry A",
      "price": 406900,
      "priceText": "$406,900",
@@ -2676,6 +3301,8 @@
      "stories": null
     },
     {
+     "builderUrl": "https://www.davidsonhomes.com/states/tennessee/nashville-market-area/white-house/calista-farms/",
+     "builderUrlExact": false,
      "name": "The Willow A Side-Entry",
      "price": 417900,
      "priceText": "$417,900",
@@ -2686,6 +3313,8 @@
      "stories": null
     },
     {
+     "builderUrl": "https://www.davidsonhomes.com/states/tennessee/nashville-market-area/white-house/calista-farms/",
+     "builderUrlExact": false,
      "name": "The Ridgeport",
      "price": 421900,
      "priceText": "$421,900",
@@ -2696,6 +3325,8 @@
      "stories": null
     },
     {
+     "builderUrl": "https://www.davidsonhomes.com/states/tennessee/nashville-market-area/white-house/calista-farms/",
+     "builderUrlExact": false,
      "name": "The Ridgeport B Side-Entry",
      "price": 440900,
      "priceText": "$440,900",
@@ -2768,7 +3399,34 @@
      "type": "inventory_up"
     }
    ],
-   "changeText": "0.0%"
+   "changeText": "0.0%",
+   "faq": [
+    {
+     "q": "How much do homes cost in Calista Farms?",
+     "a": "As of Dec 10, 2026, Davidson Homes advertises homes in Calista Farms from $336,900 to $440,900. It hasn't changed since we started tracking it on Aug 20, 2026."
+    },
+    {
+     "q": "Are there move-in ready homes in Calista Farms?",
+     "a": "Davidson Homes lists 1 quick move-in home in Calista Farms. The lowest-priced is 1571 Tisdale Drive at $424,900."
+    },
+    {
+     "q": "Does Davidson Homes offer incentives at Calista Farms?",
+     "a": "As of Dec 10, 2026, Davidson Homes isn't advertising a dollar price reduction on homes in Calista Farms. Builders can still negotiate or offer closing-cost help, so it's worth asking."
+    },
+    {
+     "q": "What are the HOA dues in Calista Farms?",
+     "a": "Davidson Homes lists HOA dues of $25 per month for Calista Farms. Confirm what they cover with the builder."
+    },
+    {
+     "q": "Where is Calista Farms?",
+     "a": "Calista Farms is in White House, Tennessee, in Robertson County. The sales office is at 1030 Tisdale Drive, White House."
+    },
+    {
+     "q": "Can I use my own real estate agent at Calista Farms?",
+     "a": "Usually yes, but many builders require your agent to come with you, or be registered, on your first visit. The on-site sales team represents the builder. I'm John Crowder, a Realtor with SixOneFive Real Estate Advisors, and I represent buyers in new construction north of Nashville.",
+     "link": "/blog/do-i-need-agent-buying-new-construction-middle-tennessee/"
+    }
+   ]
   },
   {
    "id": "dorris-farm-at-willow-springs",
@@ -2779,6 +3437,10 @@
    "city": "White House",
    "county": "Sumner",
    "status": "Active",
+   "comingSoon": false,
+   "firstEver": "2026-06-15",
+   "firstEverText": "Jun 15, 2026",
+   "isNew": false,
    "listed": true,
    "lastSeen": "2026-12-10",
    "lastSeenText": "Dec 10, 2026",
@@ -2861,6 +3523,8 @@
      "firstPriceText": "$457,569",
      "cutTotal": 25120,
      "cutTotalText": "$25,120",
+     "builderUrl": "https://www.goodallhomes.com/homes/176-yuma-lane-white-house-tn-by-goodall-homes",
+     "builderUrlExact": true,
      "lastChangeText": "Raised $3,270 on Nov 19, 2026"
     },
     {
@@ -2887,6 +3551,8 @@
      "firstPriceText": "$440,476",
      "cutTotal": null,
      "cutTotalText": null,
+     "builderUrl": "https://www.goodallhomes.com/homes/441-charlie-place-white-house-tn-by-goodall-homes",
+     "builderUrlExact": true,
      "lastChangeText": null
     },
     {
@@ -2913,6 +3579,8 @@
      "firstPriceText": "$473,719",
      "cutTotal": 25000,
      "cutTotalText": "$25,000",
+     "builderUrl": "https://www.goodallhomes.com/homes/153-yuma-ln-white-house-tn",
+     "builderUrlExact": true,
      "lastChangeText": "Raised $1,195 on Nov 19, 2026"
     },
     {
@@ -2939,6 +3607,8 @@
      "firstPriceText": "$488,069",
      "cutTotal": 40000,
      "cutTotalText": "$40,000",
+     "builderUrl": "https://www.goodallhomes.com/homes/141-yuma-ln-white-house-tn",
+     "builderUrlExact": true,
      "lastChangeText": "Raised $3,200 on Dec 5, 2026"
     },
     {
@@ -2965,6 +3635,8 @@
      "firstPriceText": "$476,908",
      "cutTotal": 25000,
      "cutTotalText": "$25,000",
+     "builderUrl": "https://www.goodallhomes.com/homes/509-charlie-place-white-house-tn-by-goodall-homes",
+     "builderUrlExact": true,
      "lastChangeText": "Raised $1,295 on Nov 19, 2026"
     },
     {
@@ -2991,6 +3663,8 @@
      "firstPriceText": "$457,286",
      "cutTotal": 10000,
      "cutTotalText": "$10,000",
+     "builderUrl": "https://www.goodallhomes.com/homes/145-yuma-ln-white-house-tn",
+     "builderUrlExact": true,
      "lastChangeText": "Raised $10,000 on Dec 5, 2026"
     },
     {
@@ -3017,6 +3691,8 @@
      "firstPriceText": "$497,999",
      "cutTotal": 25120,
      "cutTotalText": "$25,120",
+     "builderUrl": "https://www.goodallhomes.com/homes/161-yuma-lane-white-house-tn-by-goodall-homes",
+     "builderUrlExact": true,
      "lastChangeText": "Raised $795 on Nov 19, 2026"
     },
     {
@@ -3043,6 +3719,8 @@
      "firstPriceText": "$495,602",
      "cutTotal": 21632,
      "cutTotalText": "$21,632",
+     "builderUrl": "https://www.goodallhomes.com/homes/184-yuma-ln-white-house-tn",
+     "builderUrlExact": true,
      "lastChangeText": "Cut $21,632 on Nov 19, 2026"
     },
     {
@@ -3069,6 +3747,8 @@
      "firstPriceText": "$475,465",
      "cutTotal": null,
      "cutTotalText": null,
+     "builderUrl": "https://www.goodallhomes.com/homes/221-hampshire-way-white-house-tn-by-goodall-homes",
+     "builderUrlExact": true,
      "lastChangeText": null
     },
     {
@@ -3095,6 +3775,8 @@
      "firstPriceText": "$484,567",
      "cutTotal": null,
      "cutTotalText": null,
+     "builderUrl": "https://www.goodallhomes.com/homes/225-hampshire-way-white-house-tn-by-goodall-homes",
+     "builderUrlExact": true,
      "lastChangeText": "Raised $58 on Nov 19, 2026"
     },
     {
@@ -3121,6 +3803,8 @@
      "firstPriceText": "$510,159",
      "cutTotal": 11000,
      "cutTotalText": "$11,000",
+     "builderUrl": "https://www.goodallhomes.com/homes/233-hampshire-way-white-house-tn-by-goodall-homes",
+     "builderUrlExact": true,
      "lastChangeText": "Cut $11,000 on Dec 5, 2026"
     },
     {
@@ -3147,11 +3831,15 @@
      "firstPriceText": "$493,201",
      "cutTotal": null,
      "cutTotalText": null,
+     "builderUrl": "https://www.goodallhomes.com/homes/232-hampshire-way-white-house-tn-by-goodall-homes",
+     "builderUrlExact": true,
      "lastChangeText": "Raised $6,494 on Nov 19, 2026"
     }
    ],
    "plans": [
     {
+     "builderUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/dorris-farm-at-willow-springs-by-goodall-homes",
+     "builderUrlExact": false,
      "name": "The Winston",
      "price": null,
      "priceText": "—",
@@ -3162,6 +3850,8 @@
      "stories": 2
     },
     {
+     "builderUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/dorris-farm-at-willow-springs-by-goodall-homes",
+     "builderUrlExact": false,
      "name": "The Alpine",
      "price": null,
      "priceText": "—",
@@ -3172,6 +3862,8 @@
      "stories": 1
     },
     {
+     "builderUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/dorris-farm-at-willow-springs-by-goodall-homes",
+     "builderUrlExact": false,
      "name": "The Aspen",
      "price": null,
      "priceText": "—",
@@ -3182,6 +3874,8 @@
      "stories": 1
     },
     {
+     "builderUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/dorris-farm-at-willow-springs-by-goodall-homes",
+     "builderUrlExact": false,
      "name": "The Aurora",
      "price": null,
      "priceText": "—",
@@ -3192,6 +3886,8 @@
      "stories": 1
     },
     {
+     "builderUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/dorris-farm-at-willow-springs-by-goodall-homes",
+     "builderUrlExact": false,
      "name": "The Briar",
      "price": null,
      "priceText": "—",
@@ -3202,6 +3898,8 @@
      "stories": 2
     },
     {
+     "builderUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/dorris-farm-at-willow-springs-by-goodall-homes",
+     "builderUrlExact": false,
      "name": "The Brooke",
      "price": null,
      "priceText": "—",
@@ -3212,6 +3910,8 @@
      "stories": 2
     },
     {
+     "builderUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/dorris-farm-at-willow-springs-by-goodall-homes",
+     "builderUrlExact": false,
      "name": "The Canyon",
      "price": null,
      "priceText": "—",
@@ -3222,6 +3922,8 @@
      "stories": 2
     },
     {
+     "builderUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/dorris-farm-at-willow-springs-by-goodall-homes",
+     "builderUrlExact": false,
      "name": "The Cascade",
      "price": null,
      "priceText": "—",
@@ -3232,6 +3934,8 @@
      "stories": 2
     },
     {
+     "builderUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/dorris-farm-at-willow-springs-by-goodall-homes",
+     "builderUrlExact": false,
      "name": "The Cove",
      "price": null,
      "priceText": "—",
@@ -3304,7 +4008,30 @@
      "type": "new_incentive"
     }
    ],
-   "changeText": "+5.8%"
+   "changeText": "+5.8%",
+   "faq": [
+    {
+     "q": "How much do homes cost in Dorris Farm at Willow Springs?",
+     "a": "As of Dec 10, 2026, Goodall Homes advertises homes in Dorris Farm at Willow Springs from $435,719 to $499,695. The starting price has changed 4 times since Aug 20, 2026, when it was $411,640 (+5.8%)."
+    },
+    {
+     "q": "Are there move-in ready homes in Dorris Farm at Willow Springs?",
+     "a": "Goodall Homes lists 12 quick move-in homes in Dorris Farm at Willow Springs, 10 of them ready now. The lowest-priced is 176 Yuma Lane at $435,719."
+    },
+    {
+     "q": "Does Goodall Homes offer incentives at Dorris Farm at Willow Springs?",
+     "a": "Yes. As of Dec 10, 2026, the largest price reduction Goodall Homes advertises on a home in Dorris Farm at Willow Springs is $40,100. Incentives change often and may depend on using the builder's preferred lender, so confirm the terms in writing."
+    },
+    {
+     "q": "Where is Dorris Farm at Willow Springs?",
+     "a": "Dorris Farm at Willow Springs is in White House, Tennessee, in Sumner County. The sales office is at 761 Cedar Brook Dr, White House."
+    },
+    {
+     "q": "Can I use my own real estate agent at Dorris Farm at Willow Springs?",
+     "a": "Usually yes, but many builders require your agent to come with you, or be registered, on your first visit. The on-site sales team represents the builder. I'm John Crowder, a Realtor with SixOneFive Real Estate Advisors, and I represent buyers in new construction north of Nashville.",
+     "link": "/blog/do-i-need-agent-buying-new-construction-middle-tennessee/"
+    }
+   ]
   },
   {
    "id": "ryan-homes-highland-park-condos",
@@ -3315,6 +4042,10 @@
    "city": "White House",
    "county": "Robertson",
    "status": "Now Selling",
+   "comingSoon": false,
+   "firstEver": "2026-06-15",
+   "firstEverText": "Jun 15, 2026",
+   "isNew": false,
    "listed": true,
    "lastSeen": "2026-12-10",
    "lastSeenText": "Dec 10, 2026",
@@ -3409,11 +4140,15 @@
      "firstPriceText": "$210,990",
      "cutTotal": 1000,
      "cutTotalText": "$1,000",
+     "builderUrl": "https://www.ryanhomes.com/new-homes/communities/10222120153141/specs/32153/tennessee/white-house/highlandpark",
+     "builderUrlExact": true,
      "lastChangeText": "Cut $1,000 on Nov 20, 2026"
     }
    ],
    "plans": [
     {
+     "builderUrl": "https://www.ryanhomes.com/new-homes/communities/10222120153141/products/70908/tennessee/white-house/highlandpark/beech",
+     "builderUrlExact": true,
      "name": "Beech",
      "price": 199990,
      "priceText": "$199,990",
@@ -3424,6 +4159,8 @@
      "stories": null
     },
     {
+     "builderUrl": "https://www.ryanhomes.com/new-homes/communities/10222120153141/products/70913/tennessee/white-house/highlandpark/chestnut",
+     "builderUrlExact": true,
      "name": "Chestnut",
      "price": 212990,
      "priceText": "$212,990",
@@ -3496,7 +4233,30 @@
      "type": "inventory_up"
     }
    ],
-   "changeText": "-2.4%"
+   "changeText": "-2.4%",
+   "faq": [
+    {
+     "q": "How much do homes cost in Highland Park Condos?",
+     "a": "As of Dec 10, 2026, Ryan Homes advertises homes in Highland Park Condos from $199,990 to $212,990. The starting price has changed 7 times since Jun 15, 2026, when it was $204,990 (-2.4%)."
+    },
+    {
+     "q": "Are there move-in ready homes in Highland Park Condos?",
+     "a": "Ryan Homes lists 1 quick move-in home in Highland Park Condos. The lowest-priced is Chestnut plan (address not posted) at $209,990."
+    },
+    {
+     "q": "Does Ryan Homes offer incentives at Highland Park Condos?",
+     "a": "As of Dec 10, 2026, Ryan Homes isn't advertising a dollar price reduction on homes in Highland Park Condos. Builders can still negotiate or offer closing-cost help, so it's worth asking."
+    },
+    {
+     "q": "Where is Highland Park Condos?",
+     "a": "Highland Park Condos is in White House, Tennessee, in Robertson County."
+    },
+    {
+     "q": "Can I use my own real estate agent at Highland Park Condos?",
+     "a": "Usually yes, but many builders require your agent to come with you, or be registered, on your first visit. The on-site sales team represents the builder. I'm John Crowder, a Realtor with SixOneFive Real Estate Advisors, and I represent buyers in new construction north of Nashville.",
+     "link": "/blog/do-i-need-agent-buying-new-construction-middle-tennessee/"
+    }
+   ]
   },
   {
    "id": "legacy-farms",
@@ -3507,22 +4267,26 @@
    "city": "White House",
    "county": "Robertson",
    "status": "Now Selling",
+   "comingSoon": false,
+   "firstEver": "2026-06-15",
+   "firstEverText": "Jun 15, 2026",
+   "isNew": false,
    "listed": true,
    "lastSeen": "2026-12-10",
    "lastSeenText": "Dec 10, 2026",
-   "trackedSince": "2026-06-15",
-   "trackedSinceText": "Jun 15, 2026",
+   "trackedSince": "2026-08-20",
+   "trackedSinceText": "Aug 20, 2026",
    "sourceUrl": "https://www.drhorton.com/tennessee/nashville/white-house/legacy-farms",
    "priceFrom": 340990,
    "priceFromText": "$340,990",
    "priceTo": 402990,
    "priceToText": "$402,990",
-   "firstPrice": 339990,
-   "firstPriceText": "$339,990",
-   "firstPriceDate": "2026-06-15",
-   "firstPriceDateText": "Jun 15, 2026",
+   "firstPrice": 340990,
+   "firstPriceText": "$340,990",
+   "firstPriceDate": "2026-08-20",
+   "firstPriceDateText": "Aug 20, 2026",
    "lastPriceText": "$340,990",
-   "changePct": 0.3,
+   "changePct": 0,
    "sqftMin": 1402,
    "sqftMax": 1883,
    "sqftText": "1,402–1,883",
@@ -3539,11 +4303,7 @@
    },
    "priceHistory": [
     [
-     "2026-06-15",
-     339990
-    ],
-    [
-     "2026-08-19",
+     "2026-08-20",
      340990
     ],
     [
@@ -3551,10 +4311,12 @@
      340990
     ]
    ],
-   "priceChangeCount": 1,
+   "priceChangeCount": 0,
    "homes": [],
    "plans": [
     {
+     "builderUrl": "https://www.drhorton.com/tennessee/nashville/white-house/legacy-farms/floor-plans/bowe",
+     "builderUrlExact": true,
      "name": "Bowen",
      "price": 340990,
      "priceText": "$340,990",
@@ -3565,6 +4327,8 @@
      "stories": 1
     },
     {
+     "builderUrl": "https://www.drhorton.com/tennessee/nashville/white-house/legacy-farms/floor-plans/asto",
+     "builderUrlExact": true,
      "name": "Astor",
      "price": 345990,
      "priceText": "$345,990",
@@ -3575,6 +4339,8 @@
      "stories": 1
     },
     {
+     "builderUrl": "https://www.drhorton.com/tennessee/nashville/white-house/legacy-farms/floor-plans/jenn",
+     "builderUrlExact": true,
      "name": "Jennings",
      "price": 355990,
      "priceText": "$355,990",
@@ -3585,6 +4351,8 @@
      "stories": 1
     },
     {
+     "builderUrl": "https://www.drhorton.com/tennessee/nashville/white-house/legacy-farms/floor-plans/desm",
+     "builderUrlExact": true,
      "name": "Desmond",
      "price": 365990,
      "priceText": "$365,990",
@@ -3595,6 +4363,8 @@
      "stories": 1
     },
     {
+     "builderUrl": "https://www.drhorton.com/tennessee/nashville/white-house/legacy-farms/floor-plans/arli",
+     "builderUrlExact": true,
      "name": "Arlington",
      "price": 372990,
      "priceText": "$372,990",
@@ -3605,6 +4375,8 @@
      "stories": 1
     },
     {
+     "builderUrl": "https://www.drhorton.com/tennessee/nashville/white-house/legacy-farms/floor-plans/bris",
+     "builderUrlExact": true,
      "name": "Bristol",
      "price": 382990,
      "priceText": "$382,990",
@@ -3615,6 +4387,8 @@
      "stories": 1
     },
     {
+     "builderUrl": "https://www.drhorton.com/tennessee/nashville/white-house/legacy-farms/floor-plans/edmo",
+     "builderUrlExact": true,
      "name": "Edmon",
      "price": 389990,
      "priceText": "$389,990",
@@ -3625,6 +4399,8 @@
      "stories": 2
     },
     {
+     "builderUrl": "https://www.drhorton.com/tennessee/nashville/white-house/legacy-farms/floor-plans/clif",
+     "builderUrlExact": true,
      "name": "Clifton",
      "price": 392990,
      "priceText": "$392,990",
@@ -3635,6 +4411,8 @@
      "stories": 1
     },
     {
+     "builderUrl": "https://www.drhorton.com/tennessee/nashville/white-house/legacy-farms/floor-plans/dove",
+     "builderUrlExact": true,
      "name": "Dover",
      "price": 402990,
      "priceText": "$402,990",
@@ -3653,7 +4431,30 @@
      "type": "incentive_removed"
     }
    ],
-   "changeText": "+0.3%"
+   "changeText": "0.0%",
+   "faq": [
+    {
+     "q": "How much do homes cost in Legacy Farms?",
+     "a": "As of Dec 10, 2026, D.R. Horton (Freedom Homes) advertises homes in Legacy Farms from $340,990 to $402,990. It hasn't changed since we started tracking it on Aug 20, 2026."
+    },
+    {
+     "q": "Are there move-in ready homes in Legacy Farms?",
+     "a": "Not as of Dec 10, 2026. D.R. Horton (Freedom Homes) isn't advertising any quick move-in homes in Legacy Farms; buyers would build one of its 9 floor plans."
+    },
+    {
+     "q": "Does D.R. Horton (Freedom Homes) offer incentives at Legacy Farms?",
+     "a": "As of Dec 10, 2026, D.R. Horton (Freedom Homes) isn't advertising a dollar price reduction on homes in Legacy Farms. Builders can still negotiate or offer closing-cost help, so it's worth asking."
+    },
+    {
+     "q": "Where is Legacy Farms?",
+     "a": "Legacy Farms is in White House, Tennessee, in Robertson County. The sales office is at 2207 Quinn Drive, White House."
+    },
+    {
+     "q": "Can I use my own real estate agent at Legacy Farms?",
+     "a": "Usually yes, but many builders require your agent to come with you, or be registered, on your first visit. The on-site sales team represents the builder. I'm John Crowder, a Realtor with SixOneFive Real Estate Advisors, and I represent buyers in new construction north of Nashville.",
+     "link": "/blog/do-i-need-agent-buying-new-construction-middle-tennessee/"
+    }
+   ]
   },
   {
    "id": "moss-farm",
@@ -3664,6 +4465,10 @@
    "city": "White House",
    "county": "Robertson",
    "status": "Active",
+   "comingSoon": false,
+   "firstEver": "2026-06-15",
+   "firstEverText": "Jun 15, 2026",
+   "isNew": false,
    "listed": true,
    "lastSeen": "2026-12-10",
    "lastSeenText": "Dec 10, 2026",
@@ -3770,6 +4575,8 @@
      "firstPriceText": "$424,914",
      "cutTotal": null,
      "cutTotalText": null,
+     "builderUrl": "https://www.goodallhomes.com/homes/3011-ventura-ave-white-house-tn-by-goodall-homes",
+     "builderUrlExact": true,
      "lastChangeText": null
     },
     {
@@ -3796,6 +4603,8 @@
      "firstPriceText": "$451,242",
      "cutTotal": 25000,
      "cutTotalText": "$25,000",
+     "builderUrl": "https://www.goodallhomes.com/homes/2163-layla-lane-white-house-tn-by-goodall-homes",
+     "builderUrlExact": true,
      "lastChangeText": "Cut $10,000 on Nov 20, 2026"
     },
     {
@@ -3822,6 +4631,8 @@
      "firstPriceText": "$489,594",
      "cutTotal": 52000,
      "cutTotalText": "$52,000",
+     "builderUrl": "https://www.goodallhomes.com/homes/2213-layla-lane-white-house-tn-by-goodall-homes",
+     "builderUrlExact": true,
      "lastChangeText": "Cut $2,000 on Nov 20, 2026"
     },
     {
@@ -3848,6 +4659,8 @@
      "firstPriceText": "$459,647",
      "cutTotal": 22000,
      "cutTotalText": "$22,000",
+     "builderUrl": "https://www.goodallhomes.com/homes/2098-layla-ln-white-house-tn",
+     "builderUrlExact": true,
      "lastChangeText": "Cut $7,000 on Nov 20, 2026"
     },
     {
@@ -3874,6 +4687,8 @@
      "firstPriceText": "$481,370",
      "cutTotal": 12000,
      "cutTotalText": "$12,000",
+     "builderUrl": "https://www.goodallhomes.com/homes/2076-layla-ln-white-house-tn",
+     "builderUrlExact": true,
      "lastChangeText": "Cut $12,000 on Dec 5, 2026"
     },
     {
@@ -3900,11 +4715,15 @@
      "firstPriceText": "$514,288",
      "cutTotal": 19000,
      "cutTotalText": "$19,000",
+     "builderUrl": "https://www.goodallhomes.com/homes/2088-layla-ln-white-house-tn",
+     "builderUrlExact": true,
      "lastChangeText": "Cut $19,000 on Dec 5, 2026"
     }
    ],
    "plans": [
     {
+     "builderUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/moss-farm-by-goodall-homes",
+     "builderUrlExact": false,
      "name": "The Heartland",
      "price": null,
      "priceText": "—",
@@ -3915,6 +4734,8 @@
      "stories": 1
     },
     {
+     "builderUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/moss-farm-by-goodall-homes",
+     "builderUrlExact": false,
      "name": "The Colburn",
      "price": null,
      "priceText": "—",
@@ -3925,6 +4746,8 @@
      "stories": 2
     },
     {
+     "builderUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/moss-farm-by-goodall-homes",
+     "builderUrlExact": false,
      "name": "The Stanford",
      "price": null,
      "priceText": "—",
@@ -3935,6 +4758,8 @@
      "stories": 2
     },
     {
+     "builderUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/moss-farm-by-goodall-homes",
+     "builderUrlExact": false,
      "name": "The Winston",
      "price": null,
      "priceText": "—",
@@ -3945,6 +4770,8 @@
      "stories": 2
     },
     {
+     "builderUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/moss-farm-by-goodall-homes",
+     "builderUrlExact": false,
      "name": "The Alpine",
      "price": null,
      "priceText": "—",
@@ -3955,6 +4782,8 @@
      "stories": 1
     },
     {
+     "builderUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/moss-farm-by-goodall-homes",
+     "builderUrlExact": false,
      "name": "The Aspen",
      "price": null,
      "priceText": "—",
@@ -3965,6 +4794,8 @@
      "stories": 1
     },
     {
+     "builderUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/moss-farm-by-goodall-homes",
+     "builderUrlExact": false,
      "name": "The Aurora",
      "price": null,
      "priceText": "—",
@@ -3975,6 +4806,8 @@
      "stories": 1
     },
     {
+     "builderUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/moss-farm-by-goodall-homes",
+     "builderUrlExact": false,
      "name": "The Briar",
      "price": null,
      "priceText": "—",
@@ -3985,6 +4818,8 @@
      "stories": 2
     },
     {
+     "builderUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/moss-farm-by-goodall-homes",
+     "builderUrlExact": false,
      "name": "The Brooke",
      "price": null,
      "priceText": "—",
@@ -3995,6 +4830,8 @@
      "stories": 2
     },
     {
+     "builderUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/moss-farm-by-goodall-homes",
+     "builderUrlExact": false,
      "name": "The Canyon",
      "price": null,
      "priceText": "—",
@@ -4005,6 +4842,8 @@
      "stories": 2
     },
     {
+     "builderUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/moss-farm-by-goodall-homes",
+     "builderUrlExact": false,
      "name": "The Cascade",
      "price": null,
      "priceText": "—",
@@ -4015,6 +4854,8 @@
      "stories": 2
     },
     {
+     "builderUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/moss-farm-by-goodall-homes",
+     "builderUrlExact": false,
      "name": "The Cove",
      "price": null,
      "priceText": "—",
@@ -4025,6 +4866,8 @@
      "stories": 2
     },
     {
+     "builderUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/moss-farm-by-goodall-homes",
+     "builderUrlExact": false,
      "name": "The Delta",
      "price": null,
      "priceText": "—",
@@ -4035,6 +4878,8 @@
      "stories": 2
     },
     {
+     "builderUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/moss-farm-by-goodall-homes",
+     "builderUrlExact": false,
      "name": "The Denali",
      "price": null,
      "priceText": "—",
@@ -4107,7 +4952,30 @@
      "type": "incentive_removed"
     }
    ],
-   "changeText": "-2.6%"
+   "changeText": "-2.6%",
+   "faq": [
+    {
+     "q": "How much do homes cost in Moss Farm?",
+     "a": "As of Dec 10, 2026, Goodall Homes advertises homes in Moss Farm from $424,914 to $499,783. The starting price has changed 10 times since Aug 20, 2026, when it was $436,263 (-2.6%)."
+    },
+    {
+     "q": "Are there move-in ready homes in Moss Farm?",
+     "a": "Goodall Homes lists 6 quick move-in homes in Moss Farm, 6 of them ready now. The lowest-priced is 3011 Ventura Ave at $424,914."
+    },
+    {
+     "q": "Does Goodall Homes offer incentives at Moss Farm?",
+     "a": "Yes. As of Dec 10, 2026, the largest price reduction Goodall Homes advertises on a home in Moss Farm is $52,000. Incentives change often and may depend on using the builder's preferred lender, so confirm the terms in writing."
+    },
+    {
+     "q": "Where is Moss Farm?",
+     "a": "Moss Farm is in White House, Tennessee, in Robertson County. The sales office is at 2052 Layla Ln, White House."
+    },
+    {
+     "q": "Can I use my own real estate agent at Moss Farm?",
+     "a": "Usually yes, but many builders require your agent to come with you, or be registered, on your first visit. The on-site sales team represents the builder. I'm John Crowder, a Realtor with SixOneFive Real Estate Advisors, and I represent buyers in new construction north of Nashville.",
+     "link": "/blog/do-i-need-agent-buying-new-construction-middle-tennessee/"
+    }
+   ]
   },
   {
    "id": "lgi-springbrook-reserve",
@@ -4118,6 +4986,10 @@
    "city": "White House",
    "county": "Robertson",
    "status": "Move-in Ready",
+   "comingSoon": false,
+   "firstEver": "2026-06-15",
+   "firstEverText": "Jun 15, 2026",
+   "isNew": false,
    "listed": true,
    "lastSeen": "2026-12-10",
    "lastSeenText": "Dec 10, 2026",
@@ -4162,6 +5034,8 @@
    "homes": [],
    "plans": [
     {
+     "builderUrl": "https://www.lgihomes.com/tennessee/nashville/springbrook-reserve",
+     "builderUrlExact": false,
      "name": "Chesney",
      "price": null,
      "priceText": "—",
@@ -4172,6 +5046,8 @@
      "stories": 1
     },
     {
+     "builderUrl": "https://www.lgihomes.com/tennessee/nashville/springbrook-reserve",
+     "builderUrlExact": false,
      "name": "Dolly",
      "price": null,
      "priceText": "—",
@@ -4182,6 +5058,8 @@
      "stories": 1
     },
     {
+     "builderUrl": "https://www.lgihomes.com/tennessee/nashville/springbrook-reserve",
+     "builderUrlExact": false,
      "name": "Johnson",
      "price": null,
      "priceText": "—",
@@ -4192,6 +5070,8 @@
      "stories": 2
     },
     {
+     "builderUrl": "https://www.lgihomes.com/tennessee/nashville/springbrook-reserve",
+     "builderUrlExact": false,
      "name": "Morris",
      "price": null,
      "priceText": "—",
@@ -4202,6 +5082,8 @@
      "stories": 2
     },
     {
+     "builderUrl": "https://www.lgihomes.com/tennessee/nashville/springbrook-reserve",
+     "builderUrlExact": false,
      "name": "Paisley",
      "price": null,
      "priceText": "—",
@@ -4212,6 +5094,8 @@
      "stories": 2
     },
     {
+     "builderUrl": "https://www.lgihomes.com/tennessee/nashville/springbrook-reserve",
+     "builderUrlExact": false,
      "name": "Stapleton",
      "price": null,
      "priceText": "—",
@@ -4222,6 +5106,8 @@
      "stories": 2
     },
     {
+     "builderUrl": "https://www.lgihomes.com/tennessee/nashville/springbrook-reserve",
+     "builderUrlExact": false,
      "name": "Wilson",
      "price": null,
      "priceText": "—",
@@ -4252,7 +5138,30 @@
      "type": "price_increase"
     }
    ],
-   "changeText": "0.0%"
+   "changeText": "0.0%",
+   "faq": [
+    {
+     "q": "How much do homes cost in Springbrook Reserve?",
+     "a": "As of Dec 10, 2026, LGI Homes advertises homes in Springbrook Reserve from $459,900 to $576,900. It hasn't changed since we started tracking it on Aug 19, 2026."
+    },
+    {
+     "q": "Are there move-in ready homes in Springbrook Reserve?",
+     "a": "Not as of Dec 10, 2026. LGI Homes isn't advertising any quick move-in homes in Springbrook Reserve; buyers would build one of its 7 floor plans."
+    },
+    {
+     "q": "Does LGI Homes offer incentives at Springbrook Reserve?",
+     "a": "As of Dec 10, 2026, LGI Homes isn't advertising a dollar price reduction on homes in Springbrook Reserve. Builders can still negotiate or offer closing-cost help, so it's worth asking."
+    },
+    {
+     "q": "Where is Springbrook Reserve?",
+     "a": "Springbrook Reserve is in White House, Tennessee, in Robertson County."
+    },
+    {
+     "q": "Can I use my own real estate agent at Springbrook Reserve?",
+     "a": "Usually yes, but many builders require your agent to come with you, or be registered, on your first visit. The on-site sales team represents the builder. I'm John Crowder, a Realtor with SixOneFive Real Estate Advisors, and I represent buyers in new construction north of Nashville.",
+     "link": "/blog/do-i-need-agent-buying-new-construction-middle-tennessee/"
+    }
+   ]
   },
   {
    "id": "ryan-homes-the-retreat-at-bridle-creek",
@@ -4263,6 +5172,10 @@
    "city": "White House",
    "county": "Robertson",
    "status": "Now Selling",
+   "comingSoon": false,
+   "firstEver": "2026-06-15",
+   "firstEverText": "Jun 15, 2026",
+   "isNew": false,
    "listed": true,
    "lastSeen": "2026-12-10",
    "lastSeenText": "Dec 10, 2026",
@@ -4349,11 +5262,15 @@
      "firstPriceText": "$469,015",
      "cutTotal": null,
      "cutTotalText": null,
+     "builderUrl": "https://www.ryanhomes.com/new-homes/communities/10222120152800/specs/32466/tennessee/white-house/retreatatbridlecreek",
+     "builderUrlExact": true,
      "lastChangeText": null
     }
    ],
    "plans": [
     {
+     "builderUrl": "https://www.ryanhomes.com/new-homes/communities/10222120152800/products/71771/tennessee/white-house/retreatatbridlecreek/cumberland",
+     "builderUrlExact": true,
      "name": "Cumberland",
      "price": 424990,
      "priceText": "$424,990",
@@ -4364,6 +5281,8 @@
      "stories": null
     },
     {
+     "builderUrl": "https://www.ryanhomes.com/new-homes/communities/10222120152800/products/70886/tennessee/white-house/retreatatbridlecreek/columbia",
+     "builderUrlExact": true,
      "name": "Columbia",
      "price": 441990,
      "priceText": "$441,990",
@@ -4374,6 +5293,8 @@
      "stories": null
     },
     {
+     "builderUrl": "https://www.ryanhomes.com/new-homes/communities/10222120152800/products/70951/tennessee/white-house/retreatatbridlecreek/hudson",
+     "builderUrlExact": true,
      "name": "Hudson",
      "price": 454990,
      "priceText": "$454,990",
@@ -4384,6 +5305,8 @@
      "stories": null
     },
     {
+     "builderUrl": "https://www.ryanhomes.com/new-homes/communities/10222120152800/products/70950/tennessee/white-house/retreatatbridlecreek/greenwood",
+     "builderUrlExact": true,
      "name": "Greenwood",
      "price": 467990,
      "priceText": "$467,990",
@@ -4456,7 +5379,30 @@
      "type": "price_ceiling_change"
     }
    ],
-   "changeText": "+3.7%"
+   "changeText": "+3.7%",
+   "faq": [
+    {
+     "q": "How much do homes cost in The Retreat at Bridle Creek?",
+     "a": "As of Dec 10, 2026, Ryan Homes advertises homes in The Retreat at Bridle Creek from $424,990 to $467,990. The starting price has changed 5 times since Jun 15, 2026, when it was $409,990 (+3.7%)."
+    },
+    {
+     "q": "Are there move-in ready homes in The Retreat at Bridle Creek?",
+     "a": "Ryan Homes lists 1 quick move-in home in The Retreat at Bridle Creek. The lowest-priced is Columbia plan (address not posted) at $469,015."
+    },
+    {
+     "q": "Does Ryan Homes offer incentives at The Retreat at Bridle Creek?",
+     "a": "As of Dec 10, 2026, Ryan Homes isn't advertising a dollar price reduction on homes in The Retreat at Bridle Creek. Builders can still negotiate or offer closing-cost help, so it's worth asking."
+    },
+    {
+     "q": "Where is The Retreat at Bridle Creek?",
+     "a": "The Retreat at Bridle Creek is in White House, Tennessee, in Robertson County."
+    },
+    {
+     "q": "Can I use my own real estate agent at The Retreat at Bridle Creek?",
+     "a": "Usually yes, but many builders require your agent to come with you, or be registered, on your first visit. The on-site sales team represents the builder. I'm John Crowder, a Realtor with SixOneFive Real Estate Advisors, and I represent buyers in new construction north of Nashville.",
+     "link": "/blog/do-i-need-agent-buying-new-construction-middle-tennessee/"
+    }
+   ]
   },
   {
    "id": "ryan-homes-cumberland-landing",
@@ -4467,12 +5413,16 @@
    "city": "Gallatin",
    "county": "Sumner",
    "status": "No longer listed",
+   "comingSoon": false,
+   "firstEver": "2026-06-15",
+   "firstEverText": "Jun 15, 2026",
+   "isNew": false,
    "listed": false,
    "lastSeen": "2026-07-07",
    "lastSeenText": "Jul 7, 2026",
    "trackedSince": "2026-06-15",
    "trackedSinceText": "Jun 15, 2026",
-   "sourceUrl": "https://www.ryanhomes.com/cumberlandlanding",
+   "sourceUrl": null,
    "priceFrom": null,
    "priceFromText": null,
    "priceTo": null,
@@ -4512,15 +5462,15 @@
      "dateText": "Jul 8, 2026",
      "summary": "No longer listed: Cumberland Landing (Gallatin) — sold out or removed",
      "type": "delisted"
-    },
-    {
-     "date": "2026-06-15",
-     "dateText": "Jun 15, 2026",
-     "summary": "Top of range rose ($319,990 → $379,990)",
-     "type": "price_ceiling_change"
     }
    ],
-   "changeText": null
+   "changeText": null,
+   "faq": [
+    {
+     "q": "Is Cumberland Landing still selling homes?",
+     "a": "Ryan Homes no longer lists Cumberland Landing on its website; we last saw it on Jul 7, 2026. It may have sold out. Its last advertised starting price was $319,990."
+    }
+   ]
   },
   {
    "id": "lennar-parkside-estates",
@@ -4531,12 +5481,16 @@
    "city": "Portland",
    "county": "Sumner",
    "status": "No longer listed",
+   "comingSoon": false,
+   "firstEver": "2026-06-15",
+   "firstEverText": "Jun 15, 2026",
+   "isNew": false,
    "listed": false,
    "lastSeen": "2026-11-13",
    "lastSeenText": "Nov 13, 2026",
    "trackedSince": "2026-06-15",
    "trackedSinceText": "Jun 15, 2026",
-   "sourceUrl": "https://www.lennar.com/new-homes/tennessee/nashville/portland/parkside-estates",
+   "sourceUrl": null,
    "priceFrom": null,
    "priceFromText": null,
    "priceTo": null,
@@ -4636,7 +5590,13 @@
      "type": "price_ceiling_change"
     }
    ],
-   "changeText": null
+   "changeText": null,
+   "faq": [
+    {
+     "q": "Is Parkside Estates still selling homes?",
+     "a": "Lennar no longer lists Parkside Estates on its website; we last saw it on Nov 13, 2026. It may have sold out. Its last advertised starting price was $299,990."
+    }
+   ]
   }
  ],
  "homes": [
@@ -4664,6 +5624,8 @@
    "firstPriceText": "$285,000",
    "cutTotal": null,
    "cutTotalText": null,
+   "builderUrl": "https://www.ryanhomes.com/new-homes/communities/10222120152550/specs/30412/tennessee/goodlettsville/cedarside",
+   "builderUrlExact": true,
    "lastChangeText": null,
    "community": "Cedarside Townhomes at Dry Creek",
    "communitySlug": "cedarside-townhomes-at-dry-creek",
@@ -4695,6 +5657,8 @@
    "firstPriceText": "$424,914",
    "cutTotal": null,
    "cutTotalText": null,
+   "builderUrl": "https://www.goodallhomes.com/homes/3011-ventura-ave-white-house-tn-by-goodall-homes",
+   "builderUrlExact": true,
    "lastChangeText": null,
    "community": "Moss Farm",
    "communitySlug": "moss-farm",
@@ -4726,6 +5690,8 @@
    "firstPriceText": "$451,242",
    "cutTotal": 25000,
    "cutTotalText": "$25,000",
+   "builderUrl": "https://www.goodallhomes.com/homes/2163-layla-lane-white-house-tn-by-goodall-homes",
+   "builderUrlExact": true,
    "lastChangeText": "Cut $10,000 on Nov 20, 2026",
    "community": "Moss Farm",
    "communitySlug": "moss-farm",
@@ -4757,6 +5723,8 @@
    "firstPriceText": "$494,990",
    "cutTotal": 65000,
    "cutTotalText": "$65,000",
+   "builderUrl": "https://www.lennar.com/new-homes/tennessee/nashville/gallatin/avery-trace",
+   "builderUrlExact": false,
    "lastChangeText": "Cut $10,000 on Oct 20, 2026",
    "community": "Avery Trace",
    "communitySlug": "avery-trace",
@@ -4788,6 +5756,8 @@
    "firstPriceText": "$457,569",
    "cutTotal": 25120,
    "cutTotalText": "$25,120",
+   "builderUrl": "https://www.goodallhomes.com/homes/176-yuma-lane-white-house-tn-by-goodall-homes",
+   "builderUrlExact": true,
    "lastChangeText": "Raised $3,270 on Nov 19, 2026",
    "community": "Dorris Farm at Willow Springs",
    "communitySlug": "dorris-farm-at-willow-springs",
@@ -4819,6 +5789,8 @@
    "firstPriceText": "$489,594",
    "cutTotal": 52000,
    "cutTotalText": "$52,000",
+   "builderUrl": "https://www.goodallhomes.com/homes/2213-layla-lane-white-house-tn-by-goodall-homes",
+   "builderUrlExact": true,
    "lastChangeText": "Cut $2,000 on Nov 20, 2026",
    "community": "Moss Farm",
    "communitySlug": "moss-farm",
@@ -4850,6 +5822,8 @@
    "firstPriceText": "$459,647",
    "cutTotal": 22000,
    "cutTotalText": "$22,000",
+   "builderUrl": "https://www.goodallhomes.com/homes/2098-layla-ln-white-house-tn",
+   "builderUrlExact": true,
    "lastChangeText": "Cut $7,000 on Nov 20, 2026",
    "community": "Moss Farm",
    "communitySlug": "moss-farm",
@@ -4881,6 +5855,8 @@
    "firstPriceText": "$440,476",
    "cutTotal": null,
    "cutTotalText": null,
+   "builderUrl": "https://www.goodallhomes.com/homes/441-charlie-place-white-house-tn-by-goodall-homes",
+   "builderUrlExact": true,
    "lastChangeText": null,
    "community": "Dorris Farm at Willow Springs",
    "communitySlug": "dorris-farm-at-willow-springs",
@@ -4912,6 +5888,8 @@
    "firstPriceText": "$473,719",
    "cutTotal": 25000,
    "cutTotalText": "$25,000",
+   "builderUrl": "https://www.goodallhomes.com/homes/153-yuma-ln-white-house-tn",
+   "builderUrlExact": true,
    "lastChangeText": "Raised $1,195 on Nov 19, 2026",
    "community": "Dorris Farm at Willow Springs",
    "communitySlug": "dorris-farm-at-willow-springs",
@@ -4943,6 +5921,8 @@
    "firstPriceText": "$488,069",
    "cutTotal": 40000,
    "cutTotalText": "$40,000",
+   "builderUrl": "https://www.goodallhomes.com/homes/141-yuma-ln-white-house-tn",
+   "builderUrlExact": true,
    "lastChangeText": "Raised $3,200 on Dec 5, 2026",
    "community": "Dorris Farm at Willow Springs",
    "communitySlug": "dorris-farm-at-willow-springs",
@@ -4974,6 +5954,8 @@
    "firstPriceText": "$457,286",
    "cutTotal": 10000,
    "cutTotalText": "$10,000",
+   "builderUrl": "https://www.goodallhomes.com/homes/145-yuma-ln-white-house-tn",
+   "builderUrlExact": true,
    "lastChangeText": "Raised $10,000 on Dec 5, 2026",
    "community": "Dorris Farm at Willow Springs",
    "communitySlug": "dorris-farm-at-willow-springs",
@@ -5005,6 +5987,8 @@
    "firstPriceText": "$462,990",
    "cutTotal": null,
    "cutTotalText": null,
+   "builderUrl": "https://www.lennar.com/new-homes/tennessee/nashville/springfield/blackwood-farms",
+   "builderUrlExact": false,
    "lastChangeText": null,
    "community": "Blackwood Farms",
    "communitySlug": "blackwood-farms",
@@ -5036,6 +6020,8 @@
    "firstPriceText": "$481,370",
    "cutTotal": 12000,
    "cutTotalText": "$12,000",
+   "builderUrl": "https://www.goodallhomes.com/homes/2076-layla-ln-white-house-tn",
+   "builderUrlExact": true,
    "lastChangeText": "Cut $12,000 on Dec 5, 2026",
    "community": "Moss Farm",
    "communitySlug": "moss-farm",
@@ -5067,6 +6053,8 @@
    "firstPriceText": "$497,999",
    "cutTotal": 25120,
    "cutTotalText": "$25,120",
+   "builderUrl": "https://www.goodallhomes.com/homes/161-yuma-lane-white-house-tn-by-goodall-homes",
+   "builderUrlExact": true,
    "lastChangeText": "Raised $795 on Nov 19, 2026",
    "community": "Dorris Farm at Willow Springs",
    "communitySlug": "dorris-farm-at-willow-springs",
@@ -5098,6 +6086,8 @@
    "firstPriceText": "$475,465",
    "cutTotal": null,
    "cutTotalText": null,
+   "builderUrl": "https://www.goodallhomes.com/homes/221-hampshire-way-white-house-tn-by-goodall-homes",
+   "builderUrlExact": true,
    "lastChangeText": null,
    "community": "Dorris Farm at Willow Springs",
    "communitySlug": "dorris-farm-at-willow-springs",
@@ -5129,6 +6119,8 @@
    "firstPriceText": "$484,567",
    "cutTotal": null,
    "cutTotalText": null,
+   "builderUrl": "https://www.goodallhomes.com/homes/225-hampshire-way-white-house-tn-by-goodall-homes",
+   "builderUrlExact": true,
    "lastChangeText": "Raised $58 on Nov 19, 2026",
    "community": "Dorris Farm at Willow Springs",
    "communitySlug": "dorris-farm-at-willow-springs",
@@ -5160,6 +6152,8 @@
    "firstPriceText": "$484,990",
    "cutTotal": null,
    "cutTotalText": null,
+   "builderUrl": "https://www.lennar.com/new-homes/tennessee/nashville/springfield/blackwood-farms",
+   "builderUrlExact": false,
    "lastChangeText": null,
    "community": "Blackwood Farms",
    "communitySlug": "blackwood-farms",
@@ -5191,6 +6185,8 @@
    "firstPriceText": "$510,159",
    "cutTotal": 11000,
    "cutTotalText": "$11,000",
+   "builderUrl": "https://www.goodallhomes.com/homes/233-hampshire-way-white-house-tn-by-goodall-homes",
+   "builderUrlExact": true,
    "lastChangeText": "Cut $11,000 on Dec 5, 2026",
    "community": "Dorris Farm at Willow Springs",
    "communitySlug": "dorris-farm-at-willow-springs",
@@ -5222,6 +6218,8 @@
    "firstPriceText": "$493,201",
    "cutTotal": null,
    "cutTotalText": null,
+   "builderUrl": "https://www.goodallhomes.com/homes/232-hampshire-way-white-house-tn-by-goodall-homes",
+   "builderUrlExact": true,
    "lastChangeText": "Raised $6,494 on Nov 19, 2026",
    "community": "Dorris Farm at Willow Springs",
    "communitySlug": "dorris-farm-at-willow-springs",
@@ -5253,6 +6251,8 @@
    "firstPriceText": "$514,288",
    "cutTotal": 19000,
    "cutTotalText": "$19,000",
+   "builderUrl": "https://www.goodallhomes.com/homes/2088-layla-ln-white-house-tn",
+   "builderUrlExact": true,
    "lastChangeText": "Cut $19,000 on Dec 5, 2026",
    "community": "Moss Farm",
    "communitySlug": "moss-farm",
@@ -5284,6 +6284,8 @@
    "firstPriceText": "$210,990",
    "cutTotal": 1000,
    "cutTotalText": "$1,000",
+   "builderUrl": "https://www.ryanhomes.com/new-homes/communities/10222120153141/specs/32153/tennessee/white-house/highlandpark",
+   "builderUrlExact": true,
    "lastChangeText": "Cut $1,000 on Nov 20, 2026",
    "community": "Highland Park Condos",
    "communitySlug": "highland-park-condos",
@@ -5315,6 +6317,8 @@
    "firstPriceText": "$267,855",
    "cutTotal": null,
    "cutTotalText": null,
+   "builderUrl": "https://www.ryanhomes.com/new-homes/communities/10222120152604/specs/31532/tennessee/goodlettsville/bethelridgetownhomes",
+   "builderUrlExact": true,
    "lastChangeText": null,
    "community": "Bethel Ridge Townhomes",
    "communitySlug": "bethel-ridge-townhomes",
@@ -5346,6 +6350,8 @@
    "firstPriceText": "$298,000",
    "cutTotal": 30000,
    "cutTotalText": "$30,000",
+   "builderUrl": "https://www.ryanhomes.com/new-homes/communities/10222120151921/specs/31405/tennessee/gallatin/windsong",
+   "builderUrlExact": true,
    "lastChangeText": "Cut $30,000 on Dec 4, 2026",
    "community": "Windsong Townhomes",
    "communitySlug": "windsong-townhomes",
@@ -5377,6 +6383,8 @@
    "firstPriceText": "$286,990",
    "cutTotal": null,
    "cutTotalText": null,
+   "builderUrl": "https://www.ryanhomes.com/new-homes/communities/10222120152550/specs/31953/tennessee/goodlettsville/cedarside",
+   "builderUrlExact": true,
    "lastChangeText": "Raised $1,670 on Dec 9, 2026",
    "community": "Cedarside Townhomes at Dry Creek",
    "communitySlug": "cedarside-townhomes-at-dry-creek",
@@ -5408,6 +6416,8 @@
    "firstPriceText": "$299,990",
    "cutTotal": null,
    "cutTotalText": null,
+   "builderUrl": "https://www.smithdouglas.com/communities/nashville-tn/gallatin/laurelwood-park",
+   "builderUrlExact": false,
    "lastChangeText": null,
    "community": "Laurelwood Park",
    "communitySlug": "laurelwood-park",
@@ -5439,6 +6449,8 @@
    "firstPriceText": "$299,990",
    "cutTotal": null,
    "cutTotalText": null,
+   "builderUrl": "https://www.smithdouglas.com/communities/nashville-tn/gallatin/winston-place",
+   "builderUrlExact": false,
    "lastChangeText": null,
    "community": "Winston Place",
    "communitySlug": "winston-place",
@@ -5470,6 +6482,8 @@
    "firstPriceText": "$321,000",
    "cutTotal": null,
    "cutTotalText": null,
+   "builderUrl": "https://www.ryanhomes.com/new-homes/communities/10222120151921/specs/32211/tennessee/gallatin/windsong",
+   "builderUrlExact": true,
    "lastChangeText": null,
    "community": "Windsong Townhomes",
    "communitySlug": "windsong-townhomes",
@@ -5501,6 +6515,8 @@
    "firstPriceText": "$344,265",
    "cutTotal": 10100,
    "cutTotalText": "$10,100",
+   "builderUrl": "https://www.smithdouglas.com/communities/nashville-tn/gallatin/laurelwood-park",
+   "builderUrlExact": false,
    "lastChangeText": "Cut $10,100 on Oct 11, 2026",
    "community": "Laurelwood Park",
    "communitySlug": "laurelwood-park",
@@ -5532,6 +6548,8 @@
    "firstPriceText": "$344,265",
    "cutTotal": 10100,
    "cutTotalText": "$10,100",
+   "builderUrl": "https://www.smithdouglas.com/communities/nashville-tn/gallatin/winston-place",
+   "builderUrlExact": false,
    "lastChangeText": "Cut $10,100 on Oct 11, 2026",
    "community": "Winston Place",
    "communitySlug": "winston-place",
@@ -5563,6 +6581,8 @@
    "firstPriceText": "$359,990",
    "cutTotal": 50000,
    "cutTotalText": "$50,000",
+   "builderUrl": "https://www.smithdouglas.com/communities/nashville-tn/gallatin/laurelwood-park",
+   "builderUrlExact": false,
    "lastChangeText": "Raised $39,785 on Nov 24, 2026",
    "community": "Laurelwood Park",
    "communitySlug": "laurelwood-park",
@@ -5594,6 +6614,8 @@
    "firstPriceText": "$359,990",
    "cutTotal": 50000,
    "cutTotalText": "$50,000",
+   "builderUrl": "https://www.smithdouglas.com/communities/nashville-tn/gallatin/winston-place",
+   "builderUrlExact": false,
    "lastChangeText": "Raised $39,785 on Nov 24, 2026",
    "community": "Winston Place",
    "communitySlug": "winston-place",
@@ -5625,6 +6647,8 @@
    "firstPriceText": "$359,990",
    "cutTotal": 14500,
    "cutTotalText": "$14,500",
+   "builderUrl": "https://www.smithdouglas.com/communities/nashville-tn/gallatin/laurelwood-park",
+   "builderUrlExact": false,
    "lastChangeText": "Raised $14,500 on Nov 22, 2026",
    "community": "Laurelwood Park",
    "communitySlug": "laurelwood-park",
@@ -5656,6 +6680,8 @@
    "firstPriceText": "$359,990",
    "cutTotal": 14500,
    "cutTotalText": "$14,500",
+   "builderUrl": "https://www.smithdouglas.com/communities/nashville-tn/gallatin/winston-place",
+   "builderUrlExact": false,
    "lastChangeText": "Raised $14,500 on Nov 22, 2026",
    "community": "Winston Place",
    "communitySlug": "winston-place",
@@ -5687,6 +6713,8 @@
    "firstPriceText": "$368,000",
    "cutTotal": null,
    "cutTotalText": null,
+   "builderUrl": "https://www.ryanhomes.com/new-homes/communities/10222120152428/specs/32017/tennessee/goodlettsville/bethelridgesf",
+   "builderUrlExact": true,
    "lastChangeText": null,
    "community": "Bethel Ridge Single-Family Homes",
    "communitySlug": "bethel-ridge-single-family-homes",
@@ -5718,6 +6746,8 @@
    "firstPriceText": "$424,900",
    "cutTotal": null,
    "cutTotalText": null,
+   "builderUrl": "https://www.davidsonhomes.com/states/tennessee/nashville-market-area/white-house/calista-farms/",
+   "builderUrlExact": false,
    "lastChangeText": null,
    "community": "Calista Farms",
    "communitySlug": "calista-farms",
@@ -5749,6 +6779,8 @@
    "firstPriceText": "$476,908",
    "cutTotal": 25000,
    "cutTotalText": "$25,000",
+   "builderUrl": "https://www.goodallhomes.com/homes/509-charlie-place-white-house-tn-by-goodall-homes",
+   "builderUrlExact": true,
    "lastChangeText": "Raised $1,295 on Nov 19, 2026",
    "community": "Dorris Farm at Willow Springs",
    "communitySlug": "dorris-farm-at-willow-springs",
@@ -5780,6 +6812,8 @@
    "firstPriceText": "$469,015",
    "cutTotal": null,
    "cutTotalText": null,
+   "builderUrl": "https://www.ryanhomes.com/new-homes/communities/10222120152800/specs/32466/tennessee/white-house/retreatatbridlecreek",
+   "builderUrlExact": true,
    "lastChangeText": null,
    "community": "The Retreat at Bridle Creek",
    "communitySlug": "the-retreat-at-bridle-creek",
@@ -5811,6 +6845,8 @@
    "firstPriceText": "$495,602",
    "cutTotal": 21632,
    "cutTotalText": "$21,632",
+   "builderUrl": "https://www.goodallhomes.com/homes/184-yuma-ln-white-house-tn",
+   "builderUrlExact": true,
    "lastChangeText": "Cut $21,632 on Nov 19, 2026",
    "community": "Dorris Farm at Willow Springs",
    "communitySlug": "dorris-farm-at-willow-springs",
@@ -5842,6 +6878,8 @@
    "firstPriceText": null,
    "cutTotal": null,
    "cutTotalText": null,
+   "builderUrl": "https://www.smithdouglas.com/communities/nashville-tn/gallatin/laurelwood-park",
+   "builderUrlExact": false,
    "lastChangeText": null,
    "community": "Laurelwood Park",
    "communitySlug": "laurelwood-park",
@@ -5873,6 +6911,8 @@
    "firstPriceText": null,
    "cutTotal": null,
    "cutTotalText": null,
+   "builderUrl": "https://www.smithdouglas.com/communities/nashville-tn/gallatin/winston-place",
+   "builderUrlExact": false,
    "lastChangeText": null,
    "community": "Winston Place",
    "communitySlug": "winston-place",

@@ -136,3 +136,27 @@ footer { border-top:1px solid var(--line); padding:40px 0 56px; margin-top:64px;
   .filters select, .filters input { min-width:0; width:100%; }
   .filters label { flex:1 1 140px; }
 }
+
+/* Alert signup + announcements */
+.notify { margin-top:48px; background:var(--panel); border:1px solid var(--gold-deep); border-radius:4px; padding:22px 22px 18px; }
+.notify h2 { font-family:'Fraunces',serif; font-weight:500; font-size:1.4rem; line-height:1.2; }
+.notify .sub { color:var(--cream); font-size:0.92rem; margin-top:6px; max-width:70ch; }
+.notify-form { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:12px; margin-top:16px; align-items:end; }
+.notify-form label { display:flex; flex-direction:column; gap:5px; font-size:0.72rem; letter-spacing:0.06em; text-transform:uppercase; color:var(--cream-dim); font-family:'JetBrains Mono',monospace; }
+.notify-form .opt { text-transform:none; letter-spacing:0; font-family:'Inter',sans-serif; }
+.notify-form input { background:var(--ink-2); color:var(--cream); border:1px solid var(--line); border-radius:3px; padding:9px 11px; font-family:'Inter',sans-serif; font-size:0.92rem; text-transform:none; letter-spacing:0; }
+.notify-form input:focus { outline:none; border-color:var(--gold); }
+.notify-form .btn { border:0; cursor:pointer; font-family:'Inter',sans-serif; height:40px; }
+.notify-form .form-msg { grid-column:1/-1; font-size:0.86rem; min-height:1em; }
+.form-msg.ok { color:var(--green); } .form-msg.err { color:var(--rust); }
+.tag.blue { border-color:#3e5c6b; color:var(--blue); }
+.news { list-style:none; margin-top:14px; border-top:1px solid var(--line-soft); }
+.news li { display:flex; gap:14px; align-items:baseline; padding:10px 0; border-bottom:1px solid var(--line-soft); font-size:0.92rem; }
+.news time { flex:none; width:96px; font-family:'JetBrains Mono',monospace; font-size:0.72rem; color:var(--cream-dim); }
+.news .tag { flex:none; }
+
+/* Quick answers */
+.answers .qa { padding:14px 0; border-bottom:1px solid var(--line-soft); max-width:78ch; }
+.answers .qa:first-of-type { margin-top:10px; border-top:1px solid var(--line-soft); }
+.answers h3 { font-family:'Inter',sans-serif; font-weight:600; font-size:1rem; color:var(--cream); }
+.answers p { margin-top:4px; font-size:0.93rem; color:var(--cream); }

@@ -1,0 +1,16 @@
+{%- comment -%}
+  Visible quick answers. The same items feed FAQPage structured data (nc/jsonld.html), so the
+  text people read and the text search engines read always match.
+  Usage: {% include nc/answers.html faq=c.faq title="Quick answers about Moss Farm" %}
+{%- endcomment -%}
+{%- if include.faq and include.faq.size > 0 %}
+<section class="section answers" id="answers">
+  <h2>{{ include.title | default: "Quick answers" }}</h2>
+  {%- for f in include.faq %}
+  <div class="qa">
+    <h3>{{ f.q }}</h3>
+    <p>{{ f.a }}{% if f.link %} <a href="{{ f.link }}">More on using your own agent for new construction →</a>{% endif %}</p>
+  </div>
+  {%- endfor %}
+</section>
+{%- endif %}

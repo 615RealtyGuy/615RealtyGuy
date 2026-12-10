@@ -45,6 +45,10 @@ layout: null
     <div class="fact"><dt>Status</dt><dd>{% if c.listed %}{{ c.status }}{% else %}No longer listed{% endif %}</dd></div>
   </dl>
 
+  {%- if c.comingSoon %}
+  {% include nc/notify.html community=c %}
+  {%- endif %}
+
   {%- if c.priceHistory.size > 0 %}
   <section class="section" id="price-history">
     <h2>Starting-price history</h2>
@@ -59,14 +63,14 @@ layout: null
   <section class="section" id="homes">
     <h2>Quick move-in homes</h2>
     {%- if c.homes.size > 0 %}
-    <p class="sub">Homes already started or finished, cheapest first.</p>
+    <p class="sub">Homes already started or finished, cheapest first. Addresses open the listing on {{ c.builder }}'s website.</p>
     <div class="tbl-wrap">
       <table>
         <thead><tr><th>Home</th><th class="num">Price</th><th class="num">Sq ft</th><th class="num">$/sq ft</th><th class="num">Bd / Ba</th><th>Move-in</th><th class="num">Listed</th><th>Price changes</th></tr></thead>
         <tbody>
           {%- for h in c.homes %}
           <tr>
-            <td>{{ h.address }}{% if h.plan %}<span class="small">{{ h.plan }} plan</span>{% endif %}</td>
+            <td>{% include nc/home-link.html h=h %}{% if h.plan %}<span class="small">{{ h.plan }} plan</span>{% endif %}</td>
             <td class="num">{{ h.priceText }}{% if h.reductionText %}<span class="small">reduced {{ h.reductionText }}</span>{% endif %}</td>
             <td class="num">{{ h.sqftText | default: "—" }}</td>
             <td class="num">{% if h.ppsf %}${{ h.ppsf }}{% else %}—{% endif %}</td>
@@ -87,13 +91,13 @@ layout: null
   {%- if c.plans.size > 0 %}
   <section class="section" id="plans">
     <h2>Floor plans</h2>
-    <p class="sub">Base prices before lot premiums, options and incentives.</p>
+    <p class="sub">Base prices before lot premiums, options and incentives. Plan names open the floor plan on {{ c.builder }}'s website.</p>
     <div class="tbl-wrap">
       <table>
         <thead><tr><th>Plan</th><th class="num">Base price</th><th class="num">Sq ft</th><th class="num">Beds</th><th class="num">Baths</th><th class="num">Stories</th></tr></thead>
         <tbody>
           {%- for p in c.plans %}
-          <tr><td>{{ p.name }}</td><td class="num">{{ p.priceText }}</td><td class="num">{{ p.sqftText | default: "—" }}</td><td class="num">{{ p.beds | default: "—" }}</td><td class="num">{{ p.baths | default: "—" }}</td><td class="num">{{ p.stories | default: "—" }}</td></tr>
+          <tr><td>{% if p.builderUrl %}<a href="{{ p.builderUrl }}" target="_blank" rel="noopener nofollow">{{ p.name }} ↗</a>{% unless p.builderUrlExact %}<span class="small">on the community page</span>{% endunless %}{% else %}{{ p.name }}{% endif %}</td><td class="num">{{ p.priceText }}</td><td class="num">{{ p.sqftText | default: "—" }}</td><td class="num">{{ p.beds | default: "—" }}</td><td class="num">{{ p.baths | default: "—" }}</td><td class="num">{{ p.stories | default: "—" }}</td></tr>
           {%- endfor %}
         </tbody>
       </table>
@@ -113,6 +117,8 @@ layout: null
   </section>
   {%- endif %}
 
+  {% include nc/answers.html faq=c.faq title="Quick answers" %}
+
   {%- if c.listed %}
   <section class="section" id="visit">
     <h2>Visiting</h2>
@@ -120,7 +126,6 @@ layout: null
       {%- if c.salesOffice and c.salesOffice.address %}Sales office: {{ c.salesOffice.address }}{% if c.salesOffice.city %}, {{ c.salesOffice.city }}{% endif %}.{% endif %}
       {%- if c.sourceUrl %} <a href="{{ c.sourceUrl }}" target="_blank" rel="noopener nofollow">See {{ c.name }} on {{ c.builder }}'s website ↗</a>{% endif %}
     </p>
-    <p class="note">Tip: if you'd like your own agent, bring them, or mention them, on your first visit. Many builders won't add an agent after you've registered on your own.</p>
   </section>
   {%- endif %}
 
@@ -147,6 +152,7 @@ layout: null
 </main>
 
 {% include nc/footer.html %}
+{% include nc/jsonld.html kind="community" c=c %}
 <script src="/assets/js/nc.js" defer></script>
 </body>
 </html>

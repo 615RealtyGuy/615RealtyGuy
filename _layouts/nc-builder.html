@@ -31,8 +31,8 @@ layout: null
   </div>
 
   <section class="kpis" aria-label="Pricing behavior">
-    <div class="kpi"><div class="kpi-label">Starting-price cuts</div><div class="kpi-val">{{ b.cuts }}</div><div class="kpi-sub">since {{ site.data.builder_trends.display.start }}</div></div>
-    <div class="kpi"><div class="kpi-label">Starting-price increases</div><div class="kpi-val">{{ b.raises }}</div><div class="kpi-sub">since {{ site.data.builder_trends.display.start }}</div></div>
+    <div class="kpi"><div class="kpi-label">Starting-price cuts</div><div class="kpi-val">{{ b.cuts }}</div><div class="kpi-sub">since {{ b.trackedSinceText }}</div></div>
+    <div class="kpi"><div class="kpi-label">Starting-price increases</div><div class="kpi-val">{{ b.raises }}</div><div class="kpi-sub">since {{ b.trackedSinceText }}</div></div>
     <div class="kpi"><div class="kpi-label">Incentives added or deepened</div><div class="kpi-val">{{ b.incentivesAdded }}</div><div class="kpi-sub">{{ b.incentivesPulled }} eased or pulled</div></div>
     <div class="kpi"><div class="kpi-label">Largest incentive now</div><div class="kpi-val">{{ b.maxIncentiveText | default: "None" }}</div><div class="kpi-sub">advertised on one home</div></div>
   </section>
@@ -56,7 +56,7 @@ layout: null
         <tbody>
           {%- for h in bhomes %}
           <tr>
-            <td>{{ h.address }}{% if h.plan %}<span class="small">{{ h.plan }} plan</span>{% endif %}</td>
+            <td>{% include nc/home-link.html h=h %}{% if h.plan %}<span class="small">{{ h.plan }} plan</span>{% endif %}</td>
             <td><a href="/new-construction/{{ h.communitySlug }}/">{{ h.community }}</a><span class="small">{{ h.city }}</span></td>
             <td class="num">{{ h.priceText }}{% if h.lastChangeText %}<span class="small">{{ h.lastChangeText }}</span>{% endif %}</td>
             <td class="num">{{ h.sqftText | default: "—" }}</td>
@@ -70,6 +70,8 @@ layout: null
     </div>
   </section>
   {%- endif %}
+
+  {% include nc/answers.html faq=b.faq title="Quick answers" %}
 
   {%- if gone.size > 0 %}
   <section class="section" id="past">
@@ -89,5 +91,6 @@ layout: null
 </main>
 
 {% include nc/footer.html %}
+{% include nc/jsonld.html kind="builder" b=b comms=listed %}
 </body>
 </html>

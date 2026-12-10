@@ -66,7 +66,7 @@ description: "Every quick move-in and inventory home builders are advertising in
       <tbody>
         {%- for h in NC.homes %}
         <tr data-row data-city="{{ h.city }}" data-builder="{{ h.builder }}" data-price="{{ h.price }}" data-sqft="{{ h.sqft }}" data-ppsf="{{ h.ppsf }}" data-ready="{% if h.ready %}1{% else %}0{% endif %}" data-movein="{% if h.ready %}0000{% else %}{{ h.moveIn | default: '9999' }}{% endif %}" data-days="{{ h.daysTracked }}" data-address="{{ h.address }}" data-community="{{ h.community }}">
-          <td>{{ h.address }}{% if h.plan %}<span class="small">{{ h.plan }} plan</span>{% endif %}</td>
+          <td>{% include nc/home-link.html h=h %}{% if h.plan %}<span class="small">{{ h.plan }} plan</span>{% endif %}</td>
           <td><a href="/new-construction/{{ h.communitySlug }}/">{{ h.community }}</a><span class="small">{{ h.builder }} · {{ h.city }}</span></td>
           <td class="num">{{ h.priceText }}{% if h.reductionText %}<span class="small">reduced {{ h.reductionText }}</span>{% endif %}</td>
           <td class="num">{{ h.sqftText | default: "—" }}</td>
@@ -89,6 +89,7 @@ description: "Every quick move-in and inventory home builders are advertising in
 </main>
 
 {% include nc/footer.html %}
+{% include nc/jsonld.html kind="list" crumb="Quick Move-In Homes" %}
 <script src="/assets/js/nc.js" defer></script>
 </body>
 </html>
