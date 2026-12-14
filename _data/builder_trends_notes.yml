@@ -8,67 +8,63 @@
 #   - Facts only about builders: say what their websites show, never speculate about a
 #     builder's finances or motives as fact. No school ratings, no neighborhood character.
 #   - Markdown links allowed (sources), nothing else.
-week_of: 2026-12-09
-headline: "Builders north of Nashville are holding list prices and leaning on incentives as mortgage rates sit above 7%."
+week_of: 2026-12-14
+headline: "Builders north of Nashville are still leaning on incentives rather than list-price cuts, with mortgage rates at 7.23%."
 summary: >-
-  Since mid-June the 30-year mortgage rate has climbed from 6.47% to 7.21%, and local
-  builders have responded mostly with bigger incentives rather than lower sticker prices.
-  Like-for-like starting prices are down only 1.3%, while the average advertised incentive is
-  up about 59%. At the same time, the number of homes builders are advertising as available
-  has fallen 38% since late August. Fewer new homes are being started and the existing ones
-  are being sold down.
+  Since mid-June the 30-year mortgage rate has gone from 6.47% to 7.23%, and local builders
+  have responded mostly with bigger incentives rather than lower sticker prices. Like-for-like
+  starting prices are down 1.8%, while the average advertised incentive is up 54%. The number
+  of homes builders advertise as available is 23% below its late-August level.
 sections:
   rates: >-
-    The 30-year fixed rate averaged 7.21% the week of Dec 3, up 0.74 points from mid-June and
-    just below its 2026 high of 7.40% in early October. Rates crossed 7% in late September,
-    shortly after the Federal Reserve's first rate hike since 2023, as the oil shock from the
-    US–Iran conflict kept inflation elevated. On Dec 9 the Fed raised its benchmark rate
-    again, by 0.25 point to 4.00–4.25%, saying inflation remains elevated. The Dec 3
-    mortgage reading predates that decision, and mortgage rates follow longer-term bond
-    yields rather than moving one-for-one with the Fed. For buyers, the backdrop still means a
-    noticeably higher monthly payment on the same loan amount than in June.
+    The 30-year fixed rate averaged 7.23% the week of Dec 10, up 0.76 points from mid-June and
+    just below its 2026 high of 7.40% on Oct 8. That reading is the first since the Federal
+    Reserve raised its benchmark rate 0.25 point to 4.00-4.25% on Dec 9, its second hike of
+    2026. November's consumer price report on Dec 10 showed prices down 0.1% from October and
+    3.7% above a year earlier, per the Bureau of Labor Statistics. Mortgage rates follow
+    longer-term bond yields rather than moving one-for-one with the Fed, so one week's reading
+    is a snapshot, not a trend. The monthly payment on the same loan amount remains noticeably
+    higher than in June.
   sentiment: >-
     Home builders' own read on the market has slid alongside rates. NAHB's builder confidence
     index fell to 25 in Nov 2026, down 11 points from 36 in June, its lowest reading since
     Apr 2012. A year earlier it stood at 38. In the South, which includes Tennessee, the
-    three-month average is 27, close to the national level. The stretch of weakest
-    confidence, September through November, coincided with the heaviest run of local price
-    cuts on this page.
+    November reading was 27, close to the national level. The December reading had not been
+    published as of this update, so this section is unchanged from last week.
   price_index: >-
     This index tracks each community's advertised starting price against its own first
-    reading, so new or closed-out communities don't distort it. It stands at 98.7, meaning
-    starting prices are about 1.3% lower than in mid-June. It slipped half a point over the
-    last four weeks. That's a slow drift, not a price war: cuts are mostly modest and made one
-    community at a time.
+    reading, so new or closed-out communities don't distort it. It stands at 98.3, meaning
+    starting prices are about 1.8% lower than in mid-June. It slipped 0.8% over the last four
+    weeks. That's a slow drift, not a price war: cuts are mostly modest and made one community
+    at a time.
   incentives: >-
     The average "deepest advertised incentive" (the biggest price reduction or closing-cost
-    offer a builder lists in a community) has averaged about $43,600 over the last two weeks,
-    up from about $27,500 in June. This is where most of the discounting is happening.
-    Incentives such as closing-cost credits and rate buydowns lower a buyer's payment without
-    changing the list price that appraisers and neighbors see. Only some builders advertise a
-    dollar amount, so treat this as a direction, not a precise figure.
+    offer a builder lists in a community) has averaged about $42,300 over the last two weeks,
+    up from about $27,500 in June. Incentives such as
+    closing-cost credits and rate buydowns lower a buyer's payment without changing the list
+    price that appraisers and neighbors see. Only some builders advertise a dollar amount, so
+    treat this as a direction, not a precise figure.
   inventory: >-
-    Builders are advertising 40 homes for sale across the communities tracked here, down from
-    64 in late August, when every builder's data first came in live. Sixteen of those are
-    move-in-ready or nearly so. The drop comes mostly from homes selling without being
-    replaced, which suggests builders are starting fewer new homes going into winter.
+    Builders are advertising 49 homes for sale across the communities tracked here, down from
+    64 on Aug 20, when every builder's data first came in live. Nineteen of those are
+    move-in-ready or nearly so. Availability rose at 11 communities in the week of Dec 7,
+    against 2 where it fell, so the decline since late August has paused for now.
   moves: >-
     Each bar counts how many times a builder raised or cut a community's starting price, or
-    added or pulled an incentive, in a given week. Price cuts were heaviest from late September
-    through mid-November, the same stretch when rates were at their highest. The last two
-    weeks were quiet, with 2 cuts and 1 increase. Incentive changes are noisy because some
-    builders rotate their promotions every few days.
+    added or pulled an incentive, in a given week. The last two weeks had 6 cuts and 0 raises,
+    all of the cuts in the week of Dec 7. Incentive changes are noisy because some builders
+    rotate their promotions every few days.
   builders: >-
-    Since June the tracked builders have cut starting prices 43 times and raised them 28 times.
-    Ryan Homes has made the most small, steady list-price cuts. Smith Douglas has cut the
-    deepest, at its Winston Place closeout in Gallatin. Goodall and Lennar rely more on
+    Since June the tracked builders have cut starting prices 47 times and raised them 28 times.
+    Ryan Homes has made the most cuts (20), mostly small ones. Lennar's cuts total the most
+    dollars ($308,000 across 9 cuts). Smith Douglas's Winston Place closeout in Gallatin shows
+    the largest percentage drop, from $374,990 to $299,990. Goodall and Lennar rely more on
     advertised incentives than on list-price changes.
   communities: >-
     The table compares each community's advertised starting price today with the first price
     we recorded. A lower starting price can also mean the cheapest remaining home changed,
     not just a price cut, so always confirm the specific home with the builder.
 outlook: >-
-  Coming up: November inflation (Dec 10), the first mortgage-rate reading after the Fed's
-  Dec 9 hike (Dec 10), builder confidence (Dec 16) and new-home sales (Dec 23). If rates ease, expect builders to trim incentives
-  before they raise list prices. If they stay above 7%, expect incentives to stay large
-  through the spring selling season.
+  Coming up: builder confidence (Dec 16) and new-home sales (Dec 23). If rates ease, builders
+  may trim incentives before they raise list prices. If they stay above 7%, incentives may stay
+  large through the spring selling season. Neither is a forecast.
