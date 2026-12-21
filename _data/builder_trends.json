@@ -1,64 +1,64 @@
 {
- "generated": "2026-12-14T13:09:15.137Z",
+ "generated": "2026-12-21T13:08:31.197Z",
  "display": {
-  "asOf": "Dec 14, 2026",
+  "asOf": "Dec 21, 2026",
   "start": "Jun 15, 2026",
-  "rateNow": "7.23%",
-  "rateNowDate": "Dec 10, 2026",
+  "rateNow": "7.15%",
+  "rateNowDate": "Dec 17, 2026",
   "rateStart": "6.47%",
-  "rateChange": "+0.76 pts",
-  "priceIndex": "98.3",
-  "priceIndexChange": "-1.8%",
-  "incentiveRecent": "$42,258",
+  "rateChange": "+0.68 pts",
+  "priceIndex": "97.9",
+  "priceIndexChange": "-2.1%",
+  "incentiveRecent": "$43,258",
   "incentiveJune": "$27,456",
-  "incentiveChange": "+54%",
-  "available": "49",
+  "incentiveChange": "+58%",
+  "available": "42",
   "availableBase": "64",
-  "availableChange": "-23%",
+  "availableChange": "-34%",
   "liveFrom": "Aug 20, 2026",
-  "hmiNow": "25",
-  "hmiMonth": "Nov 2026",
+  "hmiNow": "24",
+  "hmiMonth": "Dec 2026",
   "hmiStart": "36",
-  "hmiChange": "-11 pts",
-  "hmiYearAgo": "38",
+  "hmiChange": "-12 pts",
+  "hmiYearAgo": "39",
   "hmiLowestSince": "Apr 2012",
-  "hmiSouth": "27"
+  "hmiSouth": "24"
  },
  "startDate": "2026-06-15",
  "liveFrom": "2026-08-20",
  "ratesSource": {
   "url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
-  "note": "from nightly cache (saved 2026-12-14)"
+  "note": "from nightly cache (saved 2026-12-21)"
  },
  "headline": {
-  "asOf": "2026-12-14",
-  "priceIndex": 98.25,
-  "priceIndexChangePct": -1.8,
-  "priceIndex4wChange": -0.8,
-  "incentiveAvgRecent": 42258,
+  "asOf": "2026-12-21",
+  "priceIndex": 97.93,
+  "priceIndexChangePct": -2.1,
+  "priceIndex4wChange": -0.6,
+  "incentiveAvgRecent": 43258,
   "incentiveAvgJune": 27456,
-  "incentiveChangePct": 54,
-  "available": 49,
+  "incentiveChangePct": 58,
+  "available": 42,
   "availableLiveBase": 64,
-  "availableChangePct": -23,
-  "moveInReady": 19,
-  "rateNow": 7.23,
-  "rateNowDate": "2026-12-10",
+  "availableChangePct": -34,
+  "moveInReady": 14,
+  "rateNow": 7.15,
+  "rateNowDate": "2026-12-17",
   "rateStart": 6.47,
-  "rateChangeBp": 76,
+  "rateChangeBp": 68,
   "ratePeak": 7.4,
   "ratePeakDate": "2026-10-08",
-  "cutsTotal": 47,
-  "raisesTotal": 28,
-  "cutsLast2Weeks": 6,
-  "raisesLast2Weeks": 0,
-  "hmiNow": 25,
-  "hmiMonth": "2026-11",
+  "cutsTotal": 50,
+  "raisesTotal": 29,
+  "cutsLast2Weeks": 3,
+  "raisesLast2Weeks": 1,
+  "hmiNow": 24,
+  "hmiMonth": "2026-12",
   "hmiStart": 36,
-  "hmiChangePts": -11,
-  "hmiYearAgo": 38,
+  "hmiChangePts": -12,
+  "hmiYearAgo": 39,
   "hmiLowestSince": "2012-04",
-  "hmiSouthNow": 27
+  "hmiSouthNow": 24
  },
  "daily": [
   {
@@ -1482,6 +1482,69 @@
    "moveInReady": 19,
    "incentiveAvg": 40331,
    "incentiveCommunities": 5
+  },
+  {
+   "d": "2026-12-15",
+   "communities": 24,
+   "priceIndex": 98.19,
+   "available": 47,
+   "moveInReady": 19,
+   "incentiveAvg": 40331,
+   "incentiveCommunities": 5
+  },
+  {
+   "d": "2026-12-16",
+   "communities": 24,
+   "priceIndex": 97.86,
+   "available": 49,
+   "moveInReady": 19,
+   "incentiveAvg": 46331,
+   "incentiveCommunities": 5
+  },
+  {
+   "d": "2026-12-17",
+   "communities": 24,
+   "priceIndex": 97.51,
+   "available": 49,
+   "moveInReady": 19,
+   "incentiveAvg": 49271,
+   "incentiveCommunities": 5
+  },
+  {
+   "d": "2026-12-18",
+   "communities": 21,
+   "priceIndex": 97.93,
+   "available": 44,
+   "moveInReady": 14,
+   "incentiveAvg": 45120,
+   "incentiveCommunities": 3
+  },
+  {
+   "d": "2026-12-19",
+   "communities": 21,
+   "priceIndex": 97.93,
+   "available": 44,
+   "moveInReady": 14,
+   "incentiveAvg": 45120,
+   "incentiveCommunities": 3
+  },
+  {
+   "d": "2026-12-20",
+   "communities": 21,
+   "priceIndex": 97.93,
+   "available": 44,
+   "moveInReady": 14,
+   "incentiveAvg": 45120,
+   "incentiveCommunities": 3
+  },
+  {
+   "d": "2026-12-21",
+   "communities": 21,
+   "priceIndex": 97.93,
+   "available": 42,
+   "moveInReady": 14,
+   "incentiveAvg": 45120,
+   "incentiveCommunities": 3
   }
  ],
  "rates": [
@@ -1588,11 +1651,15 @@
   {
    "d": "2026-12-10",
    "rate": 7.23
+  },
+  {
+   "d": "2026-12-17",
+   "rate": 7.15
   }
  ],
  "hmi": {
-  "release": "2026-11",
-  "fetchedAt": "2026-12-09T21:38:09.860Z",
+  "release": "2026-12",
+  "fetchedAt": "2026-12-17T07:30:17.487Z",
   "source": "https://www.nahb.org/news-and-economics/housing-economics/indices/housing-market-index",
   "national": [
    {
@@ -1618,6 +1685,10 @@
    {
     "m": "2026-11",
     "v": 25
+   },
+   {
+    "m": "2026-12",
+    "v": 24
    }
   ],
   "south": [
@@ -1644,6 +1715,10 @@
    {
     "m": "2026-11",
     "v": 27
+   },
+   {
+    "m": "2026-12",
+    "v": 24
    }
   ]
  },
@@ -1875,32 +1950,32 @@
   },
   {
    "week": "2026-12-14",
-   "cuts": 0,
-   "raises": 0,
-   "incentivesAdded": 0,
-   "incentivesPulled": 1,
-   "inventoryUp": 0,
-   "inventoryDown": 0
+   "cuts": 3,
+   "raises": 1,
+   "incentivesAdded": 7,
+   "incentivesPulled": 4,
+   "inventoryUp": 2,
+   "inventoryDown": 2
   }
  ],
  "builders": [
   {
    "builder": "Ryan Homes",
-   "cuts": 20,
-   "cutDollars": 151000,
+   "cuts": 21,
+   "cutDollars": 154000,
    "raises": 15,
    "incentivesAdded": 0,
    "incentivesPulled": 0,
-   "cutDollarsText": "$151,000"
+   "cutDollarsText": "$154,000"
   },
   {
    "builder": "Lennar",
-   "cuts": 9,
-   "cutDollars": 308000,
+   "cuts": 10,
+   "cutDollars": 338000,
    "raises": 4,
-   "incentivesAdded": 14,
+   "incentivesAdded": 15,
    "incentivesPulled": 9,
-   "cutDollarsText": "$308,000"
+   "cutDollarsText": "$338,000"
   },
   {
    "builder": "Smith Douglas Homes",
@@ -1913,12 +1988,12 @@
   },
   {
    "builder": "Goodall Homes",
-   "cuts": 8,
-   "cutDollars": 111893,
-   "raises": 6,
-   "incentivesAdded": 85,
-   "incentivesPulled": 80,
-   "cutDollarsText": "$111,893"
+   "cuts": 9,
+   "cutDollars": 141593,
+   "raises": 7,
+   "incentivesAdded": 91,
+   "incentivesPulled": 83,
+   "cutDollarsText": "$141,593"
   },
   {
    "builder": "LGI Homes",
@@ -1958,12 +2033,29 @@
    "firstPrice": 374990,
    "latestPrice": 299990,
    "changePct": -20,
-   "available": 5,
+   "available": 4,
    "incentive": null,
    "firstPriceText": "$374,990",
    "latestPriceText": "$299,990",
    "changeText": "-20.0%",
    "incentiveText": "—",
+   "firstSeenText": "Jun 15, 2026"
+  },
+  {
+   "name": "Moss Farm",
+   "builder": "Goodall Homes",
+   "city": "White House",
+   "status": "Active",
+   "firstSeen": "2026-06-15",
+   "firstPrice": 444102,
+   "latestPrice": 399937,
+   "changePct": -9.9,
+   "available": 6,
+   "incentive": 66700,
+   "firstPriceText": "$444,102",
+   "latestPriceText": "$399,937",
+   "changeText": "-9.9%",
+   "incentiveText": "$66,700",
    "firstSeenText": "Jun 15, 2026"
   },
   {
@@ -2001,23 +2093,6 @@
    "firstSeenText": "Jun 15, 2026"
   },
   {
-   "name": "Moss Farm",
-   "builder": "Goodall Homes",
-   "city": "White House",
-   "status": "Active",
-   "firstSeen": "2026-06-15",
-   "firstPrice": 444102,
-   "latestPrice": 424914,
-   "changePct": -4.3,
-   "available": 6,
-   "incentive": 52000,
-   "firstPriceText": "$444,102",
-   "latestPriceText": "$424,914",
-   "changeText": "-4.3%",
-   "incentiveText": "$52,000",
-   "firstSeenText": "Jun 15, 2026"
-  },
-  {
    "name": "McCain's Station Townhomes",
    "builder": "Ryan Homes",
    "city": "Gallatin",
@@ -2035,23 +2110,6 @@
    "firstSeenText": "Jun 15, 2026"
   },
   {
-   "name": "Blackwood Farms",
-   "builder": "Lennar",
-   "city": "Springfield",
-   "status": "Now Selling",
-   "firstSeen": "2026-09-25",
-   "firstPrice": 414990,
-   "latestPrice": 399990,
-   "changePct": -3.6,
-   "available": 4,
-   "incentive": 55000,
-   "firstPriceText": "$414,990",
-   "latestPriceText": "$399,990",
-   "changeText": "-3.6%",
-   "incentiveText": "$55,000",
-   "firstSeenText": "Sep 25, 2026"
-  },
-  {
    "name": "Laurelwood Park",
    "builder": "Smith Douglas Homes",
    "city": "Gallatin",
@@ -2060,13 +2118,30 @@
    "firstPrice": 309990,
    "latestPrice": 299990,
    "changePct": -3.2,
-   "available": 5,
+   "available": 4,
    "incentive": null,
    "firstPriceText": "$309,990",
    "latestPriceText": "$299,990",
    "changeText": "-3.2%",
    "incentiveText": "—",
    "firstSeenText": "Jul 21, 2026"
+  },
+  {
+   "name": "Windsong Townhomes",
+   "builder": "Ryan Homes",
+   "city": "Gallatin",
+   "status": "Now Selling",
+   "firstSeen": "2026-06-15",
+   "firstPrice": 269990,
+   "latestPrice": 261990,
+   "changePct": -3,
+   "available": 2,
+   "incentive": null,
+   "firstPriceText": "$269,990",
+   "latestPriceText": "$261,990",
+   "changeText": "-3.0%",
+   "incentiveText": "—",
+   "firstSeenText": "Jun 15, 2026"
   },
   {
    "name": "Bethel Ridge Townhomes",
@@ -2103,23 +2178,6 @@
    "firstSeenText": "Jun 15, 2026"
   },
   {
-   "name": "Windsong Townhomes",
-   "builder": "Ryan Homes",
-   "city": "Gallatin",
-   "status": "Now Selling",
-   "firstSeen": "2026-06-15",
-   "firstPrice": 269990,
-   "latestPrice": 264990,
-   "changePct": -1.9,
-   "available": 2,
-   "incentive": null,
-   "firstPriceText": "$269,990",
-   "latestPriceText": "$264,990",
-   "changeText": "-1.9%",
-   "incentiveText": "—",
-   "firstSeenText": "Jun 15, 2026"
-  },
-  {
    "name": "Cedarside Townhomes at Dry Creek",
    "builder": "Ryan Homes",
    "city": "Goodlettsville",
@@ -2134,23 +2192,6 @@
    "latestPriceText": "$284,990",
    "changeText": "-1.7%",
    "incentiveText": "—",
-   "firstSeenText": "Jun 15, 2026"
-  },
-  {
-   "name": "Avery Trace",
-   "builder": "Lennar",
-   "city": "Gallatin",
-   "status": "Now Selling",
-   "firstSeen": "2026-06-15",
-   "firstPrice": 424990,
-   "latestPrice": 419990,
-   "changePct": -1.2,
-   "available": 1,
-   "incentive": 25995,
-   "firstPriceText": "$424,990",
-   "latestPriceText": "$419,990",
-   "changeText": "-1.2%",
-   "incentiveText": "$25,995",
    "firstSeenText": "Jun 15, 2026"
   },
   {
@@ -2213,7 +2254,7 @@
    "firstPrice": 519990,
    "latestPrice": 519990,
    "changePct": 0,
-   "available": 1,
+   "available": 2,
    "incentive": null,
    "firstPriceText": "$519,990",
    "latestPriceText": "$519,990",
@@ -2247,7 +2288,7 @@
    "firstPrice": 674990,
    "latestPrice": 674990,
    "changePct": 0,
-   "available": 1,
+   "available": 0,
    "incentive": null,
    "firstPriceText": "$674,990",
    "latestPriceText": "$674,990",
@@ -2307,23 +2348,6 @@
    "firstSeenText": "Aug 19, 2026"
   },
   {
-   "name": "Caldwell Place",
-   "builder": "Lennar",
-   "city": "Gallatin",
-   "status": "Coming Soon",
-   "firstSeen": null,
-   "firstPrice": null,
-   "latestPrice": null,
-   "changePct": null,
-   "available": 0,
-   "incentive": null,
-   "firstPriceText": "—",
-   "latestPriceText": "—",
-   "changeText": "—",
-   "incentiveText": "—",
-   "firstSeenText": "—"
-  },
-  {
    "name": "Langford Farms",
    "builder": "Goodall Homes",
    "city": "Gallatin",
@@ -2360,131 +2384,131 @@
  ],
  "recent": [
   {
-   "date": "2026-12-14",
-   "builder": "Lennar",
-   "community": "Avery Trace",
-   "type": "incentive_eased",
-   "summary": "Deepest price cut shrank ($35,995 → $25,995)",
-   "dateText": "Dec 14, 2026"
+   "date": "2026-12-17",
+   "builder": "Goodall Homes",
+   "community": "Moss Farm",
+   "type": "incentive_removed",
+   "summary": "Incentive ended: “Special Price!! — Reduced by $37k + $10k in Closing Costs!*”",
+   "dateText": "Dec 17, 2026"
   },
   {
-   "date": "2026-12-13",
+   "date": "2026-12-17",
+   "builder": "Goodall Homes",
+   "community": "Moss Farm",
+   "type": "incentive_removed",
+   "summary": "Incentive ended: “Ask about 2.99% Rate*!”",
+   "dateText": "Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-17",
+   "builder": "Goodall Homes",
+   "community": "Moss Farm",
+   "type": "incentive_removed",
+   "summary": "Incentive ended: “Special Price!! — Reduced by $52k + $10k in Closing Costs*”",
+   "dateText": "Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-17",
+   "builder": "Goodall Homes",
+   "community": "Moss Farm",
+   "type": "new_incentive",
+   "summary": "New incentive: “Special Price!! — Reduced by $37k + $5k in Closing Costs!*”",
+   "dateText": "Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-17",
+   "builder": "Goodall Homes",
+   "community": "Moss Farm",
+   "type": "new_incentive",
+   "summary": "New incentive: “+ $5K Closing Costs!”",
+   "dateText": "Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-17",
+   "builder": "Goodall Homes",
+   "community": "Moss Farm",
+   "type": "new_incentive",
+   "summary": "New incentive: “Special Price!! — Reduced by $66,700”",
+   "dateText": "Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-17",
+   "builder": "Goodall Homes",
+   "community": "Moss Farm",
+   "type": "new_incentive",
+   "summary": "New incentive: “+ 2-1 Rate Buydown!*”",
+   "dateText": "Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-17",
+   "builder": "Goodall Homes",
+   "community": "Moss Farm",
+   "type": "new_incentive",
+   "summary": "New incentive: “Special Price!! — Reduced by $52k + $5k in Closing Costs*”",
+   "dateText": "Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-17",
+   "builder": "Goodall Homes",
+   "community": "Moss Farm",
+   "type": "incentive_deepened",
+   "summary": "Deepest price cut grew ($52,000 → $66,700)",
+   "dateText": "Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-17",
+   "builder": "Goodall Homes",
+   "community": "Moss Farm",
+   "type": "price_drop",
+   "summary": "Starting price dropped $29,700 ($429,637 → $399,937)",
+   "dateText": "Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-16",
    "builder": "Lennar",
-   "community": "Avery Trace",
+   "community": "Blackwood Farms",
+   "type": "incentive_deepened",
+   "summary": "Deepest price cut grew ($55,000 → $85,000)",
+   "dateText": "Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-16",
+   "builder": "Lennar",
+   "community": "Blackwood Farms",
    "type": "price_ceiling_change",
-   "summary": "Top of range rose ($429,990 → $439,990)",
-   "dateText": "Dec 13, 2026"
+   "summary": "Top of range fell ($484,990 → $434,990)",
+   "dateText": "Dec 16, 2026"
   },
   {
-   "date": "2026-12-12",
+   "date": "2026-12-16",
    "builder": "Lennar",
    "community": "Blackwood Farms",
-   "type": "new_move_in_ready",
-   "summary": "1 new move-in-ready home(s) (3 → 4)",
-   "dateText": "Dec 12, 2026"
+   "type": "price_drop",
+   "summary": "Starting price dropped $30,000 ($399,990 → $369,990)",
+   "dateText": "Dec 16, 2026"
   },
   {
-   "date": "2026-12-12",
-   "builder": "Lennar",
-   "community": "Blackwood Farms",
-   "type": "inventory_up",
-   "summary": "1 more home available (3 → 4)",
-   "dateText": "Dec 12, 2026"
-  },
-  {
-   "date": "2026-12-12",
+   "date": "2026-12-16",
    "builder": "Ryan Homes",
-   "community": "McCain's Station Townhomes",
+   "community": "Windsong Townhomes",
+   "type": "inventory_up",
+   "summary": "1 more home available (1 → 2)",
+   "dateText": "Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-16",
+   "builder": "Ryan Homes",
+   "community": "Bethel Ridge Townhomes",
    "type": "inventory_up",
    "summary": "1 more home available (0 → 1)",
-   "dateText": "Dec 12, 2026"
-  },
-  {
-   "date": "2026-12-12",
-   "builder": "Ryan Homes",
-   "community": "McCain's Station Townhomes",
-   "type": "price_ceiling_change",
-   "summary": "Top of range fell ($306,990 → $302,990)",
-   "dateText": "Dec 12, 2026"
-  },
-  {
-   "date": "2026-12-12",
-   "builder": "Ryan Homes",
-   "community": "McCain's Station Townhomes",
-   "type": "price_drop",
-   "summary": "Starting price dropped $4,000 ($281,990 → $277,990)",
-   "dateText": "Dec 12, 2026"
-  },
-  {
-   "date": "2026-12-12",
-   "builder": "Ryan Homes",
-   "community": "The Retreat at Bridle Creek",
-   "type": "price_drop",
-   "summary": "Starting price dropped $5,000 ($424,990 → $419,990)",
-   "dateText": "Dec 12, 2026"
-  },
-  {
-   "date": "2026-12-12",
-   "builder": "Goodall Homes",
-   "community": "Dorris Farm at Willow Springs",
-   "type": "incentive_removed",
-   "summary": "Incentive ended: “Rate Available on Select Homes!”",
-   "dateText": "Dec 12, 2026"
-  },
-  {
-   "date": "2026-12-12",
-   "builder": "Goodall Homes",
-   "community": "Dorris Farm at Willow Springs",
-   "type": "incentive_removed",
-   "summary": "Incentive ended: “Call for Details!”",
-   "dateText": "Dec 12, 2026"
-  },
-  {
-   "date": "2026-12-12",
-   "builder": "Goodall Homes",
-   "community": "Dorris Farm at Willow Springs",
-   "type": "new_incentive",
-   "summary": "New incentive: “Available on Select Homes!”",
-   "dateText": "Dec 12, 2026"
-  },
-  {
-   "date": "2026-12-12",
-   "builder": "Goodall Homes",
-   "community": "Dorris Farm at Willow Springs",
-   "type": "new_incentive",
-   "summary": "New incentive: “Special Price!! — Reduced by $30,000!!*”",
-   "dateText": "Dec 12, 2026"
-  },
-  {
-   "date": "2026-12-12",
-   "builder": "Goodall Homes",
-   "community": "Dorris Farm at Willow Springs",
-   "type": "price_drop",
-   "summary": "Starting price dropped $11,448 ($435,719 → $424,271)",
-   "dateText": "Dec 12, 2026"
-  },
-  {
-   "date": "2026-12-10",
-   "builder": "Norfleet Builders",
-   "community": "Chapel Farms",
-   "type": "new_community",
-   "summary": "New community listed: Chapel Farms (Springfield)",
-   "dateText": "Dec 10, 2026"
-  },
-  {
-   "date": "2026-12-10",
-   "builder": "Norfleet Builders",
-   "community": "The Tate Reserve",
-   "type": "new_community",
-   "summary": "New community listed: The Tate Reserve (White House)",
-   "dateText": "Dec 10, 2026"
+   "dateText": "Dec 16, 2026"
   }
  ],
  "health": {
-  "nightsCaptured": 158,
-  "calendarDays": 183,
+  "nightsCaptured": 165,
+  "calendarDays": 190,
   "missedLast30": 1,
-  "lastNight": "2026-12-14",
+  "lastNight": "2026-12-21",
   "adapters": [
    {
     "id": "goodall",
@@ -2513,8 +2537,8 @@
    },
    {
     "id": "lennar",
-    "status": "ok",
-    "error": null
+    "status": "broken",
+    "error": "no footprint communities matched across 67 community entities — city field shape likely changed again (expected inline {name} or Apollo __ref)"
    },
    {
     "id": "smithdouglas",
@@ -2527,6 +2551,8 @@
     "error": null
    }
   ],
-  "brokenAdapters": []
+  "brokenAdapters": [
+   "lennar"
+  ]
  }
 }
