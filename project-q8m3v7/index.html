@@ -1,0 +1,31 @@
+---
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Private project page</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
+<style>:root{color-scheme:light dark}html{scroll-padding-top:64px}body{margin:0;background:light-dark(#fbfaf5,#171a14);color:light-dark(#20241a,#eef0e6);font:17px/1.55 Inter,system-ui,sans-serif}
+#gate{max-width:420px;margin:16vh auto;padding:0 20px}#gate h1{font-size:28px;margin:0 0 8px}#gate input,#gate button{font:inherit;width:100%;box-sizing:border-box;padding:12px;margin-top:10px;border-radius:4px;border:1px solid #8a8d74}#gate button{background:#50512f;color:#fff;font-weight:600;border:0;cursor:pointer}</style></head><body>
+<div id="gate"><h1>Private project page</h1><p id="say">Opening…</p><form hidden><label for="code">Access code</label><input id="code" autocomplete="off" autocapitalize="none" spellcheck="false"><button>Open</button></form></div>
+<script>
+{
+const $=s=>document.querySelector(s),say=$('#say'),form=$('#gate form');let key;
+const ask=t=>{say.textContent=t;form.hidden=false};
+const open_=async n=>{const r=await fetch(n+'.bin');if(!r.ok)throw Error('load');const b=new Uint8Array(await r.arrayBuffer());return crypto.subtle.decrypt({name:'AES-GCM',iv:b.slice(0,12)},key,b.slice(12))};
+const setKey=async c=>{const h=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(c.trim()));key=await crypto.subtle.importKey('raw',h,'AES-GCM',false,['decrypt'])};
+async function start(code){
+ let m;try{await setKey(code);m=JSON.parse(new TextDecoder().decode(await open_('index')))}catch(e){ask(e.message==='load'?'The page could not load. Check your connection and try again.':'That code did not work. Check the link you were sent, or paste the code here.');return}
+ document.title=m.title;$('#gate').remove();const d=document.createElement('div');d.innerHTML=m.html;document.body.append(d);
+ const url=async(f,t)=>URL.createObjectURL(new Blob([await open_(f)],{type:t}));
+ for(const a of d.querySelectorAll('nav a'))a.onclick=e=>{e.preventDefault();document.getElementById(a.hash.slice(1)).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+ const dl=d.querySelector('#dl');for(const f of m.files){const r=document.createElement('div');r.className='dl';const s=document.createElement('span'),a=document.createElement('a');s.textContent=f.label;a.textContent='Download';a.href='#';a.onclick=async e=>{if(a.dataset.ok)return;e.preventDefault();a.textContent='Loading…';try{a.href=await url(f.id,f.type);a.download=f.name;a.dataset.ok=1;a.textContent='Download';a.click()}catch{a.textContent='Try again'}};r.append(s,a);dl.append(r)}
+ const g=d.querySelector('dialog');g.querySelector('button').onclick=()=>g.close();
+ for(const b of d.querySelectorAll('.im'))b.onclick=()=>{const i=b.querySelector('img');g.querySelector('img').src=i.src;g.querySelector('img').alt=i.alt;g.showModal()};
+ const fr=d.querySelector('iframe');url(m.pages.view,'text/html').then(u=>fr.src=u);
+ for(const i of d.querySelectorAll('img[data-img]'))url(m.images[i.dataset.img],'image/jpeg').then(u=>i.src=u);
+}
+form.onsubmit=e=>{e.preventDefault();form.hidden=true;say.textContent='Opening…';start($('#code').value)};
+const c=location.hash.slice(1);c?start(c):ask('This page needs the full link you were sent, or its access code.');
+}
+</script></body></html>
