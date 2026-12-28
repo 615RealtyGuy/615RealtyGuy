@@ -1,21 +1,41 @@
 {
- "generated": "2026-12-14T13:09:15.258Z",
- "asOf": "2026-12-14",
- "asOfText": "Dec 14, 2026",
+ "generated": "2026-12-28T13:08:33.680Z",
+ "asOf": "2026-12-28",
+ "asOfText": "Dec 28, 2026",
  "stats": {
-  "communities": 24,
-  "builders": 8,
-  "homes": 49,
-  "readyNow": 25,
-  "withIncentive": 5,
-  "maxIncentiveText": "$55,000"
+  "communities": 21,
+  "builders": 7,
+  "homes": 44,
+  "readyNow": 20,
+  "withIncentive": 3,
+  "maxIncentiveText": "$66,700"
  },
  "comingSoon": [
-  "caldwell-place",
   "kensington-downs-single-family",
   "langford-farms"
  ],
  "announcements": [
+  {
+   "date": "2026-12-17",
+   "kind": "gone",
+   "slug": "avery-trace",
+   "text": "Avery Trace (Lennar, Gallatin) is no longer listed on the builder's website",
+   "dateText": "Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "gone",
+   "slug": "caldwell-place",
+   "text": "Caldwell Place (Lennar, Gallatin) is no longer listed on the builder's website",
+   "dateText": "Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "gone",
+   "slug": "blackwood-farms",
+   "text": "Blackwood Farms (Lennar, Springfield) is no longer listed on the builder's website",
+   "dateText": "Dec 17, 2026"
+  },
   {
    "date": "2026-12-10",
    "kind": "added",
@@ -55,15 +75,15 @@
  "faq": [
   {
    "q": "How many new-construction communities are north of Nashville?",
-   "a": "As of Dec 14, 2026, we track 24 communities from 8 builders in Gallatin, Goodlettsville, Hendersonville, Springfield and White House. That isn't every builder in the area."
+   "a": "As of Dec 28, 2026, we track 21 communities from 7 builders in Gallatin, Goodlettsville, Hendersonville, Springfield and White House. That isn't every builder in the area."
   },
   {
    "q": "What are the cheapest new-construction homes north of Nashville?",
-   "a": "The lowest advertised starting price we track is $199,990 at Highland Park Condos by Ryan Homes in White House, as of Dec 14, 2026."
+   "a": "The lowest advertised starting price we track is $199,990 at Highland Park Condos by Ryan Homes in White House, as of Dec 28, 2026."
   },
   {
    "q": "Where can I find move-in ready new homes north of Nashville?",
-   "a": "Builders list 49 quick move-in homes across the communities we track, 25 of them ready now; White House has the most ready now (19). See the quick move-in page for every home with prices and move-in dates."
+   "a": "Builders list 44 quick move-in homes across the communities we track, 20 of them ready now; White House has the most ready now (19). See the quick move-in page for every home with prices and move-in dates."
   },
   {
    "q": "Are there local home builders north of Nashville?",
@@ -74,8 +94,8 @@
   {
    "name": "Gallatin",
    "slug": "gallatin",
-   "communities": 8,
-   "homes": 14
+   "communities": 6,
+   "homes": 13
   },
   {
    "name": "Goodlettsville",
@@ -92,8 +112,8 @@
   {
    "name": "Springfield",
    "slug": "springfield",
-   "communities": 2,
-   "homes": 5
+   "communities": 1,
+   "homes": 1
   },
   {
    "name": "White House",
@@ -117,7 +137,7 @@
     "the-retreat-at-bridle-creek",
     "cumberland-landing"
    ],
-   "cuts": 20,
+   "cuts": 21,
    "raises": 15,
    "incentivesAdded": 0,
    "incentivesPulled": 0,
@@ -141,15 +161,15 @@
    "faq": [
     {
      "q": "Where is Ryan Homes building north of Nashville?",
-     "a": "As of Dec 14, 2026, we track 8 Ryan Homes communities in Gallatin, Goodlettsville, Hendersonville and White House: McCain's Station Townhomes, Windsong Townhomes, Bethel Ridge Single-Family Homes, Bethel Ridge Townhomes, Cedarside Townhomes at Dry Creek, Crutcher Station, Highland Park Condos and The Retreat at Bridle Creek."
+     "a": "As of Dec 28, 2026, we track 8 Ryan Homes communities in Gallatin, Goodlettsville, Hendersonville and White House: McCain's Station Townhomes, Windsong Townhomes, Bethel Ridge Single-Family Homes, Bethel Ridge Townhomes, Cedarside Townhomes at Dry Creek, Crutcher Station, Highland Park Condos and The Retreat at Bridle Creek."
     },
     {
      "q": "How much are new homes from Ryan Homes north of Nashville?",
-     "a": "The lowest starting price Ryan Homes advertises across the communities we track is $199,990, as of Dec 14, 2026. It lists 9 quick move-in homes, 1 ready now."
+     "a": "The lowest starting price Ryan Homes advertises across the communities we track is $199,990, as of Dec 28, 2026. It lists 9 quick move-in homes, 1 ready now."
     },
     {
      "q": "Has Ryan Homes been cutting prices?",
-     "a": "Since Jun 15, 2026, we've seen Ryan Homes cut a community's advertised starting price 20 times and raise one 15 times, and add or deepen incentives 0 times. These are changes to advertised prices, not sale prices."
+     "a": "Since Jun 15, 2026, we've seen Ryan Homes cut a community's advertised starting price 21 times and raise one 15 times, and add or deepen incentives 0 times. These are changes to advertised prices, not sale prices."
     }
    ]
   },
@@ -162,10 +182,10 @@
     "dorris-farm-at-willow-springs",
     "moss-farm"
    ],
-   "cuts": 8,
-   "raises": 6,
-   "incentivesAdded": 85,
-   "incentivesPulled": 80,
+   "cuts": 9,
+   "raises": 7,
+   "incentivesAdded": 91,
+   "incentivesPulled": 83,
    "listedCount": 4,
    "homes": 18,
    "readyNow": 16,
@@ -173,9 +193,9 @@
     "Gallatin",
     "White House"
    ],
-   "priceFrom": 424271,
-   "priceFromText": "$424,271",
-   "maxIncentiveText": "$52,000",
+   "priceFrom": 399937,
+   "priceFromText": "$399,937",
+   "maxIncentiveText": "$66,700",
    "trackedSince": "2026-08-20",
    "trackedSinceText": "Aug 20, 2026",
    "local": false,
@@ -184,58 +204,15 @@
    "faq": [
     {
      "q": "Where is Goodall Homes building north of Nashville?",
-     "a": "As of Dec 14, 2026, we track 4 Goodall Homes communities in Gallatin and White House: Kensington Downs Single Family, Langford Farms, Dorris Farm at Willow Springs and Moss Farm."
+     "a": "As of Dec 28, 2026, we track 4 Goodall Homes communities in Gallatin and White House: Kensington Downs Single Family, Langford Farms, Dorris Farm at Willow Springs and Moss Farm."
     },
     {
      "q": "How much are new homes from Goodall Homes north of Nashville?",
-     "a": "The lowest starting price Goodall Homes advertises across the communities we track is $424,271, as of Dec 14, 2026. It lists 18 quick move-in homes, 16 ready now."
+     "a": "The lowest starting price Goodall Homes advertises across the communities we track is $399,937, as of Dec 28, 2026. It lists 18 quick move-in homes, 16 ready now."
     },
     {
      "q": "Has Goodall Homes been cutting prices?",
-     "a": "Since Aug 20, 2026, we've seen Goodall Homes cut a community's advertised starting price 8 times and raise one 6 times, and add or deepen incentives 85 times. These are changes to advertised prices, not sale prices."
-    }
-   ]
-  },
-  {
-   "slug": "lennar",
-   "name": "Lennar",
-   "communities": [
-    "avery-trace",
-    "caldwell-place",
-    "blackwood-farms",
-    "parkside-estates"
-   ],
-   "cuts": 9,
-   "raises": 4,
-   "incentivesAdded": 14,
-   "incentivesPulled": 9,
-   "listedCount": 3,
-   "homes": 5,
-   "readyNow": 5,
-   "cities": [
-    "Gallatin",
-    "Springfield"
-   ],
-   "priceFrom": 399990,
-   "priceFromText": "$399,990",
-   "maxIncentiveText": "$55,000",
-   "trackedSince": "2026-06-15",
-   "trackedSinceText": "Jun 15, 2026",
-   "local": false,
-   "hometown": null,
-   "about": null,
-   "faq": [
-    {
-     "q": "Where is Lennar building north of Nashville?",
-     "a": "As of Dec 14, 2026, we track 3 Lennar communities in Gallatin and Springfield: Avery Trace, Caldwell Place and Blackwood Farms."
-    },
-    {
-     "q": "How much are new homes from Lennar north of Nashville?",
-     "a": "The lowest starting price Lennar advertises across the communities we track is $399,990, as of Dec 14, 2026. It lists 5 quick move-in homes, 5 ready now."
-    },
-    {
-     "q": "Has Lennar been cutting prices?",
-     "a": "Since Jun 15, 2026, we've seen Lennar cut a community's advertised starting price 9 times and raise one 4 times, and add or deepen incentives 14 times. These are changes to advertised prices, not sale prices."
+     "a": "Since Aug 20, 2026, we've seen Goodall Homes cut a community's advertised starting price 9 times and raise one 7 times, and add or deepen incentives 91 times. These are changes to advertised prices, not sale prices."
     }
    ]
   },
@@ -273,15 +250,15 @@
     },
     {
      "q": "Where is Norfleet Builders building north of Nashville?",
-     "a": "As of Dec 14, 2026, we track 3 Norfleet Builders communities in Springfield and White House: Chapel Farms, Cambria and The Tate Reserve."
+     "a": "As of Dec 28, 2026, we track 3 Norfleet Builders communities in Springfield and White House: Chapel Farms, Cambria and The Tate Reserve."
     },
     {
      "q": "How much are new homes from Norfleet Builders north of Nashville?",
-     "a": "The lowest starting price Norfleet Builders advertises across the communities we track is $519,990, as of Dec 14, 2026. It lists 4 quick move-in homes, 1 ready now."
+     "a": "The lowest starting price Norfleet Builders advertises across the communities we track is $519,990, as of Dec 28, 2026. It lists 4 quick move-in homes, 1 ready now."
     },
     {
      "q": "Has Norfleet Builders been cutting prices?",
-     "a": "We started tracking Norfleet Builders on Dec 10, 2026, so there isn't enough history yet to say. Every change to its advertised prices and incentives will show on this page."
+     "a": "Since Dec 10, 2026, we've seen Norfleet Builders cut a community's advertised starting price 0 times and raise one 0 times, and add or deepen incentives 0 times. These are changes to advertised prices, not sale prices."
     }
    ]
   },
@@ -314,11 +291,11 @@
    "faq": [
     {
      "q": "Where is LGI Homes building north of Nashville?",
-     "a": "As of Dec 14, 2026, we track 2 LGI Homes communities in Hendersonville and White House: Hickory Knoll and Springbrook Reserve."
+     "a": "As of Dec 28, 2026, we track 2 LGI Homes communities in Hendersonville and White House: Hickory Knoll and Springbrook Reserve."
     },
     {
      "q": "How much are new homes from LGI Homes north of Nashville?",
-     "a": "The lowest starting price LGI Homes advertises across the communities we track is $459,900, as of Dec 14, 2026."
+     "a": "The lowest starting price LGI Homes advertises across the communities we track is $459,900, as of Dec 28, 2026."
     },
     {
      "q": "Has LGI Homes been cutting prices?",
@@ -354,11 +331,11 @@
    "faq": [
     {
      "q": "Where is Smith Douglas Homes building north of Nashville?",
-     "a": "As of Dec 14, 2026, we track 2 Smith Douglas Homes communities in Gallatin: Laurelwood Park and Winston Place."
+     "a": "As of Dec 28, 2026, we track 2 Smith Douglas Homes communities in Gallatin: Laurelwood Park and Winston Place."
     },
     {
      "q": "How much are new homes from Smith Douglas Homes north of Nashville?",
-     "a": "The lowest starting price Smith Douglas Homes advertises across the communities we track is $299,990, as of Dec 14, 2026. It lists 10 quick move-in homes."
+     "a": "The lowest starting price Smith Douglas Homes advertises across the communities we track is $299,990, as of Dec 28, 2026. It lists 10 quick move-in homes."
     },
     {
      "q": "Has Smith Douglas Homes been cutting prices?",
@@ -393,11 +370,11 @@
    "faq": [
     {
      "q": "Where is D.R. Horton (Freedom Homes) building north of Nashville?",
-     "a": "As of Dec 14, 2026, we track 1 D.R. Horton (Freedom Homes) community in White House: Legacy Farms."
+     "a": "As of Dec 28, 2026, we track 1 D.R. Horton (Freedom Homes) community in White House: Legacy Farms."
     },
     {
      "q": "How much are new homes from D.R. Horton (Freedom Homes) north of Nashville?",
-     "a": "The lowest starting price D.R. Horton (Freedom Homes) advertises across the communities we track is $340,990, as of Dec 14, 2026."
+     "a": "The lowest starting price D.R. Horton (Freedom Homes) advertises across the communities we track is $340,990, as of Dec 28, 2026."
     },
     {
      "q": "Has D.R. Horton (Freedom Homes) been cutting prices?",
@@ -432,311 +409,56 @@
    "faq": [
     {
      "q": "Where is Davidson Homes building north of Nashville?",
-     "a": "As of Dec 14, 2026, we track 1 Davidson Homes community in White House: Calista Farms."
+     "a": "As of Dec 28, 2026, we track 1 Davidson Homes community in White House: Calista Farms."
     },
     {
      "q": "How much are new homes from Davidson Homes north of Nashville?",
-     "a": "The lowest starting price Davidson Homes advertises across the communities we track is $336,900, as of Dec 14, 2026. It lists 3 quick move-in homes, 2 ready now."
+     "a": "The lowest starting price Davidson Homes advertises across the communities we track is $336,900, as of Dec 28, 2026. It lists 3 quick move-in homes, 2 ready now."
     },
     {
      "q": "Has Davidson Homes been cutting prices?",
      "a": "Since Aug 20, 2026, we've seen Davidson Homes cut a community's advertised starting price 0 times and raise one 0 times, and add or deepen incentives 10 times. These are changes to advertised prices, not sale prices."
     }
    ]
+  },
+  {
+   "slug": "lennar",
+   "name": "Lennar",
+   "communities": [
+    "avery-trace",
+    "caldwell-place",
+    "parkside-estates",
+    "blackwood-farms"
+   ],
+   "cuts": 10,
+   "raises": 4,
+   "incentivesAdded": 15,
+   "incentivesPulled": 9,
+   "listedCount": 0,
+   "homes": 0,
+   "readyNow": 0,
+   "cities": [],
+   "priceFrom": null,
+   "priceFromText": null,
+   "maxIncentiveText": null,
+   "trackedSince": "2026-06-15",
+   "trackedSinceText": "Jun 15, 2026",
+   "local": false,
+   "hometown": null,
+   "about": null,
+   "faq": [
+    {
+     "q": "Where is Lennar building north of Nashville?",
+     "a": "As of Dec 28, 2026, we track 0 Lennar communities: ."
+    },
+    {
+     "q": "Has Lennar been cutting prices?",
+     "a": "Since Jun 15, 2026, we've seen Lennar cut a community's advertised starting price 10 times and raise one 4 times, and add or deepen incentives 15 times. These are changes to advertised prices, not sale prices."
+    }
+   ]
   }
  ],
  "communities": [
-  {
-   "id": "lennar-avery-trace",
-   "slug": "avery-trace",
-   "name": "Avery Trace",
-   "builder": "Lennar",
-   "builderSlug": "lennar",
-   "local": false,
-   "city": "Gallatin",
-   "county": "Sumner",
-   "status": "Now Selling",
-   "comingSoon": false,
-   "firstEver": "2026-06-15",
-   "firstEverText": "Jun 15, 2026",
-   "isNew": false,
-   "listed": true,
-   "lastSeen": "2026-12-14",
-   "lastSeenText": "Dec 14, 2026",
-   "trackedSince": "2026-06-15",
-   "trackedSinceText": "Jun 15, 2026",
-   "sourceUrl": "https://www.lennar.com/new-homes/tennessee/nashville/gallatin/avery-trace",
-   "priceFrom": 419990,
-   "priceFromText": "$419,990",
-   "priceTo": 439990,
-   "priceToText": "$439,990",
-   "firstPrice": 424990,
-   "firstPriceText": "$424,990",
-   "firstPriceDate": "2026-06-15",
-   "firstPriceDateText": "Jun 15, 2026",
-   "lastPriceText": "$419,990",
-   "changePct": -1.2,
-   "sqftMin": 1673,
-   "sqftMax": 2769,
-   "sqftText": "1,673–2,769",
-   "hoa": null,
-   "hoaText": null,
-   "available": 1,
-   "readyNow": 1,
-   "incentive": 25995,
-   "incentiveText": "$25,995",
-   "salesOffice": {
-    "address": "212 Dante Drive",
-    "city": "Gallatin",
-    "phone": null
-   },
-   "priceHistory": [
-    [
-     "2026-06-15",
-     424990
-    ],
-    [
-     "2026-06-23",
-     399990
-    ],
-    [
-     "2026-07-21",
-     439000
-    ],
-    [
-     "2026-08-22",
-     439990
-    ],
-    [
-     "2026-09-11",
-     419990
-    ],
-    [
-     "2026-10-08",
-     329990
-    ],
-    [
-     "2026-10-13",
-     319990
-    ],
-    [
-     "2026-10-20",
-     299990
-    ],
-    [
-     "2026-10-27",
-     419990
-    ],
-    [
-     "2026-12-14",
-     419990
-    ]
-   ],
-   "priceChangeCount": 8,
-   "homes": [
-    {
-     "address": "253 Dante Drive",
-     "plan": "Mayflower",
-     "price": 439990,
-     "priceText": "$439,990",
-     "sqft": 2488,
-     "sqftText": "2,488",
-     "beds": 4,
-     "baths": 3,
-     "ppsf": 177,
-     "ready": true,
-     "moveIn": null,
-     "moveInText": "Ready now",
-     "reduction": 25995,
-     "reductionText": "$25,995",
-     "firstSeen": "2026-08-28",
-     "firstSeenText": "Aug 28, 2026",
-     "sinceTrackingStart": false,
-     "daysTracked": 108,
-     "priceChanges": 7,
-     "firstPrice": 494990,
-     "firstPriceText": "$494,990",
-     "cutTotal": 65000,
-     "cutTotalText": "$65,000",
-     "builderUrl": "https://www.lennar.com/new-homes/tennessee/nashville/gallatin/avery-trace",
-     "builderUrlExact": false,
-     "lastChangeText": "Raised $10,000 on Dec 13, 2026"
-    }
-   ],
-   "plans": [
-    {
-     "builderUrl": "https://www.lennar.com/new-homes/tennessee/nashville/gallatin/avery-trace",
-     "builderUrlExact": false,
-     "name": "Mayflower",
-     "price": 449990,
-     "priceText": "$449,990",
-     "sqft": 2488,
-     "sqftText": "2,488",
-     "beds": 4,
-     "baths": 3,
-     "stories": null
-    }
-   ],
-   "events": [
-    {
-     "date": "2026-12-14",
-     "dateText": "Dec 14, 2026",
-     "summary": "Deepest price cut shrank ($35,995 → $25,995)",
-     "type": "incentive_eased"
-    },
-    {
-     "date": "2026-12-13",
-     "dateText": "Dec 13, 2026",
-     "summary": "Top of range rose ($429,990 → $439,990)",
-     "type": "price_ceiling_change"
-    },
-    {
-     "date": "2026-12-06",
-     "dateText": "Dec 6, 2026",
-     "summary": "1 fewer home available (2 → 1)",
-     "type": "inventory_down"
-    },
-    {
-     "date": "2026-12-06",
-     "dateText": "Dec 6, 2026",
-     "summary": "Top of range fell ($439,990 → $429,990)",
-     "type": "price_ceiling_change"
-    },
-    {
-     "date": "2026-11-10",
-     "dateText": "Nov 10, 2026",
-     "summary": "Deepest price cut shrank ($49,000 → $35,995)",
-     "type": "incentive_eased"
-    },
-    {
-     "date": "2026-11-10",
-     "dateText": "Nov 10, 2026",
-     "summary": "1 fewer home available (4 → 3)",
-     "type": "inventory_down"
-    },
-    {
-     "date": "2026-11-04",
-     "dateText": "Nov 4, 2026",
-     "summary": "1 fewer home available (5 → 4)",
-     "type": "inventory_down"
-    },
-    {
-     "date": "2026-11-04",
-     "dateText": "Nov 4, 2026",
-     "summary": "Top of range fell ($459,990 → $449,990)",
-     "type": "price_ceiling_change"
-    },
-    {
-     "date": "2026-10-31",
-     "dateText": "Oct 31, 2026",
-     "summary": "1 new move-in-ready home(s) (4 → 5)",
-     "type": "new_move_in_ready"
-    },
-    {
-     "date": "2026-10-31",
-     "dateText": "Oct 31, 2026",
-     "summary": "1 more home available (4 → 5)",
-     "type": "inventory_up"
-    }
-   ],
-   "changeText": "-1.2%",
-   "faq": [
-    {
-     "q": "How much do homes cost in Avery Trace?",
-     "a": "As of Dec 14, 2026, Lennar advertises homes in Avery Trace from $419,990 to $439,990. The starting price has changed 8 times since Jun 15, 2026, when it was $424,990 (-1.2%)."
-    },
-    {
-     "q": "Are there move-in ready homes in Avery Trace?",
-     "a": "Lennar lists 1 quick move-in home in Avery Trace, 1 of them ready now. The lowest-priced is 253 Dante Drive at $439,990."
-    },
-    {
-     "q": "Does Lennar offer incentives at Avery Trace?",
-     "a": "Yes. As of Dec 14, 2026, the largest price reduction Lennar advertises on a home in Avery Trace is $25,995. Incentives change often and may depend on using the builder's preferred lender, so confirm the terms in writing."
-    },
-    {
-     "q": "Where is Avery Trace?",
-     "a": "Avery Trace is in Gallatin, Tennessee, in Sumner County. The sales office is at 212 Dante Drive, Gallatin."
-    },
-    {
-     "q": "Can I use my own real estate agent at Avery Trace?",
-     "a": "Usually yes, but many builders require your agent to come with you, or be registered, on your first visit. The on-site sales team represents the builder. I'm John Crowder, a Realtor with SixOneFive Real Estate Advisors, and I represent buyers in new construction north of Nashville.",
-     "link": "/blog/do-i-need-agent-buying-new-construction-middle-tennessee/"
-    }
-   ]
-  },
-  {
-   "id": "lennar-caldwell-place",
-   "slug": "caldwell-place",
-   "name": "Caldwell Place",
-   "builder": "Lennar",
-   "builderSlug": "lennar",
-   "local": false,
-   "city": "Gallatin",
-   "county": "Sumner",
-   "status": "Coming Soon",
-   "comingSoon": true,
-   "firstEver": "2026-06-15",
-   "firstEverText": "Jun 15, 2026",
-   "isNew": false,
-   "listed": true,
-   "lastSeen": "2026-12-14",
-   "lastSeenText": "Dec 14, 2026",
-   "trackedSince": "2026-06-15",
-   "trackedSinceText": "Jun 15, 2026",
-   "sourceUrl": "https://www.lennar.com/new-homes/tennessee/nashville/gallatin/caldwell-place",
-   "priceFrom": null,
-   "priceFromText": null,
-   "priceTo": null,
-   "priceToText": null,
-   "firstPrice": null,
-   "firstPriceText": null,
-   "firstPriceDate": null,
-   "firstPriceDateText": null,
-   "lastPriceText": null,
-   "changePct": null,
-   "sqftMin": 1691,
-   "sqftMax": 1775,
-   "sqftText": "1,691–1,775",
-   "hoa": null,
-   "hoaText": null,
-   "available": 0,
-   "readyNow": 0,
-   "incentive": null,
-   "incentiveText": null,
-   "salesOffice": {
-    "address": "109 Miss B Blvd",
-    "city": "Gallatin",
-    "phone": null
-   },
-   "priceHistory": [],
-   "priceChangeCount": 0,
-   "homes": [],
-   "plans": [],
-   "events": [
-    {
-     "date": "2026-08-22",
-     "dateText": "Aug 22, 2026",
-     "summary": "New community listed: Caldwell Place (Gallatin)",
-     "type": "new_community"
-    }
-   ],
-   "changeText": null,
-   "faq": [
-    {
-     "q": "How much will homes cost in Caldwell Place?",
-     "a": "Lennar lists Caldwell Place in Gallatin as coming soon and hadn't posted prices as of Dec 14, 2026. Sign up on this page to get pricing the day it's released."
-    },
-    {
-     "q": "Where is Caldwell Place?",
-     "a": "Caldwell Place is in Gallatin, Tennessee, in Sumner County. The sales office is at 109 Miss B Blvd, Gallatin."
-    },
-    {
-     "q": "Can I use my own real estate agent at Caldwell Place?",
-     "a": "Usually yes, but many builders require your agent to come with you, or be registered, on your first visit. The on-site sales team represents the builder. I'm John Crowder, a Realtor with SixOneFive Real Estate Advisors, and I represent buyers in new construction north of Nashville.",
-     "link": "/blog/do-i-need-agent-buying-new-construction-middle-tennessee/"
-    }
-   ]
-  },
   {
    "id": "kensington-downs-single-family",
    "slug": "kensington-downs-single-family",
@@ -752,8 +474,8 @@
    "firstEverText": "Aug 19, 2026",
    "isNew": false,
    "listed": true,
-   "lastSeen": "2026-12-14",
-   "lastSeenText": "Dec 14, 2026",
+   "lastSeen": "2026-12-28",
+   "lastSeenText": "Dec 28, 2026",
    "trackedSince": "2026-08-20",
    "trackedSinceText": "Aug 20, 2026",
    "sourceUrl": "https://www.goodallhomes.com/communities/nashville-area/gallatin-tn/kensington-downs-single-family-by-goodall-homes",
@@ -790,7 +512,7 @@
    "faq": [
     {
      "q": "How much will homes cost in Kensington Downs Single Family?",
-     "a": "Goodall Homes lists Kensington Downs Single Family in Gallatin as coming soon and hadn't posted prices as of Dec 14, 2026. Sign up on this page to get pricing the day it's released."
+     "a": "Goodall Homes lists Kensington Downs Single Family in Gallatin as coming soon and hadn't posted prices as of Dec 28, 2026. Sign up on this page to get pricing the day it's released."
     },
     {
      "q": "Where is Kensington Downs Single Family?",
@@ -818,8 +540,8 @@
    "firstEverText": "Aug 19, 2026",
    "isNew": false,
    "listed": true,
-   "lastSeen": "2026-12-14",
-   "lastSeenText": "Dec 14, 2026",
+   "lastSeen": "2026-12-28",
+   "lastSeenText": "Dec 28, 2026",
    "trackedSince": "2026-08-20",
    "trackedSinceText": "Aug 20, 2026",
    "sourceUrl": "https://www.goodallhomes.com/communities/nashville-area/gallatin-tn/langford-farms-by-goodall-homes",
@@ -856,7 +578,7 @@
    "faq": [
     {
      "q": "How much will homes cost in Langford Farms?",
-     "a": "Goodall Homes lists Langford Farms in Gallatin as coming soon and hadn't posted prices as of Dec 14, 2026. Sign up on this page to get pricing the day it's released."
+     "a": "Goodall Homes lists Langford Farms in Gallatin as coming soon and hadn't posted prices as of Dec 28, 2026. Sign up on this page to get pricing the day it's released."
     },
     {
      "q": "Where is Langford Farms?",
@@ -884,8 +606,8 @@
    "firstEverText": "Jun 15, 2026",
    "isNew": false,
    "listed": true,
-   "lastSeen": "2026-12-14",
-   "lastSeenText": "Dec 14, 2026",
+   "lastSeen": "2026-12-28",
+   "lastSeenText": "Dec 28, 2026",
    "trackedSince": "2026-06-15",
    "trackedSinceText": "Jun 15, 2026",
    "sourceUrl": "https://www.smithdouglas.com/communities/nashville-tn/gallatin/laurelwood-park",
@@ -923,7 +645,7 @@
      299990
     ],
     [
-     "2026-12-14",
+     "2026-12-28",
      299990
     ]
    ],
@@ -947,7 +669,7 @@
      "firstSeen": "2026-10-17",
      "firstSeenText": "Oct 17, 2026",
      "sinceTrackingStart": false,
-     "daysTracked": 58,
+     "daysTracked": 72,
      "priceChanges": 0,
      "firstPrice": 299990,
      "firstPriceText": "$299,990",
@@ -975,7 +697,7 @@
      "firstSeen": "2026-07-29",
      "firstSeenText": "Jul 29, 2026",
      "sinceTrackingStart": false,
-     "daysTracked": 138,
+     "daysTracked": 152,
      "priceChanges": 1,
      "firstPrice": 344265,
      "firstPriceText": "$344,265",
@@ -1003,7 +725,7 @@
      "firstSeen": "2026-07-21",
      "firstSeenText": "Jul 21, 2026",
      "sinceTrackingStart": false,
-     "daysTracked": 146,
+     "daysTracked": 160,
      "priceChanges": 4,
      "firstPrice": 359990,
      "firstPriceText": "$359,990",
@@ -1031,7 +753,7 @@
      "firstSeen": "2026-09-22",
      "firstSeenText": "Sep 22, 2026",
      "sinceTrackingStart": false,
-     "daysTracked": 83,
+     "daysTracked": 97,
      "priceChanges": 2,
      "firstPrice": 359990,
      "firstPriceText": "$359,990",
@@ -1059,7 +781,7 @@
      "firstSeen": "2026-10-17",
      "firstSeenText": "Oct 17, 2026",
      "sinceTrackingStart": false,
-     "daysTracked": 58,
+     "daysTracked": 72,
      "priceChanges": 0,
      "firstPrice": null,
      "firstPriceText": null,
@@ -1174,7 +896,7 @@
    "faq": [
     {
      "q": "How much do homes cost in Laurelwood Park?",
-     "a": "As of Dec 14, 2026, Smith Douglas Homes advertises homes in Laurelwood Park from $299,990 to $359,990. The starting price has changed once since Jul 21, 2026, when it was $309,990 (-3.2%)."
+     "a": "As of Dec 28, 2026, Smith Douglas Homes advertises homes in Laurelwood Park from $299,990 to $359,990. The starting price has changed once since Jul 21, 2026, when it was $309,990 (-3.2%)."
     },
     {
      "q": "Are there move-in ready homes in Laurelwood Park?",
@@ -1182,7 +904,7 @@
     },
     {
      "q": "Does Smith Douglas Homes offer incentives at Laurelwood Park?",
-     "a": "As of Dec 14, 2026, Smith Douglas Homes isn't advertising a dollar price reduction on homes in Laurelwood Park. Builders can still negotiate or offer closing-cost help, so it's worth asking."
+     "a": "As of Dec 28, 2026, Smith Douglas Homes isn't advertising a dollar price reduction on homes in Laurelwood Park. Builders can still negotiate or offer closing-cost help, so it's worth asking."
     },
     {
      "q": "Where is Laurelwood Park?",
@@ -1210,8 +932,8 @@
    "firstEverText": "Jun 15, 2026",
    "isNew": false,
    "listed": true,
-   "lastSeen": "2026-12-14",
-   "lastSeenText": "Dec 14, 2026",
+   "lastSeen": "2026-12-28",
+   "lastSeenText": "Dec 28, 2026",
    "trackedSince": "2026-06-15",
    "trackedSinceText": "Jun 15, 2026",
    "sourceUrl": "https://www.ryanhomes.com/mccainsstation",
@@ -1261,7 +983,7 @@
      277990
     ],
     [
-     "2026-12-14",
+     "2026-12-28",
      277990
     ]
    ],
@@ -1285,7 +1007,7 @@
      "firstSeen": "2026-12-12",
      "firstSeenText": "Dec 12, 2026",
      "sinceTrackingStart": false,
-     "daysTracked": 2,
+     "daysTracked": 16,
      "priceChanges": 0,
      "firstPrice": 287000,
      "firstPriceText": "$287,000",
@@ -1382,7 +1104,7 @@
    "faq": [
     {
      "q": "How much do homes cost in McCain's Station Townhomes?",
-     "a": "As of Dec 14, 2026, Ryan Homes advertises homes in McCain's Station Townhomes from $277,990 to $302,990. The starting price has changed 4 times since Jun 15, 2026, when it was $289,990 (-4.1%)."
+     "a": "As of Dec 28, 2026, Ryan Homes advertises homes in McCain's Station Townhomes from $277,990 to $302,990. The starting price has changed 4 times since Jun 15, 2026, when it was $289,990 (-4.1%)."
     },
     {
      "q": "Are there move-in ready homes in McCain's Station Townhomes?",
@@ -1390,7 +1112,7 @@
     },
     {
      "q": "Does Ryan Homes offer incentives at McCain's Station Townhomes?",
-     "a": "As of Dec 14, 2026, Ryan Homes isn't advertising a dollar price reduction on homes in McCain's Station Townhomes. Builders can still negotiate or offer closing-cost help, so it's worth asking."
+     "a": "As of Dec 28, 2026, Ryan Homes isn't advertising a dollar price reduction on homes in McCain's Station Townhomes. Builders can still negotiate or offer closing-cost help, so it's worth asking."
     },
     {
      "q": "Where is McCain's Station Townhomes?",
@@ -1418,24 +1140,24 @@
    "firstEverText": "Jun 15, 2026",
    "isNew": false,
    "listed": true,
-   "lastSeen": "2026-12-14",
-   "lastSeenText": "Dec 14, 2026",
+   "lastSeen": "2026-12-28",
+   "lastSeenText": "Dec 28, 2026",
    "trackedSince": "2026-06-15",
    "trackedSinceText": "Jun 15, 2026",
    "sourceUrl": "https://www.ryanhomes.com/windsong",
-   "priceFrom": 264990,
-   "priceFromText": "$264,990",
-   "priceTo": 299990,
-   "priceToText": "$299,990",
+   "priceFrom": 261990,
+   "priceFromText": "$261,990",
+   "priceTo": 294990,
+   "priceToText": "$294,990",
    "firstPrice": 269990,
    "firstPriceText": "$269,990",
    "firstPriceDate": "2026-06-15",
    "firstPriceDateText": "Jun 15, 2026",
-   "lastPriceText": "$264,990",
-   "changePct": -1.9,
+   "lastPriceText": "$261,990",
+   "changePct": -3,
    "sqftMin": 1503,
-   "sqftMax": 1775,
-   "sqftText": "1,503–1,775",
+   "sqftMax": 1831,
+   "sqftText": "1,503–1,831",
    "hoa": null,
    "hoaText": null,
    "available": 2,
@@ -1469,22 +1191,26 @@
      264990
     ],
     [
-     "2026-12-14",
-     264990
+     "2026-12-15",
+     261990
+    ],
+    [
+     "2026-12-28",
+     261990
     ]
    ],
-   "priceChangeCount": 4,
+   "priceChangeCount": 5,
    "homes": [
     {
      "address": "Roxbury plan (address not posted)",
      "plan": "Roxbury",
-     "price": 268000,
-     "priceText": "$268,000",
+     "price": 277000,
+     "priceText": "$277,000",
      "sqft": 1503,
      "sqftText": "1,503",
      "beds": 3,
      "baths": 2,
-     "ppsf": 178,
+     "ppsf": 184,
      "ready": false,
      "moveIn": "2027-04",
      "moveInText": "Apr 2027",
@@ -1493,26 +1219,26 @@
      "firstSeen": "2026-09-25",
      "firstSeenText": "Sep 25, 2026",
      "sinceTrackingStart": false,
-     "daysTracked": 80,
-     "priceChanges": 1,
+     "daysTracked": 94,
+     "priceChanges": 2,
      "firstPrice": 298000,
      "firstPriceText": "$298,000",
      "cutTotal": 30000,
      "cutTotalText": "$30,000",
      "builderUrl": "https://www.ryanhomes.com/new-homes/communities/10222120151921/specs/31405/tennessee/gallatin/windsong",
      "builderUrlExact": true,
-     "lastChangeText": "Cut $30,000 on Dec 4, 2026"
+     "lastChangeText": "Raised $9,000 on Dec 15, 2026"
     },
     {
      "address": "Rosecliff plan (address not posted)",
      "plan": "Rosecliff",
-     "price": 321000,
-     "priceText": "$321,000",
-     "sqft": 1775,
-     "sqftText": "1,775",
+     "price": 334000,
+     "priceText": "$334,000",
+     "sqft": 1831,
+     "sqftText": "1,831",
      "beds": 3,
      "baths": 2,
-     "ppsf": 181,
+     "ppsf": 182,
      "ready": false,
      "moveIn": "2027-03",
      "moveInText": "Mar 2027",
@@ -1521,15 +1247,15 @@
      "firstSeen": "2026-11-21",
      "firstSeenText": "Nov 21, 2026",
      "sinceTrackingStart": false,
-     "daysTracked": 23,
-     "priceChanges": 0,
+     "daysTracked": 37,
+     "priceChanges": 1,
      "firstPrice": 321000,
      "firstPriceText": "$321,000",
      "cutTotal": null,
      "cutTotalText": null,
      "builderUrl": "https://www.ryanhomes.com/new-homes/communities/10222120151921/specs/32211/tennessee/gallatin/windsong",
      "builderUrlExact": true,
-     "lastChangeText": null
+     "lastChangeText": "Raised $13,000 on Dec 16, 2026"
     }
    ],
    "plans": [
@@ -1537,8 +1263,8 @@
      "builderUrl": "https://www.ryanhomes.com/new-homes/communities/10222120151921/products/60366/tennessee/gallatin/windsong/roxbury",
      "builderUrlExact": true,
      "name": "Roxbury",
-     "price": 264990,
-     "priceText": "$264,990",
+     "price": 261990,
+     "priceText": "$261,990",
      "sqft": 1503,
      "sqftText": "1,503",
      "beds": 3,
@@ -1549,8 +1275,8 @@
      "builderUrl": "https://www.ryanhomes.com/new-homes/communities/10222120151921/products/60465/tennessee/gallatin/windsong/rosecliff",
      "builderUrlExact": true,
      "name": "Rosecliff",
-     "price": 299990,
-     "priceText": "$299,990",
+     "price": 294990,
+     "priceText": "$294,990",
      "sqft": 1775,
      "sqftText": "1,775",
      "beds": 3,
@@ -1559,6 +1285,30 @@
     }
    ],
    "events": [
+    {
+     "date": "2026-12-16",
+     "dateText": "Dec 16, 2026",
+     "summary": "1 more home available (1 → 2)",
+     "type": "inventory_up"
+    },
+    {
+     "date": "2026-12-15",
+     "dateText": "Dec 15, 2026",
+     "summary": "1 fewer home available (2 → 1)",
+     "type": "inventory_down"
+    },
+    {
+     "date": "2026-12-15",
+     "dateText": "Dec 15, 2026",
+     "summary": "Top of range fell ($299,990 → $294,990)",
+     "type": "price_ceiling_change"
+    },
+    {
+     "date": "2026-12-15",
+     "dateText": "Dec 15, 2026",
+     "summary": "Starting price dropped $3,000 ($264,990 → $261,990)",
+     "type": "price_drop"
+    },
     {
      "date": "2026-10-20",
      "dateText": "Oct 20, 2026",
@@ -1594,27 +1344,21 @@
      "dateText": "Sep 5, 2026",
      "summary": "Starting price dropped $5,000 ($274,990 → $269,990)",
      "type": "price_drop"
-    },
-    {
-     "date": "2026-08-07",
-     "dateText": "Aug 7, 2026",
-     "summary": "Starting price rose $5,000 ($269,990 → $274,990)",
-     "type": "price_increase"
     }
    ],
-   "changeText": "-1.9%",
+   "changeText": "-3.0%",
    "faq": [
     {
      "q": "How much do homes cost in Windsong Townhomes?",
-     "a": "As of Dec 14, 2026, Ryan Homes advertises homes in Windsong Townhomes from $264,990 to $299,990. The starting price has changed 4 times since Jun 15, 2026, when it was $269,990 (-1.9%)."
+     "a": "As of Dec 28, 2026, Ryan Homes advertises homes in Windsong Townhomes from $261,990 to $294,990. The starting price has changed 5 times since Jun 15, 2026, when it was $269,990 (-3.0%)."
     },
     {
      "q": "Are there move-in ready homes in Windsong Townhomes?",
-     "a": "Ryan Homes lists 2 quick move-in homes in Windsong Townhomes. The lowest-priced is Roxbury plan (address not posted) at $268,000."
+     "a": "Ryan Homes lists 2 quick move-in homes in Windsong Townhomes. The lowest-priced is Roxbury plan (address not posted) at $277,000."
     },
     {
      "q": "Does Ryan Homes offer incentives at Windsong Townhomes?",
-     "a": "As of Dec 14, 2026, Ryan Homes isn't advertising a dollar price reduction on homes in Windsong Townhomes. Builders can still negotiate or offer closing-cost help, so it's worth asking."
+     "a": "As of Dec 28, 2026, Ryan Homes isn't advertising a dollar price reduction on homes in Windsong Townhomes. Builders can still negotiate or offer closing-cost help, so it's worth asking."
     },
     {
      "q": "Where is Windsong Townhomes?",
@@ -1642,8 +1386,8 @@
    "firstEverText": "Jun 15, 2026",
    "isNew": false,
    "listed": true,
-   "lastSeen": "2026-12-14",
-   "lastSeenText": "Dec 14, 2026",
+   "lastSeen": "2026-12-28",
+   "lastSeenText": "Dec 28, 2026",
    "trackedSince": "2026-06-15",
    "trackedSinceText": "Jun 15, 2026",
    "sourceUrl": "https://www.smithdouglas.com/communities/nashville-tn/gallatin/winston-place",
@@ -1713,7 +1457,7 @@
      299990
     ],
     [
-     "2026-12-14",
+     "2026-12-28",
      299990
     ]
    ],
@@ -1737,7 +1481,7 @@
      "firstSeen": "2026-10-17",
      "firstSeenText": "Oct 17, 2026",
      "sinceTrackingStart": false,
-     "daysTracked": 58,
+     "daysTracked": 72,
      "priceChanges": 0,
      "firstPrice": 299990,
      "firstPriceText": "$299,990",
@@ -1765,7 +1509,7 @@
      "firstSeen": "2026-07-29",
      "firstSeenText": "Jul 29, 2026",
      "sinceTrackingStart": false,
-     "daysTracked": 138,
+     "daysTracked": 152,
      "priceChanges": 1,
      "firstPrice": 344265,
      "firstPriceText": "$344,265",
@@ -1793,7 +1537,7 @@
      "firstSeen": "2026-07-01",
      "firstSeenText": "Jul 1, 2026",
      "sinceTrackingStart": false,
-     "daysTracked": 166,
+     "daysTracked": 180,
      "priceChanges": 4,
      "firstPrice": 359990,
      "firstPriceText": "$359,990",
@@ -1821,7 +1565,7 @@
      "firstSeen": "2026-09-22",
      "firstSeenText": "Sep 22, 2026",
      "sinceTrackingStart": false,
-     "daysTracked": 83,
+     "daysTracked": 97,
      "priceChanges": 2,
      "firstPrice": 359990,
      "firstPriceText": "$359,990",
@@ -1849,7 +1593,7 @@
      "firstSeen": "2026-10-17",
      "firstSeenText": "Oct 17, 2026",
      "sinceTrackingStart": false,
-     "daysTracked": 58,
+     "daysTracked": 72,
      "priceChanges": 0,
      "firstPrice": null,
      "firstPriceText": null,
@@ -1927,7 +1671,7 @@
    "faq": [
     {
      "q": "How much do homes cost in Winston Place?",
-     "a": "As of Dec 14, 2026, Smith Douglas Homes advertises homes in Winston Place from $299,990 to $359,990. The starting price has changed 9 times since Jun 15, 2026, when it was $374,990 (-20.0%)."
+     "a": "As of Dec 28, 2026, Smith Douglas Homes advertises homes in Winston Place from $299,990 to $359,990. The starting price has changed 9 times since Jun 15, 2026, when it was $374,990 (-20.0%)."
     },
     {
      "q": "Are there move-in ready homes in Winston Place?",
@@ -1935,7 +1679,7 @@
     },
     {
      "q": "Does Smith Douglas Homes offer incentives at Winston Place?",
-     "a": "As of Dec 14, 2026, Smith Douglas Homes isn't advertising a dollar price reduction on homes in Winston Place. Builders can still negotiate or offer closing-cost help, so it's worth asking."
+     "a": "As of Dec 28, 2026, Smith Douglas Homes isn't advertising a dollar price reduction on homes in Winston Place. Builders can still negotiate or offer closing-cost help, so it's worth asking."
     },
     {
      "q": "What are the HOA dues in Winston Place?",
@@ -1967,8 +1711,8 @@
    "firstEverText": "Jun 15, 2026",
    "isNew": false,
    "listed": true,
-   "lastSeen": "2026-12-14",
-   "lastSeenText": "Dec 14, 2026",
+   "lastSeen": "2026-12-28",
+   "lastSeenText": "Dec 28, 2026",
    "trackedSince": "2026-06-15",
    "trackedSinceText": "Jun 15, 2026",
    "sourceUrl": "https://www.ryanhomes.com/bethelridgesf",
@@ -2022,7 +1766,7 @@
      329990
     ],
     [
-     "2026-12-14",
+     "2026-12-28",
      329990
     ]
    ],
@@ -2039,14 +1783,14 @@
      "baths": 2,
      "ppsf": 169,
      "ready": false,
-     "moveIn": "2027-03",
-     "moveInText": "Mar 2027",
+     "moveIn": "2027-04",
+     "moveInText": "Apr 2027",
      "reduction": null,
      "reductionText": null,
      "firstSeen": "2026-11-06",
      "firstSeenText": "Nov 6, 2026",
      "sinceTrackingStart": false,
-     "daysTracked": 38,
+     "daysTracked": 52,
      "priceChanges": 0,
      "firstPrice": 368000,
      "firstPriceText": "$368,000",
@@ -2173,7 +1917,7 @@
    "faq": [
     {
      "q": "How much do homes cost in Bethel Ridge Single-Family Homes?",
-     "a": "As of Dec 14, 2026, Ryan Homes advertises homes in Bethel Ridge Single-Family Homes from $329,990 to $377,990. The starting price has changed 5 times since Jun 15, 2026, when it was $352,990 (-6.5%)."
+     "a": "As of Dec 28, 2026, Ryan Homes advertises homes in Bethel Ridge Single-Family Homes from $329,990 to $377,990. The starting price has changed 5 times since Jun 15, 2026, when it was $352,990 (-6.5%)."
     },
     {
      "q": "Are there move-in ready homes in Bethel Ridge Single-Family Homes?",
@@ -2181,7 +1925,7 @@
     },
     {
      "q": "Does Ryan Homes offer incentives at Bethel Ridge Single-Family Homes?",
-     "a": "As of Dec 14, 2026, Ryan Homes isn't advertising a dollar price reduction on homes in Bethel Ridge Single-Family Homes. Builders can still negotiate or offer closing-cost help, so it's worth asking."
+     "a": "As of Dec 28, 2026, Ryan Homes isn't advertising a dollar price reduction on homes in Bethel Ridge Single-Family Homes. Builders can still negotiate or offer closing-cost help, so it's worth asking."
     },
     {
      "q": "Where is Bethel Ridge Single-Family Homes?",
@@ -2209,8 +1953,8 @@
    "firstEverText": "Jun 15, 2026",
    "isNew": false,
    "listed": true,
-   "lastSeen": "2026-12-14",
-   "lastSeenText": "Dec 14, 2026",
+   "lastSeen": "2026-12-28",
+   "lastSeenText": "Dec 28, 2026",
    "trackedSince": "2026-06-15",
    "trackedSinceText": "Jun 15, 2026",
    "sourceUrl": "https://www.ryanhomes.com/bethelridgetownhomes",
@@ -2268,7 +2012,7 @@
      257990
     ],
     [
-     "2026-12-14",
+     "2026-12-28",
      257990
     ]
    ],
@@ -2277,28 +2021,28 @@
     {
      "address": "Poplar plan (address not posted)",
      "plan": "Poplar",
-     "price": 267855,
-     "priceText": "$267,855",
+     "price": 287440,
+     "priceText": "$287,440",
      "sqft": 1442,
      "sqftText": "1,442",
      "beds": 3,
      "baths": 2,
-     "ppsf": 186,
+     "ppsf": 199,
      "ready": false,
-     "moveIn": "2027-02",
-     "moveInText": "Feb 2027",
+     "moveIn": "2027-03",
+     "moveInText": "Mar 2027",
      "reduction": null,
      "reductionText": null,
-     "firstSeen": "2026-12-03",
-     "firstSeenText": "Dec 3, 2026",
+     "firstSeen": "2026-12-16",
+     "firstSeenText": "Dec 16, 2026",
      "sinceTrackingStart": false,
-     "daysTracked": 11,
+     "daysTracked": 12,
      "priceChanges": 0,
-     "firstPrice": 267855,
-     "firstPriceText": "$267,855",
+     "firstPrice": 287440,
+     "firstPriceText": "$287,440",
      "cutTotal": null,
      "cutTotalText": null,
-     "builderUrl": "https://www.ryanhomes.com/new-homes/communities/10222120152604/specs/31532/tennessee/goodlettsville/bethelridgetownhomes",
+     "builderUrl": "https://www.ryanhomes.com/new-homes/communities/10222120152604/specs/32550/tennessee/goodlettsville/bethelridgetownhomes",
      "builderUrlExact": true,
      "lastChangeText": null
     }
@@ -2318,6 +2062,18 @@
     }
    ],
    "events": [
+    {
+     "date": "2026-12-16",
+     "dateText": "Dec 16, 2026",
+     "summary": "1 more home available (0 → 1)",
+     "type": "inventory_up"
+    },
+    {
+     "date": "2026-12-15",
+     "dateText": "Dec 15, 2026",
+     "summary": "1 fewer home available (1 → 0)",
+     "type": "inventory_down"
+    },
     {
      "date": "2026-12-09",
      "dateText": "Dec 9, 2026",
@@ -2365,33 +2121,21 @@
      "dateText": "Oct 13, 2026",
      "summary": "1 fewer home available (2 → 1)",
      "type": "inventory_down"
-    },
-    {
-     "date": "2026-09-22",
-     "dateText": "Sep 22, 2026",
-     "summary": "1 more home available (1 → 2)",
-     "type": "inventory_up"
-    },
-    {
-     "date": "2026-09-12",
-     "dateText": "Sep 12, 2026",
-     "summary": "1 fewer home available (2 → 1)",
-     "type": "inventory_down"
     }
    ],
    "changeText": "-2.6%",
    "faq": [
     {
      "q": "How much do homes cost in Bethel Ridge Townhomes?",
-     "a": "As of Dec 14, 2026, Ryan Homes advertises homes in Bethel Ridge Townhomes from $257,990. The starting price has changed 6 times since Jun 15, 2026, when it was $264,990 (-2.6%)."
+     "a": "As of Dec 28, 2026, Ryan Homes advertises homes in Bethel Ridge Townhomes from $257,990. The starting price has changed 6 times since Jun 15, 2026, when it was $264,990 (-2.6%)."
     },
     {
      "q": "Are there move-in ready homes in Bethel Ridge Townhomes?",
-     "a": "Ryan Homes lists 1 quick move-in home in Bethel Ridge Townhomes. The lowest-priced is Poplar plan (address not posted) at $267,855."
+     "a": "Ryan Homes lists 1 quick move-in home in Bethel Ridge Townhomes. The lowest-priced is Poplar plan (address not posted) at $287,440."
     },
     {
      "q": "Does Ryan Homes offer incentives at Bethel Ridge Townhomes?",
-     "a": "As of Dec 14, 2026, Ryan Homes isn't advertising a dollar price reduction on homes in Bethel Ridge Townhomes. Builders can still negotiate or offer closing-cost help, so it's worth asking."
+     "a": "As of Dec 28, 2026, Ryan Homes isn't advertising a dollar price reduction on homes in Bethel Ridge Townhomes. Builders can still negotiate or offer closing-cost help, so it's worth asking."
     },
     {
      "q": "Where is Bethel Ridge Townhomes?",
@@ -2419,8 +2163,8 @@
    "firstEverText": "Jun 15, 2026",
    "isNew": false,
    "listed": true,
-   "lastSeen": "2026-12-14",
-   "lastSeenText": "Dec 14, 2026",
+   "lastSeen": "2026-12-28",
+   "lastSeenText": "Dec 28, 2026",
    "trackedSince": "2026-06-15",
    "trackedSinceText": "Jun 15, 2026",
    "sourceUrl": "https://www.ryanhomes.com/cedarside",
@@ -2439,7 +2183,7 @@
    "sqftText": "1,567",
    "hoa": null,
    "hoaText": null,
-   "available": 2,
+   "available": 1,
    "readyNow": 1,
    "incentive": null,
    "incentiveText": null,
@@ -2470,7 +2214,7 @@
      284990
     ],
     [
-     "2026-12-14",
+     "2026-12-28",
      284990
     ]
    ],
@@ -2494,7 +2238,7 @@
      "firstSeen": "2026-11-10",
      "firstSeenText": "Nov 10, 2026",
      "sinceTrackingStart": false,
-     "daysTracked": 34,
+     "daysTracked": 48,
      "priceChanges": 0,
      "firstPrice": 285000,
      "firstPriceText": "$285,000",
@@ -2522,7 +2266,7 @@
      "firstSeen": "2026-11-04",
      "firstSeenText": "Nov 4, 2026",
      "sinceTrackingStart": false,
-     "daysTracked": 40,
+     "daysTracked": 54,
      "priceChanges": 1,
      "firstPrice": 286990,
      "firstPriceText": "$286,990",
@@ -2613,7 +2357,7 @@
    "faq": [
     {
      "q": "How much do homes cost in Cedarside Townhomes at Dry Creek?",
-     "a": "As of Dec 14, 2026, Ryan Homes advertises homes in Cedarside Townhomes at Dry Creek from $284,990. The starting price has changed 4 times since Jun 15, 2026, when it was $289,990 (-1.7%)."
+     "a": "As of Dec 28, 2026, Ryan Homes advertises homes in Cedarside Townhomes at Dry Creek from $284,990. The starting price has changed 4 times since Jun 15, 2026, when it was $289,990 (-1.7%)."
     },
     {
      "q": "Are there move-in ready homes in Cedarside Townhomes at Dry Creek?",
@@ -2621,7 +2365,7 @@
     },
     {
      "q": "Does Ryan Homes offer incentives at Cedarside Townhomes at Dry Creek?",
-     "a": "As of Dec 14, 2026, Ryan Homes isn't advertising a dollar price reduction on homes in Cedarside Townhomes at Dry Creek. Builders can still negotiate or offer closing-cost help, so it's worth asking."
+     "a": "As of Dec 28, 2026, Ryan Homes isn't advertising a dollar price reduction on homes in Cedarside Townhomes at Dry Creek. Builders can still negotiate or offer closing-cost help, so it's worth asking."
     },
     {
      "q": "Where is Cedarside Townhomes at Dry Creek?",
@@ -2649,8 +2393,8 @@
    "firstEverText": "Jun 15, 2026",
    "isNew": false,
    "listed": true,
-   "lastSeen": "2026-12-14",
-   "lastSeenText": "Dec 14, 2026",
+   "lastSeen": "2026-12-28",
+   "lastSeenText": "Dec 28, 2026",
    "trackedSince": "2026-06-15",
    "trackedSinceText": "Jun 15, 2026",
    "sourceUrl": "https://www.ryanhomes.com/crutcher-station",
@@ -2700,7 +2444,7 @@
      544990
     ],
     [
-     "2026-12-14",
+     "2026-12-28",
      544990
     ]
    ],
@@ -2822,15 +2566,15 @@
    "faq": [
     {
      "q": "How much do homes cost in Crutcher Station?",
-     "a": "As of Dec 14, 2026, Ryan Homes advertises homes in Crutcher Station from $544,990 to $614,990. The starting price has changed 4 times since Jun 15, 2026, when it was $569,990 (-4.4%)."
+     "a": "As of Dec 28, 2026, Ryan Homes advertises homes in Crutcher Station from $544,990 to $614,990. The starting price has changed 4 times since Jun 15, 2026, when it was $569,990 (-4.4%)."
     },
     {
      "q": "Are there move-in ready homes in Crutcher Station?",
-     "a": "Not as of Dec 14, 2026. Ryan Homes isn't advertising any quick move-in homes in Crutcher Station; buyers would build one of its 4 floor plans."
+     "a": "Not as of Dec 28, 2026. Ryan Homes isn't advertising any quick move-in homes in Crutcher Station; buyers would build one of its 4 floor plans."
     },
     {
      "q": "Does Ryan Homes offer incentives at Crutcher Station?",
-     "a": "As of Dec 14, 2026, Ryan Homes isn't advertising a dollar price reduction on homes in Crutcher Station. Builders can still negotiate or offer closing-cost help, so it's worth asking."
+     "a": "As of Dec 28, 2026, Ryan Homes isn't advertising a dollar price reduction on homes in Crutcher Station. Builders can still negotiate or offer closing-cost help, so it's worth asking."
     },
     {
      "q": "Where is Crutcher Station?",
@@ -2858,8 +2602,8 @@
    "firstEverText": "Jun 15, 2026",
    "isNew": false,
    "listed": true,
-   "lastSeen": "2026-12-14",
-   "lastSeenText": "Dec 14, 2026",
+   "lastSeen": "2026-12-28",
+   "lastSeenText": "Dec 28, 2026",
    "trackedSince": "2026-06-15",
    "trackedSinceText": "Jun 15, 2026",
    "sourceUrl": "https://www.lgihomes.com/tennessee/nashville/hickory-knoll",
@@ -2893,7 +2637,7 @@
      499900
     ],
     [
-     "2026-12-14",
+     "2026-12-28",
      499900
     ]
    ],
@@ -2991,15 +2735,15 @@
    "faq": [
     {
      "q": "How much do homes cost in Hickory Knoll?",
-     "a": "As of Dec 14, 2026, LGI Homes advertises homes in Hickory Knoll from $499,900 to $570,900. It hasn't changed since we started tracking it on Aug 19, 2026."
+     "a": "As of Dec 28, 2026, LGI Homes advertises homes in Hickory Knoll from $499,900 to $570,900. It hasn't changed since we started tracking it on Aug 19, 2026."
     },
     {
      "q": "Are there move-in ready homes in Hickory Knoll?",
-     "a": "Not as of Dec 14, 2026. LGI Homes isn't advertising any quick move-in homes in Hickory Knoll; buyers would build one of its 6 floor plans."
+     "a": "Not as of Dec 28, 2026. LGI Homes isn't advertising any quick move-in homes in Hickory Knoll; buyers would build one of its 6 floor plans."
     },
     {
      "q": "Does LGI Homes offer incentives at Hickory Knoll?",
-     "a": "As of Dec 14, 2026, LGI Homes isn't advertising a dollar price reduction on homes in Hickory Knoll. Builders can still negotiate or offer closing-cost help, so it's worth asking."
+     "a": "As of Dec 28, 2026, LGI Homes isn't advertising a dollar price reduction on homes in Hickory Knoll. Builders can still negotiate or offer closing-cost help, so it's worth asking."
     },
     {
      "q": "Where is Hickory Knoll?",
@@ -3007,328 +2751,6 @@
     },
     {
      "q": "Can I use my own real estate agent at Hickory Knoll?",
-     "a": "Usually yes, but many builders require your agent to come with you, or be registered, on your first visit. The on-site sales team represents the builder. I'm John Crowder, a Realtor with SixOneFive Real Estate Advisors, and I represent buyers in new construction north of Nashville.",
-     "link": "/blog/do-i-need-agent-buying-new-construction-middle-tennessee/"
-    }
-   ]
-  },
-  {
-   "id": "lennar-blackwood-farms",
-   "slug": "blackwood-farms",
-   "name": "Blackwood Farms",
-   "builder": "Lennar",
-   "builderSlug": "lennar",
-   "local": false,
-   "city": "Springfield",
-   "county": "Robertson",
-   "status": "Now Selling",
-   "comingSoon": false,
-   "firstEver": "2026-06-15",
-   "firstEverText": "Jun 15, 2026",
-   "isNew": false,
-   "listed": true,
-   "lastSeen": "2026-12-14",
-   "lastSeenText": "Dec 14, 2026",
-   "trackedSince": "2026-06-15",
-   "trackedSinceText": "Jun 15, 2026",
-   "sourceUrl": "https://www.lennar.com/new-homes/tennessee/nashville/springfield/blackwood-farms",
-   "priceFrom": 399990,
-   "priceFromText": "$399,990",
-   "priceTo": 484990,
-   "priceToText": "$484,990",
-   "firstPrice": 414990,
-   "firstPriceText": "$414,990",
-   "firstPriceDate": "2026-09-25",
-   "firstPriceDateText": "Sep 25, 2026",
-   "lastPriceText": "$399,990",
-   "changePct": -3.6,
-   "sqftMin": 1673,
-   "sqftMax": 2769,
-   "sqftText": "1,673–2,769",
-   "hoa": null,
-   "hoaText": null,
-   "available": 4,
-   "readyNow": 4,
-   "incentive": 55000,
-   "incentiveText": "$55,000",
-   "salesOffice": {
-    "address": "Memorial Blvd & Blackwood Rd",
-    "city": "Springfield",
-    "phone": null
-   },
-   "priceHistory": [
-    [
-     "2026-09-25",
-     414990
-    ],
-    [
-     "2026-09-30",
-     469990
-    ],
-    [
-     "2026-10-20",
-     462990
-    ],
-    [
-     "2026-11-09",
-     399990
-    ],
-    [
-     "2026-11-10",
-     462990
-    ],
-    [
-     "2026-11-24",
-     399990
-    ],
-    [
-     "2026-12-04",
-     462990
-    ],
-    [
-     "2026-12-10",
-     399990
-    ],
-    [
-     "2026-12-14",
-     399990
-    ]
-   ],
-   "priceChangeCount": 7,
-   "homes": [
-    {
-     "address": "2026 Mossy Creek Hollow Lane",
-     "plan": "Ironwood",
-     "price": 399990,
-     "priceText": "$399,990",
-     "sqft": 2460,
-     "sqftText": "2,460",
-     "beds": 5,
-     "baths": 3,
-     "ppsf": 163,
-     "ready": true,
-     "moveIn": null,
-     "moveInText": "Ready now",
-     "reduction": 55000,
-     "reductionText": "$55,000",
-     "firstSeen": "2026-11-09",
-     "firstSeenText": "Nov 9, 2026",
-     "sinceTrackingStart": false,
-     "daysTracked": 35,
-     "priceChanges": 0,
-     "firstPrice": 399990,
-     "firstPriceText": "$399,990",
-     "cutTotal": null,
-     "cutTotalText": null,
-     "builderUrl": "https://www.lennar.com/new-homes/tennessee/nashville/springfield/blackwood-farms",
-     "builderUrlExact": false,
-     "lastChangeText": null
-    },
-    {
-     "address": "2036 Mossy Creek Hollow Lane",
-     "plan": "Ironwood",
-     "price": 424990,
-     "priceText": "$424,990",
-     "sqft": 2460,
-     "sqftText": "2,460",
-     "beds": 5,
-     "baths": 3,
-     "ppsf": 173,
-     "ready": true,
-     "moveIn": null,
-     "moveInText": "Ready now",
-     "reduction": 32000,
-     "reductionText": "$32,000",
-     "firstSeen": "2026-11-26",
-     "firstSeenText": "Nov 26, 2026",
-     "sinceTrackingStart": false,
-     "daysTracked": 18,
-     "priceChanges": 0,
-     "firstPrice": 424990,
-     "firstPriceText": "$424,990",
-     "cutTotal": null,
-     "cutTotalText": null,
-     "builderUrl": "https://www.lennar.com/new-homes/tennessee/nashville/springfield/blackwood-farms",
-     "builderUrlExact": false,
-     "lastChangeText": null
-    },
-    {
-     "address": "3244 Dewberry Ridge Lane",
-     "plan": "Mayflower",
-     "price": 459990,
-     "priceText": "$459,990",
-     "sqft": 2476,
-     "sqftText": "2,476",
-     "beds": 4,
-     "baths": 3,
-     "ppsf": 186,
-     "ready": true,
-     "moveIn": null,
-     "moveInText": "Ready now",
-     "reduction": 33995,
-     "reductionText": "$33,995",
-     "firstSeen": "2026-11-01",
-     "firstSeenText": "Nov 1, 2026",
-     "sinceTrackingStart": false,
-     "daysTracked": 43,
-     "priceChanges": 1,
-     "firstPrice": 462990,
-     "firstPriceText": "$462,990",
-     "cutTotal": 3000,
-     "cutTotalText": "$3,000",
-     "builderUrl": "https://www.lennar.com/new-homes/tennessee/nashville/springfield/blackwood-farms",
-     "builderUrlExact": false,
-     "lastChangeText": "Cut $3,000 on Dec 13, 2026"
-    },
-    {
-     "address": "3258 Dewberry Ridge Lane",
-     "plan": "Kingston",
-     "price": 484990,
-     "priceText": "$484,990",
-     "sqft": 2769,
-     "sqftText": "2,769",
-     "beds": 5,
-     "baths": 3,
-     "ppsf": 175,
-     "ready": true,
-     "moveIn": null,
-     "moveInText": "Ready now",
-     "reduction": 30995,
-     "reductionText": "$30,995",
-     "firstSeen": "2026-11-01",
-     "firstSeenText": "Nov 1, 2026",
-     "sinceTrackingStart": false,
-     "daysTracked": 43,
-     "priceChanges": 0,
-     "firstPrice": 484990,
-     "firstPriceText": "$484,990",
-     "cutTotal": null,
-     "cutTotalText": null,
-     "builderUrl": "https://www.lennar.com/new-homes/tennessee/nashville/springfield/blackwood-farms",
-     "builderUrlExact": false,
-     "lastChangeText": null
-    }
-   ],
-   "plans": [
-    {
-     "builderUrl": "https://www.lennar.com/new-homes/tennessee/nashville/springfield/blackwood-farms",
-     "builderUrlExact": false,
-     "name": "Ironwood",
-     "price": 454990,
-     "priceText": "$454,990",
-     "sqft": 2460,
-     "sqftText": "2,460",
-     "beds": 5,
-     "baths": 3,
-     "stories": null
-    },
-    {
-     "builderUrl": "https://www.lennar.com/new-homes/tennessee/nashville/springfield/blackwood-farms",
-     "builderUrlExact": false,
-     "name": "Mayflower",
-     "price": 479990,
-     "priceText": "$479,990",
-     "sqft": 2476,
-     "sqftText": "2,476",
-     "beds": 4,
-     "baths": 3,
-     "stories": null
-    },
-    {
-     "builderUrl": "https://www.lennar.com/new-homes/tennessee/nashville/springfield/blackwood-farms",
-     "builderUrlExact": false,
-     "name": "Kingston",
-     "price": 499990,
-     "priceText": "$499,990",
-     "sqft": 2769,
-     "sqftText": "2,769",
-     "beds": 5,
-     "baths": 3,
-     "stories": null
-    }
-   ],
-   "events": [
-    {
-     "date": "2026-12-12",
-     "dateText": "Dec 12, 2026",
-     "summary": "1 new move-in-ready home(s) (3 → 4)",
-     "type": "new_move_in_ready"
-    },
-    {
-     "date": "2026-12-12",
-     "dateText": "Dec 12, 2026",
-     "summary": "1 more home available (3 → 4)",
-     "type": "inventory_up"
-    },
-    {
-     "date": "2026-12-10",
-     "dateText": "Dec 10, 2026",
-     "summary": "Deepest price cut grew ($30,995 → $55,000)",
-     "type": "incentive_deepened"
-    },
-    {
-     "date": "2026-12-10",
-     "dateText": "Dec 10, 2026",
-     "summary": "1 new move-in-ready home(s) (2 → 3)",
-     "type": "new_move_in_ready"
-    },
-    {
-     "date": "2026-12-10",
-     "dateText": "Dec 10, 2026",
-     "summary": "1 more home available (2 → 3)",
-     "type": "inventory_up"
-    },
-    {
-     "date": "2026-12-10",
-     "dateText": "Dec 10, 2026",
-     "summary": "Starting price dropped $63,000 ($462,990 → $399,990)",
-     "type": "price_drop"
-    },
-    {
-     "date": "2026-11-10",
-     "dateText": "Nov 10, 2026",
-     "summary": "Deepest price cut shrank ($55,000 → $30,995)",
-     "type": "incentive_eased"
-    },
-    {
-     "date": "2026-11-10",
-     "dateText": "Nov 10, 2026",
-     "summary": "1 fewer home available (3 → 2)",
-     "type": "inventory_down"
-    },
-    {
-     "date": "2026-11-10",
-     "dateText": "Nov 10, 2026",
-     "summary": "Starting price rose $63,000 ($399,990 → $462,990)",
-     "type": "price_increase"
-    },
-    {
-     "date": "2026-11-09",
-     "dateText": "Nov 9, 2026",
-     "summary": "Deepest price cut grew ($30,995 → $55,000)",
-     "type": "incentive_deepened"
-    }
-   ],
-   "changeText": "-3.6%",
-   "faq": [
-    {
-     "q": "How much do homes cost in Blackwood Farms?",
-     "a": "As of Dec 14, 2026, Lennar advertises homes in Blackwood Farms from $399,990 to $484,990. The starting price has changed 7 times since Sep 25, 2026, when it was $414,990 (-3.6%)."
-    },
-    {
-     "q": "Are there move-in ready homes in Blackwood Farms?",
-     "a": "Lennar lists 4 quick move-in homes in Blackwood Farms, 4 of them ready now. The lowest-priced is 2026 Mossy Creek Hollow Lane at $399,990."
-    },
-    {
-     "q": "Does Lennar offer incentives at Blackwood Farms?",
-     "a": "Yes. As of Dec 14, 2026, the largest price reduction Lennar advertises on a home in Blackwood Farms is $55,000. Incentives change often and may depend on using the builder's preferred lender, so confirm the terms in writing."
-    },
-    {
-     "q": "Where is Blackwood Farms?",
-     "a": "Blackwood Farms is in Springfield, Tennessee, in Robertson County. The sales office is at Memorial Blvd & Blackwood Rd, Springfield."
-    },
-    {
-     "q": "Can I use my own real estate agent at Blackwood Farms?",
      "a": "Usually yes, but many builders require your agent to come with you, or be registered, on your first visit. The on-site sales team represents the builder. I'm John Crowder, a Realtor with SixOneFive Real Estate Advisors, and I represent buyers in new construction north of Nashville.",
      "link": "/blog/do-i-need-agent-buying-new-construction-middle-tennessee/"
     }
@@ -3349,8 +2771,8 @@
    "firstEverText": "Dec 10, 2026",
    "isNew": false,
    "listed": true,
-   "lastSeen": "2026-12-14",
-   "lastSeenText": "Dec 14, 2026",
+   "lastSeen": "2026-12-28",
+   "lastSeenText": "Dec 28, 2026",
    "trackedSince": "2026-12-10",
    "trackedSinceText": "Dec 10, 2026",
    "sourceUrl": "https://www.buildnorfleet.com/communities/springfield-tn/chapel-farms",
@@ -3369,7 +2791,7 @@
    "sqftText": "2,815–3,316",
    "hoa": null,
    "hoaText": null,
-   "available": 1,
+   "available": 0,
    "readyNow": 0,
    "incentive": null,
    "incentiveText": null,
@@ -3384,7 +2806,7 @@
      674990
     ],
     [
-     "2026-12-14",
+     "2026-12-28",
      674990
     ]
    ],
@@ -3408,14 +2830,14 @@
      "firstSeen": "2026-12-10",
      "firstSeenText": "Dec 10, 2026",
      "sinceTrackingStart": true,
-     "daysTracked": 4,
+     "daysTracked": 18,
      "priceChanges": 0,
      "firstPrice": 679990,
      "firstPriceText": "$679,990",
      "cutTotal": null,
      "cutTotalText": null,
-     "builderUrl": "https://www.buildnorfleet.com/homes/springfield-tn/chapel-farms/green-rd",
-     "builderUrlExact": true,
+     "builderUrl": "https://www.buildnorfleet.com/communities/springfield-tn/chapel-farms",
+     "builderUrlExact": false,
      "lastChangeText": null
     }
    ],
@@ -3462,7 +2884,7 @@
    "faq": [
     {
      "q": "How much do homes cost in Chapel Farms?",
-     "a": "As of Dec 14, 2026, Norfleet Builders advertises homes in Chapel Farms from $674,990 to $754,990. It hasn't changed since we started tracking it on Dec 10, 2026."
+     "a": "As of Dec 28, 2026, Norfleet Builders advertises homes in Chapel Farms from $674,990 to $754,990. It hasn't changed since we started tracking it on Dec 10, 2026."
     },
     {
      "q": "Are there move-in ready homes in Chapel Farms?",
@@ -3470,7 +2892,7 @@
     },
     {
      "q": "Does Norfleet Builders offer incentives at Chapel Farms?",
-     "a": "As of Dec 14, 2026, Norfleet Builders isn't advertising a dollar price reduction on homes in Chapel Farms. Builders can still negotiate or offer closing-cost help, so it's worth asking."
+     "a": "As of Dec 28, 2026, Norfleet Builders isn't advertising a dollar price reduction on homes in Chapel Farms. Builders can still negotiate or offer closing-cost help, so it's worth asking."
     },
     {
      "q": "Where is Chapel Farms?",
@@ -3498,8 +2920,8 @@
    "firstEverText": "Jun 15, 2026",
    "isNew": false,
    "listed": true,
-   "lastSeen": "2026-12-14",
-   "lastSeenText": "Dec 14, 2026",
+   "lastSeen": "2026-12-28",
+   "lastSeenText": "Dec 28, 2026",
    "trackedSince": "2026-08-20",
    "trackedSinceText": "Aug 20, 2026",
    "sourceUrl": "https://www.davidsonhomes.com/states/tennessee/nashville-market-area/white-house/calista-farms/",
@@ -3533,7 +2955,7 @@
      336900
     ],
     [
-     "2026-12-14",
+     "2026-12-28",
      336900
     ]
    ],
@@ -3557,7 +2979,7 @@
      "firstSeen": "2026-11-10",
      "firstSeenText": "Nov 10, 2026",
      "sinceTrackingStart": false,
-     "daysTracked": 34,
+     "daysTracked": 48,
      "priceChanges": 0,
      "firstPrice": 424900,
      "firstPriceText": "$424,900",
@@ -3585,7 +3007,7 @@
      "firstSeen": "2026-09-11",
      "firstSeenText": "Sep 11, 2026",
      "sinceTrackingStart": false,
-     "daysTracked": 94,
+     "daysTracked": 108,
      "priceChanges": 2,
      "firstPrice": 459900,
      "firstPriceText": "$459,900",
@@ -3613,7 +3035,7 @@
      "firstSeen": "2026-08-20",
      "firstSeenText": "Aug 20, 2026",
      "sinceTrackingStart": true,
-     "daysTracked": 116,
+     "daysTracked": 130,
      "priceChanges": 1,
      "firstPrice": 459900,
      "firstPriceText": "$459,900",
@@ -3824,7 +3246,7 @@
    "faq": [
     {
      "q": "How much do homes cost in Calista Farms?",
-     "a": "As of Dec 14, 2026, Davidson Homes advertises homes in Calista Farms from $336,900 to $440,900. It hasn't changed since we started tracking it on Aug 20, 2026."
+     "a": "As of Dec 28, 2026, Davidson Homes advertises homes in Calista Farms from $336,900 to $440,900. It hasn't changed since we started tracking it on Aug 20, 2026."
     },
     {
      "q": "Are there move-in ready homes in Calista Farms?",
@@ -3832,7 +3254,7 @@
     },
     {
      "q": "Does Davidson Homes offer incentives at Calista Farms?",
-     "a": "Yes. As of Dec 14, 2026, the largest price reduction Davidson Homes advertises on a home in Calista Farms is $28,560. Incentives change often and may depend on using the builder's preferred lender, so confirm the terms in writing."
+     "a": "Yes. As of Dec 28, 2026, the largest price reduction Davidson Homes advertises on a home in Calista Farms is $28,560. Incentives change often and may depend on using the builder's preferred lender, so confirm the terms in writing."
     },
     {
      "q": "What are the HOA dues in Calista Farms?",
@@ -3864,8 +3286,8 @@
    "firstEverText": "Dec 10, 2026",
    "isNew": false,
    "listed": true,
-   "lastSeen": "2026-12-14",
-   "lastSeenText": "Dec 14, 2026",
+   "lastSeen": "2026-12-28",
+   "lastSeenText": "Dec 28, 2026",
    "trackedSince": "2026-12-10",
    "trackedSinceText": "Dec 10, 2026",
    "sourceUrl": "https://www.buildnorfleet.com/communities/white-house-tn/cambria",
@@ -3884,7 +3306,7 @@
    "sqftText": "2,050–3,116",
    "hoa": null,
    "hoaText": null,
-   "available": 1,
+   "available": 2,
    "readyNow": 1,
    "incentive": null,
    "incentiveText": null,
@@ -3899,7 +3321,7 @@
      519990
     ],
     [
-     "2026-12-14",
+     "2026-12-28",
      519990
     ]
    ],
@@ -3923,15 +3345,15 @@
      "firstSeen": "2026-12-10",
      "firstSeenText": "Dec 10, 2026",
      "sinceTrackingStart": true,
-     "daysTracked": 4,
-     "priceChanges": 0,
+     "daysTracked": 18,
+     "priceChanges": 1,
      "firstPrice": 529990,
      "firstPriceText": "$529,990",
      "cutTotal": null,
      "cutTotalText": null,
      "builderUrl": "https://www.buildnorfleet.com/homes/white-house-tn/cambria/305-trefethen-dr",
      "builderUrlExact": true,
-     "lastChangeText": null
+     "lastChangeText": "Raised $10,000 on Dec 18, 2026"
     }
    ],
    "plans": [
@@ -3958,6 +3380,18 @@
      "beds": 4,
      "baths": 3,
      "stories": null
+    },
+    {
+     "builderUrl": "https://www.buildnorfleet.com/plan/tomas",
+     "builderUrlExact": true,
+     "name": "Tomas",
+     "price": 549990,
+     "priceText": "$549,990",
+     "sqft": 2406,
+     "sqftText": "2,406",
+     "beds": 4,
+     "baths": 2,
+     "stories": 2
     },
     {
      "builderUrl": "https://www.buildnorfleet.com/plan/ivy",
@@ -4013,7 +3447,7 @@
    "faq": [
     {
      "q": "How much do homes cost in Cambria?",
-     "a": "As of Dec 14, 2026, Norfleet Builders advertises homes in Cambria from $519,990 to $629,990. It hasn't changed since we started tracking it on Dec 10, 2026."
+     "a": "As of Dec 28, 2026, Norfleet Builders advertises homes in Cambria from $519,990 to $629,990. It hasn't changed since we started tracking it on Dec 10, 2026."
     },
     {
      "q": "Are there move-in ready homes in Cambria?",
@@ -4021,7 +3455,7 @@
     },
     {
      "q": "Does Norfleet Builders offer incentives at Cambria?",
-     "a": "As of Dec 14, 2026, Norfleet Builders isn't advertising a dollar price reduction on homes in Cambria. Builders can still negotiate or offer closing-cost help, so it's worth asking."
+     "a": "As of Dec 28, 2026, Norfleet Builders isn't advertising a dollar price reduction on homes in Cambria. Builders can still negotiate or offer closing-cost help, so it's worth asking."
     },
     {
      "q": "Where is Cambria?",
@@ -4049,8 +3483,8 @@
    "firstEverText": "Jun 15, 2026",
    "isNew": false,
    "listed": true,
-   "lastSeen": "2026-12-14",
-   "lastSeenText": "Dec 14, 2026",
+   "lastSeen": "2026-12-28",
+   "lastSeenText": "Dec 28, 2026",
    "trackedSince": "2026-08-20",
    "trackedSinceText": "Aug 20, 2026",
    "sourceUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/dorris-farm-at-willow-springs-by-goodall-homes",
@@ -4071,8 +3505,8 @@
    "hoaText": null,
    "available": 12,
    "readyNow": 10,
-   "incentive": 40100,
-   "incentiveText": "$40,100",
+   "incentive": 46000,
+   "incentiveText": "$46,000",
    "salesOffice": {
     "address": "761 Cedar Brook Dr",
     "city": "White House",
@@ -4104,7 +3538,7 @@
      424271
     ],
     [
-     "2026-12-14",
+     "2026-12-28",
      424271
     ]
    ],
@@ -4128,7 +3562,7 @@
      "firstSeen": "2026-09-22",
      "firstSeenText": "Sep 22, 2026",
      "sinceTrackingStart": false,
-     "daysTracked": 83,
+     "daysTracked": 97,
      "priceChanges": 1,
      "firstPrice": 440476,
      "firstPriceText": "$440,476",
@@ -4156,15 +3590,15 @@
      "firstSeen": "2026-08-20",
      "firstSeenText": "Aug 20, 2026",
      "sinceTrackingStart": true,
-     "daysTracked": 116,
-     "priceChanges": 2,
+     "daysTracked": 130,
+     "priceChanges": 3,
      "firstPrice": 457569,
      "firstPriceText": "$457,569",
-     "cutTotal": 25120,
-     "cutTotalText": "$25,120",
+     "cutTotal": 31120,
+     "cutTotalText": "$31,120",
      "builderUrl": "https://www.goodallhomes.com/homes/nashville-area/white-house-tn/dorris-farm-at-willow-springs/176-yuma-lane",
      "builderUrlExact": true,
-     "lastChangeText": "Raised $3,270 on Nov 19, 2026"
+     "lastChangeText": "Cut $6,000 on Dec 24, 2026"
     },
     {
      "address": "153 Yuma Ln",
@@ -4184,7 +3618,7 @@
      "firstSeen": "2026-08-20",
      "firstSeenText": "Aug 20, 2026",
      "sinceTrackingStart": true,
-     "daysTracked": 116,
+     "daysTracked": 130,
      "priceChanges": 2,
      "firstPrice": 473719,
      "firstPriceText": "$473,719",
@@ -4212,7 +3646,7 @@
      "firstSeen": "2026-08-20",
      "firstSeenText": "Aug 20, 2026",
      "sinceTrackingStart": true,
-     "daysTracked": 116,
+     "daysTracked": 130,
      "priceChanges": 5,
      "firstPrice": 488069,
      "firstPriceText": "$488,069",
@@ -4240,15 +3674,15 @@
      "firstSeen": "2026-08-22",
      "firstSeenText": "Aug 22, 2026",
      "sinceTrackingStart": false,
-     "daysTracked": 114,
-     "priceChanges": 2,
+     "daysTracked": 128,
+     "priceChanges": 3,
      "firstPrice": 476908,
      "firstPriceText": "$476,908",
-     "cutTotal": 25000,
-     "cutTotalText": "$25,000",
+     "cutTotal": 29000,
+     "cutTotalText": "$29,000",
      "builderUrl": "https://www.goodallhomes.com/homes/nashville-area/white-house-tn/dorris-farm-at-willow-springs/509-charlie-place",
      "builderUrlExact": true,
-     "lastChangeText": "Raised $1,295 on Nov 19, 2026"
+     "lastChangeText": "Cut $4,000 on Dec 24, 2026"
     },
     {
      "address": "145 Yuma Ln",
@@ -4268,7 +3702,7 @@
      "firstSeen": "2026-08-20",
      "firstSeenText": "Aug 20, 2026",
      "sinceTrackingStart": true,
-     "daysTracked": 116,
+     "daysTracked": 130,
      "priceChanges": 2,
      "firstPrice": 457286,
      "firstPriceText": "$457,286",
@@ -4296,7 +3730,7 @@
      "firstSeen": "2026-08-26",
      "firstSeenText": "Aug 26, 2026",
      "sinceTrackingStart": false,
-     "daysTracked": 110,
+     "daysTracked": 124,
      "priceChanges": 1,
      "firstPrice": 475465,
      "firstPriceText": "$475,465",
@@ -4324,7 +3758,7 @@
      "firstSeen": "2026-08-20",
      "firstSeenText": "Aug 20, 2026",
      "sinceTrackingStart": true,
-     "daysTracked": 116,
+     "daysTracked": 130,
      "priceChanges": 2,
      "firstPrice": 497999,
      "firstPriceText": "$497,999",
@@ -4352,7 +3786,7 @@
      "firstSeen": "2026-08-20",
      "firstSeenText": "Aug 20, 2026",
      "sinceTrackingStart": true,
-     "daysTracked": 116,
+     "daysTracked": 130,
      "priceChanges": 1,
      "firstPrice": 495602,
      "firstPriceText": "$495,602",
@@ -4380,7 +3814,7 @@
      "firstSeen": "2026-08-26",
      "firstSeenText": "Aug 26, 2026",
      "sinceTrackingStart": false,
-     "daysTracked": 110,
+     "daysTracked": 124,
      "priceChanges": 2,
      "firstPrice": 484567,
      "firstPriceText": "$484,567",
@@ -4408,7 +3842,7 @@
      "firstSeen": "2026-08-20",
      "firstSeenText": "Aug 20, 2026",
      "sinceTrackingStart": true,
-     "daysTracked": 116,
+     "daysTracked": 130,
      "priceChanges": 1,
      "firstPrice": 510159,
      "firstPriceText": "$510,159",
@@ -4436,7 +3870,7 @@
      "firstSeen": "2026-08-20",
      "firstSeenText": "Aug 20, 2026",
      "sinceTrackingStart": true,
-     "daysTracked": 116,
+     "daysTracked": 130,
      "priceChanges": 1,
      "firstPrice": 493201,
      "firstPriceText": "$493,201",
@@ -4623,7 +4057,7 @@
    "faq": [
     {
      "q": "How much do homes cost in Dorris Farm at Willow Springs?",
-     "a": "As of Dec 14, 2026, Goodall Homes advertises homes in Dorris Farm at Willow Springs from $424,271 to $499,695. The starting price has changed 5 times since Aug 20, 2026, when it was $411,640 (+3.1%)."
+     "a": "As of Dec 28, 2026, Goodall Homes advertises homes in Dorris Farm at Willow Springs from $424,271 to $499,695. The starting price has changed 5 times since Aug 20, 2026, when it was $411,640 (+3.1%)."
     },
     {
      "q": "Are there move-in ready homes in Dorris Farm at Willow Springs?",
@@ -4631,7 +4065,7 @@
     },
     {
      "q": "Does Goodall Homes offer incentives at Dorris Farm at Willow Springs?",
-     "a": "Yes. As of Dec 14, 2026, the largest price reduction Goodall Homes advertises on a home in Dorris Farm at Willow Springs is $40,100. Incentives change often and may depend on using the builder's preferred lender, so confirm the terms in writing."
+     "a": "Yes. As of Dec 28, 2026, the largest price reduction Goodall Homes advertises on a home in Dorris Farm at Willow Springs is $46,000. Incentives change often and may depend on using the builder's preferred lender, so confirm the terms in writing."
     },
     {
      "q": "Where is Dorris Farm at Willow Springs?",
@@ -4659,8 +4093,8 @@
    "firstEverText": "Jun 15, 2026",
    "isNew": false,
    "listed": true,
-   "lastSeen": "2026-12-14",
-   "lastSeenText": "Dec 14, 2026",
+   "lastSeen": "2026-12-28",
+   "lastSeenText": "Dec 28, 2026",
    "trackedSince": "2026-06-15",
    "trackedSinceText": "Jun 15, 2026",
    "sourceUrl": "https://www.ryanhomes.com/highlandpark",
@@ -4722,7 +4156,7 @@
      199990
     ],
     [
-     "2026-12-14",
+     "2026-12-28",
      199990
     ]
    ],
@@ -4746,7 +4180,7 @@
      "firstSeen": "2026-11-17",
      "firstSeenText": "Nov 17, 2026",
      "sinceTrackingStart": false,
-     "daysTracked": 27,
+     "daysTracked": 41,
      "priceChanges": 1,
      "firstPrice": 210990,
      "firstPriceText": "$210,990",
@@ -4849,7 +4283,7 @@
    "faq": [
     {
      "q": "How much do homes cost in Highland Park Condos?",
-     "a": "As of Dec 14, 2026, Ryan Homes advertises homes in Highland Park Condos from $199,990 to $212,990. The starting price has changed 7 times since Jun 15, 2026, when it was $204,990 (-2.4%)."
+     "a": "As of Dec 28, 2026, Ryan Homes advertises homes in Highland Park Condos from $199,990 to $212,990. The starting price has changed 7 times since Jun 15, 2026, when it was $204,990 (-2.4%)."
     },
     {
      "q": "Are there move-in ready homes in Highland Park Condos?",
@@ -4857,7 +4291,7 @@
     },
     {
      "q": "Does Ryan Homes offer incentives at Highland Park Condos?",
-     "a": "As of Dec 14, 2026, Ryan Homes isn't advertising a dollar price reduction on homes in Highland Park Condos. Builders can still negotiate or offer closing-cost help, so it's worth asking."
+     "a": "As of Dec 28, 2026, Ryan Homes isn't advertising a dollar price reduction on homes in Highland Park Condos. Builders can still negotiate or offer closing-cost help, so it's worth asking."
     },
     {
      "q": "Where is Highland Park Condos?",
@@ -4885,8 +4319,8 @@
    "firstEverText": "Jun 15, 2026",
    "isNew": false,
    "listed": true,
-   "lastSeen": "2026-12-14",
-   "lastSeenText": "Dec 14, 2026",
+   "lastSeen": "2026-12-28",
+   "lastSeenText": "Dec 28, 2026",
    "trackedSince": "2026-08-20",
    "trackedSinceText": "Aug 20, 2026",
    "sourceUrl": "https://www.drhorton.com/tennessee/nashville/white-house/legacy-farms",
@@ -4920,7 +4354,7 @@
      340990
     ],
     [
-     "2026-12-14",
+     "2026-12-28",
      340990
     ]
    ],
@@ -5048,15 +4482,15 @@
    "faq": [
     {
      "q": "How much do homes cost in Legacy Farms?",
-     "a": "As of Dec 14, 2026, D.R. Horton (Freedom Homes) advertises homes in Legacy Farms from $340,990 to $402,990. It hasn't changed since we started tracking it on Aug 20, 2026."
+     "a": "As of Dec 28, 2026, D.R. Horton (Freedom Homes) advertises homes in Legacy Farms from $340,990 to $402,990. It hasn't changed since we started tracking it on Aug 20, 2026."
     },
     {
      "q": "Are there move-in ready homes in Legacy Farms?",
-     "a": "Not as of Dec 14, 2026. D.R. Horton (Freedom Homes) isn't advertising any quick move-in homes in Legacy Farms; buyers would build one of its 9 floor plans."
+     "a": "Not as of Dec 28, 2026. D.R. Horton (Freedom Homes) isn't advertising any quick move-in homes in Legacy Farms; buyers would build one of its 9 floor plans."
     },
     {
      "q": "Does D.R. Horton (Freedom Homes) offer incentives at Legacy Farms?",
-     "a": "As of Dec 14, 2026, D.R. Horton (Freedom Homes) isn't advertising a dollar price reduction on homes in Legacy Farms. Builders can still negotiate or offer closing-cost help, so it's worth asking."
+     "a": "As of Dec 28, 2026, D.R. Horton (Freedom Homes) isn't advertising a dollar price reduction on homes in Legacy Farms. Builders can still negotiate or offer closing-cost help, so it's worth asking."
     },
     {
      "q": "Where is Legacy Farms?",
@@ -5084,21 +4518,21 @@
    "firstEverText": "Jun 15, 2026",
    "isNew": false,
    "listed": true,
-   "lastSeen": "2026-12-14",
-   "lastSeenText": "Dec 14, 2026",
+   "lastSeen": "2026-12-28",
+   "lastSeenText": "Dec 28, 2026",
    "trackedSince": "2026-08-20",
    "trackedSinceText": "Aug 20, 2026",
    "sourceUrl": "https://www.goodallhomes.com/communities/nashville-area/white-house-tn/moss-farm-by-goodall-homes",
-   "priceFrom": 424914,
-   "priceFromText": "$424,914",
+   "priceFrom": 399937,
+   "priceFromText": "$399,937",
    "priceTo": 499783,
    "priceToText": "$499,783",
    "firstPrice": 436263,
    "firstPriceText": "$436,263",
    "firstPriceDate": "2026-08-20",
    "firstPriceDateText": "Aug 20, 2026",
-   "lastPriceText": "$424,914",
-   "changePct": -2.6,
+   "lastPriceText": "$399,937",
+   "changePct": -8.3,
    "sqftMin": 1479,
    "sqftMax": 3570,
    "sqftText": "1,479–3,570",
@@ -5106,8 +4540,8 @@
    "hoaText": null,
    "available": 6,
    "readyNow": 6,
-   "incentive": 52000,
-   "incentiveText": "$52,000",
+   "incentive": 66700,
+   "incentiveText": "$66,700",
    "salesOffice": {
     "address": "2052 Layla Ln",
     "city": "White House",
@@ -5159,67 +4593,47 @@
      424914
     ],
     [
-     "2026-12-14",
-     424914
+     "2026-12-16",
+     429637
+    ],
+    [
+     "2026-12-17",
+     399937
+    ],
+    [
+     "2026-12-28",
+     399937
     ]
    ],
-   "priceChangeCount": 10,
+   "priceChangeCount": 12,
    "homes": [
-    {
-     "address": "3011 Ventura Ave",
-     "plan": "The Stanford",
-     "price": 424914,
-     "priceText": "$424,914",
-     "sqft": 2264,
-     "sqftText": "2,264",
-     "beds": 4,
-     "baths": 3,
-     "ppsf": 188,
-     "ready": true,
-     "moveIn": "2026-11",
-     "moveInText": "Ready now",
-     "reduction": null,
-     "reductionText": null,
-     "firstSeen": "2026-12-01",
-     "firstSeenText": "Dec 1, 2026",
-     "sinceTrackingStart": false,
-     "daysTracked": 13,
-     "priceChanges": 0,
-     "firstPrice": 424914,
-     "firstPriceText": "$424,914",
-     "cutTotal": null,
-     "cutTotalText": null,
-     "builderUrl": "https://www.goodallhomes.com/homes/nashville-area/white-house-tn/moss-farm/3011-ventura-ave",
-     "builderUrlExact": true,
-     "lastChangeText": null
-    },
     {
      "address": "2163 Layla Lane",
      "plan": "The Heartland",
-     "price": 429637,
-     "priceText": "$429,637",
+     "price": 399937,
+     "priceText": "$399,937",
      "sqft": 2220,
      "sqftText": "2,220",
      "beds": 3,
      "baths": 2,
-     "ppsf": 194,
+     "ppsf": 180,
      "ready": true,
      "moveIn": "2026-08",
      "moveInText": "Ready now",
-     "reduction": 37000,
-     "reductionText": "$37,000",
+     "reduction": 66700,
+     "reductionText": "$66,700",
      "firstSeen": "2026-08-20",
      "firstSeenText": "Aug 20, 2026",
      "sinceTrackingStart": true,
-     "daysTracked": 116,
-     "priceChanges": 4,
+     "daysTracked": 130,
+     "priceChanges": 5,
      "firstPrice": 451242,
      "firstPriceText": "$451,242",
-     "cutTotal": 25000,
-     "cutTotalText": "$25,000",
+     "cutTotal": 54700,
+     "cutTotalText": "$54,700",
      "builderUrl": "https://www.goodallhomes.com/homes/nashville-area/white-house-tn/moss-farm/2163-layla-lane",
      "builderUrlExact": true,
-     "lastChangeText": "Cut $10,000 on Nov 20, 2026"
+     "lastChangeText": "Cut $29,700 on Dec 17, 2026"
     },
     {
      "address": "2213 Layla Lane",
@@ -5239,7 +4653,7 @@
      "firstSeen": "2026-08-20",
      "firstSeenText": "Aug 20, 2026",
      "sinceTrackingStart": true,
-     "daysTracked": 116,
+     "daysTracked": 130,
      "priceChanges": 4,
      "firstPrice": 489594,
      "firstPriceText": "$489,594",
@@ -5267,7 +4681,7 @@
      "firstSeen": "2026-08-20",
      "firstSeenText": "Aug 20, 2026",
      "sinceTrackingStart": true,
-     "daysTracked": 116,
+     "daysTracked": 130,
      "priceChanges": 3,
      "firstPrice": 459647,
      "firstPriceText": "$459,647",
@@ -5276,6 +4690,34 @@
      "builderUrl": "https://www.goodallhomes.com/homes/nashville-area/white-house-tn/moss-farm/2098-layla-ln",
      "builderUrlExact": true,
      "lastChangeText": "Cut $7,000 on Nov 20, 2026"
+    },
+    {
+     "address": "3011 Ventura Ave",
+     "plan": "The Stanford",
+     "price": 449914,
+     "priceText": "$449,914",
+     "sqft": 2264,
+     "sqftText": "2,264",
+     "beds": 4,
+     "baths": 3,
+     "ppsf": 199,
+     "ready": true,
+     "moveIn": "2026-11",
+     "moveInText": "Ready now",
+     "reduction": null,
+     "reductionText": null,
+     "firstSeen": "2026-12-01",
+     "firstSeenText": "Dec 1, 2026",
+     "sinceTrackingStart": false,
+     "daysTracked": 27,
+     "priceChanges": 1,
+     "firstPrice": 424914,
+     "firstPriceText": "$424,914",
+     "cutTotal": null,
+     "cutTotalText": null,
+     "builderUrl": "https://www.goodallhomes.com/homes/nashville-area/white-house-tn/moss-farm/3011-ventura-ave",
+     "builderUrlExact": true,
+     "lastChangeText": "Raised $25,000 on Dec 16, 2026"
     },
     {
      "address": "2076 Layla Ln",
@@ -5295,7 +4737,7 @@
      "firstSeen": "2026-08-20",
      "firstSeenText": "Aug 20, 2026",
      "sinceTrackingStart": true,
-     "daysTracked": 116,
+     "daysTracked": 130,
      "priceChanges": 2,
      "firstPrice": 481370,
      "firstPriceText": "$481,370",
@@ -5323,7 +4765,7 @@
      "firstSeen": "2026-08-20",
      "firstSeenText": "Aug 20, 2026",
      "sinceTrackingStart": true,
-     "daysTracked": 116,
+     "daysTracked": 130,
      "priceChanges": 3,
      "firstPrice": 514288,
      "firstPriceText": "$514,288",
@@ -5506,79 +4948,79 @@
    ],
    "events": [
     {
-     "date": "2026-12-05",
-     "dateText": "Dec 5, 2026",
-     "summary": "Incentive ended: “NEW FLOORPLAN!!”",
+     "date": "2026-12-17",
+     "dateText": "Dec 17, 2026",
+     "summary": "Incentive ended: “Special Price!! — Reduced by $37k + $10k in Closing Costs!*”",
      "type": "incentive_removed"
     },
     {
-     "date": "2026-12-05",
-     "dateText": "Dec 5, 2026",
-     "summary": "Incentive ended: “Special Price!! — Reduced by $15k + $15k Closing Costs!!*”",
+     "date": "2026-12-17",
+     "dateText": "Dec 17, 2026",
+     "summary": "Incentive ended: “Ask about 2.99% Rate*!”",
      "type": "incentive_removed"
     },
     {
-     "date": "2026-12-05",
-     "dateText": "Dec 5, 2026",
-     "summary": "Incentive ended: “+ $15K Closing Costs!”",
+     "date": "2026-12-17",
+     "dateText": "Dec 17, 2026",
+     "summary": "Incentive ended: “Special Price!! — Reduced by $52k + $10k in Closing Costs*”",
      "type": "incentive_removed"
     },
     {
-     "date": "2026-12-05",
-     "dateText": "Dec 5, 2026",
-     "summary": "Incentive ended: “Special Price!! — Reduced by $15,000!!*”",
-     "type": "incentive_removed"
-    },
-    {
-     "date": "2026-12-05",
-     "dateText": "Dec 5, 2026",
-     "summary": "New incentive: “+ $10K in Closing Costs!”",
+     "date": "2026-12-17",
+     "dateText": "Dec 17, 2026",
+     "summary": "New incentive: “Special Price!! — Reduced by $37k + $5k in Closing Costs!*”",
      "type": "new_incentive"
     },
     {
-     "date": "2026-12-05",
-     "dateText": "Dec 5, 2026",
-     "summary": "New incentive: “Special Price!! — Reduced by $27,000!!*”",
+     "date": "2026-12-17",
+     "dateText": "Dec 17, 2026",
+     "summary": "New incentive: “+ $5K Closing Costs!”",
      "type": "new_incentive"
     },
     {
-     "date": "2026-12-05",
-     "dateText": "Dec 5, 2026",
-     "summary": "New incentive: “+ $10K Closing Costs!”",
+     "date": "2026-12-17",
+     "dateText": "Dec 17, 2026",
+     "summary": "New incentive: “Special Price!! — Reduced by $66,700”",
      "type": "new_incentive"
     },
     {
-     "date": "2026-12-05",
-     "dateText": "Dec 5, 2026",
-     "summary": "New incentive: “Special Price!! — Reduced by $34,000!!*”",
+     "date": "2026-12-17",
+     "dateText": "Dec 17, 2026",
+     "summary": "New incentive: “+ 2-1 Rate Buydown!*”",
      "type": "new_incentive"
     },
     {
-     "date": "2026-12-05",
-     "dateText": "Dec 5, 2026",
-     "summary": "Top of range fell ($518,783 → $499,783)",
-     "type": "price_ceiling_change"
+     "date": "2026-12-17",
+     "dateText": "Dec 17, 2026",
+     "summary": "New incentive: “Special Price!! — Reduced by $52k + $5k in Closing Costs*”",
+     "type": "new_incentive"
     },
     {
-     "date": "2026-11-20",
-     "dateText": "Nov 20, 2026",
-     "summary": "Incentive ended: “Ask about 5.49% Rate*”",
-     "type": "incentive_removed"
+     "date": "2026-12-17",
+     "dateText": "Dec 17, 2026",
+     "summary": "Deepest price cut grew ($52,000 → $66,700)",
+     "type": "incentive_deepened"
+    },
+    {
+     "date": "2026-12-17",
+     "dateText": "Dec 17, 2026",
+     "summary": "Starting price dropped $29,700 ($429,637 → $399,937)",
+     "type": "price_drop"
     }
    ],
-   "changeText": "-2.6%",
+   "changeText": "-8.3%",
    "faq": [
     {
      "q": "How much do homes cost in Moss Farm?",
-     "a": "As of Dec 14, 2026, Goodall Homes advertises homes in Moss Farm from $424,914 to $499,783. The starting price has changed 10 times since Aug 20, 2026, when it was $436,263 (-2.6%)."
+     "a": "As of Dec 28, 2026, Goodall Homes advertises homes in Moss Farm from $399,937 to $499,783. The starting price has changed 12 times since Aug 20, 2026, when it was $436,263 (-8.3%)."
     },
     {
      "q": "Are there move-in ready homes in Moss Farm?",
-     "a": "Goodall Homes lists 6 quick move-in homes in Moss Farm, 6 of them ready now. The lowest-priced is 3011 Ventura Ave at $424,914."
+     "a": "Goodall Homes lists 6 quick move-in homes in Moss Farm, 6 of them ready now. The lowest-priced is 2163 Layla Lane at $399,937."
     },
     {
      "q": "Does Goodall Homes offer incentives at Moss Farm?",
-     "a": "Yes. As of Dec 14, 2026, the largest price reduction Goodall Homes advertises on a home in Moss Farm is $52,000. Incentives change often and may depend on using the builder's preferred lender, so confirm the terms in writing."
+     "a": "Yes. As of Dec 28, 2026, the largest price reduction Goodall Homes advertises on a home in Moss Farm is $66,700. Incentives change often and may depend on using the builder's preferred lender, so confirm the terms in writing."
     },
     {
      "q": "Where is Moss Farm?",
@@ -5606,8 +5048,8 @@
    "firstEverText": "Jun 15, 2026",
    "isNew": false,
    "listed": true,
-   "lastSeen": "2026-12-14",
-   "lastSeenText": "Dec 14, 2026",
+   "lastSeen": "2026-12-28",
+   "lastSeenText": "Dec 28, 2026",
    "trackedSince": "2026-06-15",
    "trackedSinceText": "Jun 15, 2026",
    "sourceUrl": "https://www.lgihomes.com/tennessee/nashville/springbrook-reserve",
@@ -5641,7 +5083,7 @@
      459900
     ],
     [
-     "2026-12-14",
+     "2026-12-28",
      459900
     ]
    ],
@@ -5757,15 +5199,15 @@
    "faq": [
     {
      "q": "How much do homes cost in Springbrook Reserve?",
-     "a": "As of Dec 14, 2026, LGI Homes advertises homes in Springbrook Reserve from $459,900 to $576,900. It hasn't changed since we started tracking it on Aug 19, 2026."
+     "a": "As of Dec 28, 2026, LGI Homes advertises homes in Springbrook Reserve from $459,900 to $576,900. It hasn't changed since we started tracking it on Aug 19, 2026."
     },
     {
      "q": "Are there move-in ready homes in Springbrook Reserve?",
-     "a": "Not as of Dec 14, 2026. LGI Homes isn't advertising any quick move-in homes in Springbrook Reserve; buyers would build one of its 7 floor plans."
+     "a": "Not as of Dec 28, 2026. LGI Homes isn't advertising any quick move-in homes in Springbrook Reserve; buyers would build one of its 7 floor plans."
     },
     {
      "q": "Does LGI Homes offer incentives at Springbrook Reserve?",
-     "a": "As of Dec 14, 2026, LGI Homes isn't advertising a dollar price reduction on homes in Springbrook Reserve. Builders can still negotiate or offer closing-cost help, so it's worth asking."
+     "a": "As of Dec 28, 2026, LGI Homes isn't advertising a dollar price reduction on homes in Springbrook Reserve. Builders can still negotiate or offer closing-cost help, so it's worth asking."
     },
     {
      "q": "Where is Springbrook Reserve?",
@@ -5793,8 +5235,8 @@
    "firstEverText": "Jun 15, 2026",
    "isNew": false,
    "listed": true,
-   "lastSeen": "2026-12-14",
-   "lastSeenText": "Dec 14, 2026",
+   "lastSeen": "2026-12-28",
+   "lastSeenText": "Dec 28, 2026",
    "trackedSince": "2026-06-15",
    "trackedSinceText": "Jun 15, 2026",
    "sourceUrl": "https://www.ryanhomes.com/retreatatbridlecreek",
@@ -5852,7 +5294,7 @@
      419990
     ],
     [
-     "2026-12-14",
+     "2026-12-28",
      419990
     ]
    ],
@@ -5876,7 +5318,7 @@
      "firstSeen": "2026-12-09",
      "firstSeenText": "Dec 9, 2026",
      "sinceTrackingStart": false,
-     "daysTracked": 5,
+     "daysTracked": 19,
      "priceChanges": 0,
      "firstPrice": 469015,
      "firstPriceText": "$469,015",
@@ -6003,7 +5445,7 @@
    "faq": [
     {
      "q": "How much do homes cost in The Retreat at Bridle Creek?",
-     "a": "As of Dec 14, 2026, Ryan Homes advertises homes in The Retreat at Bridle Creek from $419,990 to $467,990. The starting price has changed 6 times since Jun 15, 2026, when it was $409,990 (+2.4%)."
+     "a": "As of Dec 28, 2026, Ryan Homes advertises homes in The Retreat at Bridle Creek from $419,990 to $467,990. The starting price has changed 6 times since Jun 15, 2026, when it was $409,990 (+2.4%)."
     },
     {
      "q": "Are there move-in ready homes in The Retreat at Bridle Creek?",
@@ -6011,7 +5453,7 @@
     },
     {
      "q": "Does Ryan Homes offer incentives at The Retreat at Bridle Creek?",
-     "a": "As of Dec 14, 2026, Ryan Homes isn't advertising a dollar price reduction on homes in The Retreat at Bridle Creek. Builders can still negotiate or offer closing-cost help, so it's worth asking."
+     "a": "As of Dec 28, 2026, Ryan Homes isn't advertising a dollar price reduction on homes in The Retreat at Bridle Creek. Builders can still negotiate or offer closing-cost help, so it's worth asking."
     },
     {
      "q": "Where is The Retreat at Bridle Creek?",
@@ -6039,8 +5481,8 @@
    "firstEverText": "Dec 10, 2026",
    "isNew": false,
    "listed": true,
-   "lastSeen": "2026-12-14",
-   "lastSeenText": "Dec 14, 2026",
+   "lastSeen": "2026-12-28",
+   "lastSeenText": "Dec 28, 2026",
    "trackedSince": "2026-12-10",
    "trackedSinceText": "Dec 10, 2026",
    "sourceUrl": "https://www.buildnorfleet.com/communities/white-house-tn/the-tate-reserve",
@@ -6074,7 +5516,7 @@
      849990
     ],
     [
-     "2026-12-14",
+     "2026-12-28",
      849990
     ]
    ],
@@ -6098,7 +5540,7 @@
      "firstSeen": "2026-12-10",
      "firstSeenText": "Dec 10, 2026",
      "sinceTrackingStart": true,
-     "daysTracked": 4,
+     "daysTracked": 18,
      "priceChanges": 0,
      "firstPrice": 899990,
      "firstPriceText": "$899,990",
@@ -6126,7 +5568,7 @@
      "firstSeen": "2026-12-10",
      "firstSeenText": "Dec 10, 2026",
      "sinceTrackingStart": true,
-     "daysTracked": 4,
+     "daysTracked": 18,
      "priceChanges": 0,
      "firstPrice": 899990,
      "firstPriceText": "$899,990",
@@ -6168,7 +5610,7 @@
    "faq": [
     {
      "q": "How much do homes cost in The Tate Reserve?",
-     "a": "As of Dec 14, 2026, Norfleet Builders advertises homes in The Tate Reserve from $849,990 to $949,990. It hasn't changed since we started tracking it on Dec 10, 2026."
+     "a": "As of Dec 28, 2026, Norfleet Builders advertises homes in The Tate Reserve from $849,990 to $949,990. It hasn't changed since we started tracking it on Dec 10, 2026."
     },
     {
      "q": "Are there move-in ready homes in The Tate Reserve?",
@@ -6176,7 +5618,7 @@
     },
     {
      "q": "Does Norfleet Builders offer incentives at The Tate Reserve?",
-     "a": "As of Dec 14, 2026, Norfleet Builders isn't advertising a dollar price reduction on homes in The Tate Reserve. Builders can still negotiate or offer closing-cost help, so it's worth asking."
+     "a": "As of Dec 28, 2026, Norfleet Builders isn't advertising a dollar price reduction on homes in The Tate Reserve. Builders can still negotiate or offer closing-cost help, so it's worth asking."
     },
     {
      "q": "Where is The Tate Reserve?",
@@ -6186,6 +5628,221 @@
      "q": "Can I use my own real estate agent at The Tate Reserve?",
      "a": "Usually yes, but many builders require your agent to come with you, or be registered, on your first visit. The on-site sales team represents the builder. I'm John Crowder, a Realtor with SixOneFive Real Estate Advisors, and I represent buyers in new construction north of Nashville.",
      "link": "/blog/do-i-need-agent-buying-new-construction-middle-tennessee/"
+    }
+   ]
+  },
+  {
+   "id": "lennar-avery-trace",
+   "slug": "avery-trace",
+   "name": "Avery Trace",
+   "builder": "Lennar",
+   "builderSlug": "lennar",
+   "local": false,
+   "city": "Gallatin",
+   "county": "Sumner",
+   "status": "No longer listed",
+   "comingSoon": false,
+   "firstEver": "2026-06-15",
+   "firstEverText": "Jun 15, 2026",
+   "isNew": false,
+   "listed": false,
+   "lastSeen": "2026-12-17",
+   "lastSeenText": "Dec 17, 2026",
+   "trackedSince": "2026-06-15",
+   "trackedSinceText": "Jun 15, 2026",
+   "sourceUrl": "https://www.lennar.com/new-homes/tennessee/nashville/gallatin/avery-trace",
+   "priceFrom": null,
+   "priceFromText": null,
+   "priceTo": null,
+   "priceToText": null,
+   "firstPrice": 424990,
+   "firstPriceText": "$424,990",
+   "firstPriceDate": "2026-06-15",
+   "firstPriceDateText": "Jun 15, 2026",
+   "lastPriceText": "$419,990",
+   "changePct": null,
+   "sqftMin": 1673,
+   "sqftMax": 2769,
+   "sqftText": "1,673–2,769",
+   "hoa": null,
+   "hoaText": null,
+   "available": 0,
+   "readyNow": 0,
+   "incentive": null,
+   "incentiveText": null,
+   "salesOffice": null,
+   "priceHistory": [
+    [
+     "2026-06-15",
+     424990
+    ],
+    [
+     "2026-06-23",
+     399990
+    ],
+    [
+     "2026-07-21",
+     439000
+    ],
+    [
+     "2026-08-22",
+     439990
+    ],
+    [
+     "2026-09-11",
+     419990
+    ],
+    [
+     "2026-10-08",
+     329990
+    ],
+    [
+     "2026-10-13",
+     319990
+    ],
+    [
+     "2026-10-20",
+     299990
+    ],
+    [
+     "2026-10-27",
+     419990
+    ],
+    [
+     "2026-12-17",
+     419990
+    ]
+   ],
+   "priceChangeCount": 8,
+   "homes": [],
+   "plans": [],
+   "events": [
+    {
+     "date": "2026-12-14",
+     "dateText": "Dec 14, 2026",
+     "summary": "Deepest price cut shrank ($35,995 → $25,995)",
+     "type": "incentive_eased"
+    },
+    {
+     "date": "2026-12-13",
+     "dateText": "Dec 13, 2026",
+     "summary": "Top of range rose ($429,990 → $439,990)",
+     "type": "price_ceiling_change"
+    },
+    {
+     "date": "2026-12-06",
+     "dateText": "Dec 6, 2026",
+     "summary": "1 fewer home available (2 → 1)",
+     "type": "inventory_down"
+    },
+    {
+     "date": "2026-12-06",
+     "dateText": "Dec 6, 2026",
+     "summary": "Top of range fell ($439,990 → $429,990)",
+     "type": "price_ceiling_change"
+    },
+    {
+     "date": "2026-11-10",
+     "dateText": "Nov 10, 2026",
+     "summary": "Deepest price cut shrank ($49,000 → $35,995)",
+     "type": "incentive_eased"
+    },
+    {
+     "date": "2026-11-10",
+     "dateText": "Nov 10, 2026",
+     "summary": "1 fewer home available (4 → 3)",
+     "type": "inventory_down"
+    },
+    {
+     "date": "2026-11-04",
+     "dateText": "Nov 4, 2026",
+     "summary": "1 fewer home available (5 → 4)",
+     "type": "inventory_down"
+    },
+    {
+     "date": "2026-11-04",
+     "dateText": "Nov 4, 2026",
+     "summary": "Top of range fell ($459,990 → $449,990)",
+     "type": "price_ceiling_change"
+    },
+    {
+     "date": "2026-10-31",
+     "dateText": "Oct 31, 2026",
+     "summary": "1 new move-in-ready home(s) (4 → 5)",
+     "type": "new_move_in_ready"
+    },
+    {
+     "date": "2026-10-31",
+     "dateText": "Oct 31, 2026",
+     "summary": "1 more home available (4 → 5)",
+     "type": "inventory_up"
+    }
+   ],
+   "changeText": null,
+   "faq": [
+    {
+     "q": "Is Avery Trace still selling homes?",
+     "a": "Lennar no longer lists Avery Trace on its website; we last saw it on Dec 17, 2026. It may have sold out. Its last advertised starting price was $419,990."
+    }
+   ]
+  },
+  {
+   "id": "lennar-caldwell-place",
+   "slug": "caldwell-place",
+   "name": "Caldwell Place",
+   "builder": "Lennar",
+   "builderSlug": "lennar",
+   "local": false,
+   "city": "Gallatin",
+   "county": "Sumner",
+   "status": "No longer listed",
+   "comingSoon": false,
+   "firstEver": "2026-06-15",
+   "firstEverText": "Jun 15, 2026",
+   "isNew": false,
+   "listed": false,
+   "lastSeen": "2026-12-17",
+   "lastSeenText": "Dec 17, 2026",
+   "trackedSince": "2026-06-15",
+   "trackedSinceText": "Jun 15, 2026",
+   "sourceUrl": "https://www.lennar.com/new-homes/tennessee/nashville/gallatin/caldwell-place",
+   "priceFrom": null,
+   "priceFromText": null,
+   "priceTo": null,
+   "priceToText": null,
+   "firstPrice": null,
+   "firstPriceText": null,
+   "firstPriceDate": null,
+   "firstPriceDateText": null,
+   "lastPriceText": null,
+   "changePct": null,
+   "sqftMin": 1691,
+   "sqftMax": 1775,
+   "sqftText": "1,691–1,775",
+   "hoa": null,
+   "hoaText": null,
+   "available": 0,
+   "readyNow": 0,
+   "incentive": null,
+   "incentiveText": null,
+   "salesOffice": null,
+   "priceHistory": [],
+   "priceChangeCount": 0,
+   "homes": [],
+   "plans": [],
+   "events": [
+    {
+     "date": "2026-08-22",
+     "dateText": "Aug 22, 2026",
+     "summary": "New community listed: Caldwell Place (Gallatin)",
+     "type": "new_community"
+    }
+   ],
+   "changeText": null,
+   "faq": [
+    {
+     "q": "Is Caldwell Place still selling homes?",
+     "a": "Lennar no longer lists Caldwell Place on its website; we last saw it on Dec 17, 2026. It may have sold out."
     }
    ]
   },
@@ -6384,6 +6041,161 @@
      "a": "Lennar no longer lists Parkside Estates on its website; we last saw it on Nov 13, 2026. It may have sold out. Its last advertised starting price was $299,990."
     }
    ]
+  },
+  {
+   "id": "lennar-blackwood-farms",
+   "slug": "blackwood-farms",
+   "name": "Blackwood Farms",
+   "builder": "Lennar",
+   "builderSlug": "lennar",
+   "local": false,
+   "city": "Springfield",
+   "county": "Robertson",
+   "status": "No longer listed",
+   "comingSoon": false,
+   "firstEver": "2026-06-15",
+   "firstEverText": "Jun 15, 2026",
+   "isNew": false,
+   "listed": false,
+   "lastSeen": "2026-12-17",
+   "lastSeenText": "Dec 17, 2026",
+   "trackedSince": "2026-06-15",
+   "trackedSinceText": "Jun 15, 2026",
+   "sourceUrl": "https://www.lennar.com/new-homes/tennessee/nashville/springfield/blackwood-farms",
+   "priceFrom": null,
+   "priceFromText": null,
+   "priceTo": null,
+   "priceToText": null,
+   "firstPrice": 414990,
+   "firstPriceText": "$414,990",
+   "firstPriceDate": "2026-09-25",
+   "firstPriceDateText": "Sep 25, 2026",
+   "lastPriceText": "$369,990",
+   "changePct": null,
+   "sqftMin": 1673,
+   "sqftMax": 2769,
+   "sqftText": "1,673–2,769",
+   "hoa": null,
+   "hoaText": null,
+   "available": 0,
+   "readyNow": 0,
+   "incentive": null,
+   "incentiveText": null,
+   "salesOffice": null,
+   "priceHistory": [
+    [
+     "2026-09-25",
+     414990
+    ],
+    [
+     "2026-09-30",
+     469990
+    ],
+    [
+     "2026-10-20",
+     462990
+    ],
+    [
+     "2026-11-09",
+     399990
+    ],
+    [
+     "2026-11-10",
+     462990
+    ],
+    [
+     "2026-11-24",
+     399990
+    ],
+    [
+     "2026-12-04",
+     462990
+    ],
+    [
+     "2026-12-10",
+     399990
+    ],
+    [
+     "2026-12-16",
+     369990
+    ],
+    [
+     "2026-12-17",
+     369990
+    ]
+   ],
+   "priceChangeCount": 8,
+   "homes": [],
+   "plans": [],
+   "events": [
+    {
+     "date": "2026-12-16",
+     "dateText": "Dec 16, 2026",
+     "summary": "Deepest price cut grew ($55,000 → $85,000)",
+     "type": "incentive_deepened"
+    },
+    {
+     "date": "2026-12-16",
+     "dateText": "Dec 16, 2026",
+     "summary": "Top of range fell ($484,990 → $434,990)",
+     "type": "price_ceiling_change"
+    },
+    {
+     "date": "2026-12-16",
+     "dateText": "Dec 16, 2026",
+     "summary": "Starting price dropped $30,000 ($399,990 → $369,990)",
+     "type": "price_drop"
+    },
+    {
+     "date": "2026-12-12",
+     "dateText": "Dec 12, 2026",
+     "summary": "1 new move-in-ready home(s) (3 → 4)",
+     "type": "new_move_in_ready"
+    },
+    {
+     "date": "2026-12-12",
+     "dateText": "Dec 12, 2026",
+     "summary": "1 more home available (3 → 4)",
+     "type": "inventory_up"
+    },
+    {
+     "date": "2026-12-10",
+     "dateText": "Dec 10, 2026",
+     "summary": "Deepest price cut grew ($30,995 → $55,000)",
+     "type": "incentive_deepened"
+    },
+    {
+     "date": "2026-12-10",
+     "dateText": "Dec 10, 2026",
+     "summary": "1 new move-in-ready home(s) (2 → 3)",
+     "type": "new_move_in_ready"
+    },
+    {
+     "date": "2026-12-10",
+     "dateText": "Dec 10, 2026",
+     "summary": "1 more home available (2 → 3)",
+     "type": "inventory_up"
+    },
+    {
+     "date": "2026-12-10",
+     "dateText": "Dec 10, 2026",
+     "summary": "Starting price dropped $63,000 ($462,990 → $399,990)",
+     "type": "price_drop"
+    },
+    {
+     "date": "2026-11-10",
+     "dateText": "Nov 10, 2026",
+     "summary": "Deepest price cut shrank ($55,000 → $30,995)",
+     "type": "incentive_eased"
+    }
+   ],
+   "changeText": null,
+   "faq": [
+    {
+     "q": "Is Blackwood Farms still selling homes?",
+     "a": "Lennar no longer lists Blackwood Farms on its website; we last saw it on Dec 17, 2026. It may have sold out. Its last advertised starting price was $369,990."
+    }
+   ]
   }
  ],
  "homes": [
@@ -6405,7 +6217,7 @@
    "firstSeen": "2026-11-10",
    "firstSeenText": "Nov 10, 2026",
    "sinceTrackingStart": false,
-   "daysTracked": 34,
+   "daysTracked": 48,
    "priceChanges": 0,
    "firstPrice": 285000,
    "firstPriceText": "$285,000",
@@ -6422,38 +6234,38 @@
    "city": "Goodlettsville"
   },
   {
-   "address": "2026 Mossy Creek Hollow Lane",
-   "plan": "Ironwood",
-   "price": 399990,
-   "priceText": "$399,990",
-   "sqft": 2460,
-   "sqftText": "2,460",
-   "beds": 5,
-   "baths": 3,
-   "ppsf": 163,
+   "address": "2163 Layla Lane",
+   "plan": "The Heartland",
+   "price": 399937,
+   "priceText": "$399,937",
+   "sqft": 2220,
+   "sqftText": "2,220",
+   "beds": 3,
+   "baths": 2,
+   "ppsf": 180,
    "ready": true,
-   "moveIn": null,
+   "moveIn": "2026-08",
    "moveInText": "Ready now",
-   "reduction": 55000,
-   "reductionText": "$55,000",
-   "firstSeen": "2026-11-09",
-   "firstSeenText": "Nov 9, 2026",
-   "sinceTrackingStart": false,
-   "daysTracked": 35,
-   "priceChanges": 0,
-   "firstPrice": 399990,
-   "firstPriceText": "$399,990",
-   "cutTotal": null,
-   "cutTotalText": null,
-   "builderUrl": "https://www.lennar.com/new-homes/tennessee/nashville/springfield/blackwood-farms",
-   "builderUrlExact": false,
-   "lastChangeText": null,
-   "community": "Blackwood Farms",
-   "communitySlug": "blackwood-farms",
-   "builder": "Lennar",
-   "builderSlug": "lennar",
+   "reduction": 66700,
+   "reductionText": "$66,700",
+   "firstSeen": "2026-08-20",
+   "firstSeenText": "Aug 20, 2026",
+   "sinceTrackingStart": true,
+   "daysTracked": 130,
+   "priceChanges": 5,
+   "firstPrice": 451242,
+   "firstPriceText": "$451,242",
+   "cutTotal": 54700,
+   "cutTotalText": "$54,700",
+   "builderUrl": "https://www.goodallhomes.com/homes/nashville-area/white-house-tn/moss-farm/2163-layla-lane",
+   "builderUrlExact": true,
+   "lastChangeText": "Cut $29,700 on Dec 17, 2026",
+   "community": "Moss Farm",
+   "communitySlug": "moss-farm",
+   "builder": "Goodall Homes",
+   "builderSlug": "goodall-homes",
    "local": false,
-   "city": "Springfield"
+   "city": "White House"
   },
   {
    "address": "441 Charlie Place",
@@ -6473,7 +6285,7 @@
    "firstSeen": "2026-09-22",
    "firstSeenText": "Sep 22, 2026",
    "sinceTrackingStart": false,
-   "daysTracked": 83,
+   "daysTracked": 97,
    "priceChanges": 1,
    "firstPrice": 440476,
    "firstPriceText": "$440,476",
@@ -6484,108 +6296,6 @@
    "lastChangeText": "Cut $16,205 on Dec 12, 2026",
    "community": "Dorris Farm at Willow Springs",
    "communitySlug": "dorris-farm-at-willow-springs",
-   "builder": "Goodall Homes",
-   "builderSlug": "goodall-homes",
-   "local": false,
-   "city": "White House"
-  },
-  {
-   "address": "3011 Ventura Ave",
-   "plan": "The Stanford",
-   "price": 424914,
-   "priceText": "$424,914",
-   "sqft": 2264,
-   "sqftText": "2,264",
-   "beds": 4,
-   "baths": 3,
-   "ppsf": 188,
-   "ready": true,
-   "moveIn": "2026-11",
-   "moveInText": "Ready now",
-   "reduction": null,
-   "reductionText": null,
-   "firstSeen": "2026-12-01",
-   "firstSeenText": "Dec 1, 2026",
-   "sinceTrackingStart": false,
-   "daysTracked": 13,
-   "priceChanges": 0,
-   "firstPrice": 424914,
-   "firstPriceText": "$424,914",
-   "cutTotal": null,
-   "cutTotalText": null,
-   "builderUrl": "https://www.goodallhomes.com/homes/nashville-area/white-house-tn/moss-farm/3011-ventura-ave",
-   "builderUrlExact": true,
-   "lastChangeText": null,
-   "community": "Moss Farm",
-   "communitySlug": "moss-farm",
-   "builder": "Goodall Homes",
-   "builderSlug": "goodall-homes",
-   "local": false,
-   "city": "White House"
-  },
-  {
-   "address": "2036 Mossy Creek Hollow Lane",
-   "plan": "Ironwood",
-   "price": 424990,
-   "priceText": "$424,990",
-   "sqft": 2460,
-   "sqftText": "2,460",
-   "beds": 5,
-   "baths": 3,
-   "ppsf": 173,
-   "ready": true,
-   "moveIn": null,
-   "moveInText": "Ready now",
-   "reduction": 32000,
-   "reductionText": "$32,000",
-   "firstSeen": "2026-11-26",
-   "firstSeenText": "Nov 26, 2026",
-   "sinceTrackingStart": false,
-   "daysTracked": 18,
-   "priceChanges": 0,
-   "firstPrice": 424990,
-   "firstPriceText": "$424,990",
-   "cutTotal": null,
-   "cutTotalText": null,
-   "builderUrl": "https://www.lennar.com/new-homes/tennessee/nashville/springfield/blackwood-farms",
-   "builderUrlExact": false,
-   "lastChangeText": null,
-   "community": "Blackwood Farms",
-   "communitySlug": "blackwood-farms",
-   "builder": "Lennar",
-   "builderSlug": "lennar",
-   "local": false,
-   "city": "Springfield"
-  },
-  {
-   "address": "2163 Layla Lane",
-   "plan": "The Heartland",
-   "price": 429637,
-   "priceText": "$429,637",
-   "sqft": 2220,
-   "sqftText": "2,220",
-   "beds": 3,
-   "baths": 2,
-   "ppsf": 194,
-   "ready": true,
-   "moveIn": "2026-08",
-   "moveInText": "Ready now",
-   "reduction": 37000,
-   "reductionText": "$37,000",
-   "firstSeen": "2026-08-20",
-   "firstSeenText": "Aug 20, 2026",
-   "sinceTrackingStart": true,
-   "daysTracked": 116,
-   "priceChanges": 4,
-   "firstPrice": 451242,
-   "firstPriceText": "$451,242",
-   "cutTotal": 25000,
-   "cutTotalText": "$25,000",
-   "builderUrl": "https://www.goodallhomes.com/homes/nashville-area/white-house-tn/moss-farm/2163-layla-lane",
-   "builderUrlExact": true,
-   "lastChangeText": "Cut $10,000 on Nov 20, 2026",
-   "community": "Moss Farm",
-   "communitySlug": "moss-farm",
    "builder": "Goodall Homes",
    "builderSlug": "goodall-homes",
    "local": false,
@@ -6609,15 +6319,15 @@
    "firstSeen": "2026-08-20",
    "firstSeenText": "Aug 20, 2026",
    "sinceTrackingStart": true,
-   "daysTracked": 116,
-   "priceChanges": 2,
+   "daysTracked": 130,
+   "priceChanges": 3,
    "firstPrice": 457569,
    "firstPriceText": "$457,569",
-   "cutTotal": 25120,
-   "cutTotalText": "$25,120",
+   "cutTotal": 31120,
+   "cutTotalText": "$31,120",
    "builderUrl": "https://www.goodallhomes.com/homes/nashville-area/white-house-tn/dorris-farm-at-willow-springs/176-yuma-lane",
    "builderUrlExact": true,
-   "lastChangeText": "Raised $3,270 on Nov 19, 2026",
+   "lastChangeText": "Cut $6,000 on Dec 24, 2026",
    "community": "Dorris Farm at Willow Springs",
    "communitySlug": "dorris-farm-at-willow-springs",
    "builder": "Goodall Homes",
@@ -6643,7 +6353,7 @@
    "firstSeen": "2026-08-20",
    "firstSeenText": "Aug 20, 2026",
    "sinceTrackingStart": true,
-   "daysTracked": 116,
+   "daysTracked": 130,
    "priceChanges": 4,
    "firstPrice": 489594,
    "firstPriceText": "$489,594",
@@ -6677,7 +6387,7 @@
    "firstSeen": "2026-08-20",
    "firstSeenText": "Aug 20, 2026",
    "sinceTrackingStart": true,
-   "daysTracked": 116,
+   "daysTracked": 130,
    "priceChanges": 3,
    "firstPrice": 459647,
    "firstPriceText": "$459,647",
@@ -6692,40 +6402,6 @@
    "builderSlug": "goodall-homes",
    "local": false,
    "city": "White House"
-  },
-  {
-   "address": "253 Dante Drive",
-   "plan": "Mayflower",
-   "price": 439990,
-   "priceText": "$439,990",
-   "sqft": 2488,
-   "sqftText": "2,488",
-   "beds": 4,
-   "baths": 3,
-   "ppsf": 177,
-   "ready": true,
-   "moveIn": null,
-   "moveInText": "Ready now",
-   "reduction": 25995,
-   "reductionText": "$25,995",
-   "firstSeen": "2026-08-28",
-   "firstSeenText": "Aug 28, 2026",
-   "sinceTrackingStart": false,
-   "daysTracked": 108,
-   "priceChanges": 7,
-   "firstPrice": 494990,
-   "firstPriceText": "$494,990",
-   "cutTotal": 65000,
-   "cutTotalText": "$65,000",
-   "builderUrl": "https://www.lennar.com/new-homes/tennessee/nashville/gallatin/avery-trace",
-   "builderUrlExact": false,
-   "lastChangeText": "Raised $10,000 on Dec 13, 2026",
-   "community": "Avery Trace",
-   "communitySlug": "avery-trace",
-   "builder": "Lennar",
-   "builderSlug": "lennar",
-   "local": false,
-   "city": "Gallatin"
   },
   {
    "address": "8238 Netterfield Drive",
@@ -6745,7 +6421,7 @@
    "firstSeen": "2026-09-11",
    "firstSeenText": "Sep 11, 2026",
    "sinceTrackingStart": false,
-   "daysTracked": 94,
+   "daysTracked": 108,
    "priceChanges": 2,
    "firstPrice": 459900,
    "firstPriceText": "$459,900",
@@ -6779,7 +6455,7 @@
    "firstSeen": "2026-08-20",
    "firstSeenText": "Aug 20, 2026",
    "sinceTrackingStart": true,
-   "daysTracked": 116,
+   "daysTracked": 130,
    "priceChanges": 1,
    "firstPrice": 459900,
    "firstPriceText": "$459,900",
@@ -6813,7 +6489,7 @@
    "firstSeen": "2026-08-20",
    "firstSeenText": "Aug 20, 2026",
    "sinceTrackingStart": true,
-   "daysTracked": 116,
+   "daysTracked": 130,
    "priceChanges": 2,
    "firstPrice": 473719,
    "firstPriceText": "$473,719",
@@ -6824,6 +6500,40 @@
    "lastChangeText": "Raised $1,195 on Nov 19, 2026",
    "community": "Dorris Farm at Willow Springs",
    "communitySlug": "dorris-farm-at-willow-springs",
+   "builder": "Goodall Homes",
+   "builderSlug": "goodall-homes",
+   "local": false,
+   "city": "White House"
+  },
+  {
+   "address": "3011 Ventura Ave",
+   "plan": "The Stanford",
+   "price": 449914,
+   "priceText": "$449,914",
+   "sqft": 2264,
+   "sqftText": "2,264",
+   "beds": 4,
+   "baths": 3,
+   "ppsf": 199,
+   "ready": true,
+   "moveIn": "2026-11",
+   "moveInText": "Ready now",
+   "reduction": null,
+   "reductionText": null,
+   "firstSeen": "2026-12-01",
+   "firstSeenText": "Dec 1, 2026",
+   "sinceTrackingStart": false,
+   "daysTracked": 27,
+   "priceChanges": 1,
+   "firstPrice": 424914,
+   "firstPriceText": "$424,914",
+   "cutTotal": null,
+   "cutTotalText": null,
+   "builderUrl": "https://www.goodallhomes.com/homes/nashville-area/white-house-tn/moss-farm/3011-ventura-ave",
+   "builderUrlExact": true,
+   "lastChangeText": "Raised $25,000 on Dec 16, 2026",
+   "community": "Moss Farm",
+   "communitySlug": "moss-farm",
    "builder": "Goodall Homes",
    "builderSlug": "goodall-homes",
    "local": false,
@@ -6847,7 +6557,7 @@
    "firstSeen": "2026-08-20",
    "firstSeenText": "Aug 20, 2026",
    "sinceTrackingStart": true,
-   "daysTracked": 116,
+   "daysTracked": 130,
    "priceChanges": 5,
    "firstPrice": 488069,
    "firstPriceText": "$488,069",
@@ -6881,7 +6591,7 @@
    "firstSeen": "2026-08-20",
    "firstSeenText": "Aug 20, 2026",
    "sinceTrackingStart": true,
-   "daysTracked": 116,
+   "daysTracked": 130,
    "priceChanges": 2,
    "firstPrice": 457286,
    "firstPriceText": "$457,286",
@@ -6896,40 +6606,6 @@
    "builderSlug": "goodall-homes",
    "local": false,
    "city": "White House"
-  },
-  {
-   "address": "3244 Dewberry Ridge Lane",
-   "plan": "Mayflower",
-   "price": 459990,
-   "priceText": "$459,990",
-   "sqft": 2476,
-   "sqftText": "2,476",
-   "beds": 4,
-   "baths": 3,
-   "ppsf": 186,
-   "ready": true,
-   "moveIn": null,
-   "moveInText": "Ready now",
-   "reduction": 33995,
-   "reductionText": "$33,995",
-   "firstSeen": "2026-11-01",
-   "firstSeenText": "Nov 1, 2026",
-   "sinceTrackingStart": false,
-   "daysTracked": 43,
-   "priceChanges": 1,
-   "firstPrice": 462990,
-   "firstPriceText": "$462,990",
-   "cutTotal": 3000,
-   "cutTotalText": "$3,000",
-   "builderUrl": "https://www.lennar.com/new-homes/tennessee/nashville/springfield/blackwood-farms",
-   "builderUrlExact": false,
-   "lastChangeText": "Cut $3,000 on Dec 13, 2026",
-   "community": "Blackwood Farms",
-   "communitySlug": "blackwood-farms",
-   "builder": "Lennar",
-   "builderSlug": "lennar",
-   "local": false,
-   "city": "Springfield"
   },
   {
    "address": "2076 Layla Ln",
@@ -6949,7 +6625,7 @@
    "firstSeen": "2026-08-20",
    "firstSeenText": "Aug 20, 2026",
    "sinceTrackingStart": true,
-   "daysTracked": 116,
+   "daysTracked": 130,
    "priceChanges": 2,
    "firstPrice": 481370,
    "firstPriceText": "$481,370",
@@ -6983,7 +6659,7 @@
    "firstSeen": "2026-08-26",
    "firstSeenText": "Aug 26, 2026",
    "sinceTrackingStart": false,
-   "daysTracked": 110,
+   "daysTracked": 124,
    "priceChanges": 1,
    "firstPrice": 475465,
    "firstPriceText": "$475,465",
@@ -7017,7 +6693,7 @@
    "firstSeen": "2026-08-20",
    "firstSeenText": "Aug 20, 2026",
    "sinceTrackingStart": true,
-   "daysTracked": 116,
+   "daysTracked": 130,
    "priceChanges": 2,
    "firstPrice": 497999,
    "firstPriceText": "$497,999",
@@ -7051,7 +6727,7 @@
    "firstSeen": "2026-08-26",
    "firstSeenText": "Aug 26, 2026",
    "sinceTrackingStart": false,
-   "daysTracked": 110,
+   "daysTracked": 124,
    "priceChanges": 2,
    "firstPrice": 484567,
    "firstPriceText": "$484,567",
@@ -7066,40 +6742,6 @@
    "builderSlug": "goodall-homes",
    "local": false,
    "city": "White House"
-  },
-  {
-   "address": "3258 Dewberry Ridge Lane",
-   "plan": "Kingston",
-   "price": 484990,
-   "priceText": "$484,990",
-   "sqft": 2769,
-   "sqftText": "2,769",
-   "beds": 5,
-   "baths": 3,
-   "ppsf": 175,
-   "ready": true,
-   "moveIn": null,
-   "moveInText": "Ready now",
-   "reduction": 30995,
-   "reductionText": "$30,995",
-   "firstSeen": "2026-11-01",
-   "firstSeenText": "Nov 1, 2026",
-   "sinceTrackingStart": false,
-   "daysTracked": 43,
-   "priceChanges": 0,
-   "firstPrice": 484990,
-   "firstPriceText": "$484,990",
-   "cutTotal": null,
-   "cutTotalText": null,
-   "builderUrl": "https://www.lennar.com/new-homes/tennessee/nashville/springfield/blackwood-farms",
-   "builderUrlExact": false,
-   "lastChangeText": null,
-   "community": "Blackwood Farms",
-   "communitySlug": "blackwood-farms",
-   "builder": "Lennar",
-   "builderSlug": "lennar",
-   "local": false,
-   "city": "Springfield"
   },
   {
    "address": "233 Hampshire Way",
@@ -7119,7 +6761,7 @@
    "firstSeen": "2026-08-20",
    "firstSeenText": "Aug 20, 2026",
    "sinceTrackingStart": true,
-   "daysTracked": 116,
+   "daysTracked": 130,
    "priceChanges": 1,
    "firstPrice": 510159,
    "firstPriceText": "$510,159",
@@ -7153,7 +6795,7 @@
    "firstSeen": "2026-08-20",
    "firstSeenText": "Aug 20, 2026",
    "sinceTrackingStart": true,
-   "daysTracked": 116,
+   "daysTracked": 130,
    "priceChanges": 1,
    "firstPrice": 493201,
    "firstPriceText": "$493,201",
@@ -7187,7 +6829,7 @@
    "firstSeen": "2026-08-20",
    "firstSeenText": "Aug 20, 2026",
    "sinceTrackingStart": true,
-   "daysTracked": 116,
+   "daysTracked": 130,
    "priceChanges": 3,
    "firstPrice": 514288,
    "firstPriceText": "$514,288",
@@ -7221,15 +6863,15 @@
    "firstSeen": "2026-12-10",
    "firstSeenText": "Dec 10, 2026",
    "sinceTrackingStart": true,
-   "daysTracked": 4,
-   "priceChanges": 0,
+   "daysTracked": 18,
+   "priceChanges": 1,
    "firstPrice": 529990,
    "firstPriceText": "$529,990",
    "cutTotal": null,
    "cutTotalText": null,
    "builderUrl": "https://www.buildnorfleet.com/homes/white-house-tn/cambria/305-trefethen-dr",
    "builderUrlExact": true,
-   "lastChangeText": null,
+   "lastChangeText": "Raised $10,000 on Dec 18, 2026",
    "community": "Cambria",
    "communitySlug": "cambria",
    "builder": "Norfleet Builders",
@@ -7255,7 +6897,7 @@
    "firstSeen": "2026-11-17",
    "firstSeenText": "Nov 17, 2026",
    "sinceTrackingStart": false,
-   "daysTracked": 27,
+   "daysTracked": 41,
    "priceChanges": 1,
    "firstPrice": 210990,
    "firstPriceText": "$210,990",
@@ -7272,49 +6914,15 @@
    "city": "White House"
   },
   {
-   "address": "Poplar plan (address not posted)",
-   "plan": "Poplar",
-   "price": 267855,
-   "priceText": "$267,855",
-   "sqft": 1442,
-   "sqftText": "1,442",
-   "beds": 3,
-   "baths": 2,
-   "ppsf": 186,
-   "ready": false,
-   "moveIn": "2027-02",
-   "moveInText": "Feb 2027",
-   "reduction": null,
-   "reductionText": null,
-   "firstSeen": "2026-12-03",
-   "firstSeenText": "Dec 3, 2026",
-   "sinceTrackingStart": false,
-   "daysTracked": 11,
-   "priceChanges": 0,
-   "firstPrice": 267855,
-   "firstPriceText": "$267,855",
-   "cutTotal": null,
-   "cutTotalText": null,
-   "builderUrl": "https://www.ryanhomes.com/new-homes/communities/10222120152604/specs/31532/tennessee/goodlettsville/bethelridgetownhomes",
-   "builderUrlExact": true,
-   "lastChangeText": null,
-   "community": "Bethel Ridge Townhomes",
-   "communitySlug": "bethel-ridge-townhomes",
-   "builder": "Ryan Homes",
-   "builderSlug": "ryan-homes",
-   "local": false,
-   "city": "Goodlettsville"
-  },
-  {
    "address": "Roxbury plan (address not posted)",
    "plan": "Roxbury",
-   "price": 268000,
-   "priceText": "$268,000",
+   "price": 277000,
+   "priceText": "$277,000",
    "sqft": 1503,
    "sqftText": "1,503",
    "beds": 3,
    "baths": 2,
-   "ppsf": 178,
+   "ppsf": 184,
    "ready": false,
    "moveIn": "2027-04",
    "moveInText": "Apr 2027",
@@ -7323,15 +6931,15 @@
    "firstSeen": "2026-09-25",
    "firstSeenText": "Sep 25, 2026",
    "sinceTrackingStart": false,
-   "daysTracked": 80,
-   "priceChanges": 1,
+   "daysTracked": 94,
+   "priceChanges": 2,
    "firstPrice": 298000,
    "firstPriceText": "$298,000",
    "cutTotal": 30000,
    "cutTotalText": "$30,000",
    "builderUrl": "https://www.ryanhomes.com/new-homes/communities/10222120151921/specs/31405/tennessee/gallatin/windsong",
    "builderUrlExact": true,
-   "lastChangeText": "Cut $30,000 on Dec 4, 2026",
+   "lastChangeText": "Raised $9,000 on Dec 15, 2026",
    "community": "Windsong Townhomes",
    "communitySlug": "windsong-townhomes",
    "builder": "Ryan Homes",
@@ -7357,7 +6965,7 @@
    "firstSeen": "2026-12-12",
    "firstSeenText": "Dec 12, 2026",
    "sinceTrackingStart": false,
-   "daysTracked": 2,
+   "daysTracked": 16,
    "priceChanges": 0,
    "firstPrice": 287000,
    "firstPriceText": "$287,000",
@@ -7372,6 +6980,40 @@
    "builderSlug": "ryan-homes",
    "local": false,
    "city": "Gallatin"
+  },
+  {
+   "address": "Poplar plan (address not posted)",
+   "plan": "Poplar",
+   "price": 287440,
+   "priceText": "$287,440",
+   "sqft": 1442,
+   "sqftText": "1,442",
+   "beds": 3,
+   "baths": 2,
+   "ppsf": 199,
+   "ready": false,
+   "moveIn": "2027-03",
+   "moveInText": "Mar 2027",
+   "reduction": null,
+   "reductionText": null,
+   "firstSeen": "2026-12-16",
+   "firstSeenText": "Dec 16, 2026",
+   "sinceTrackingStart": false,
+   "daysTracked": 12,
+   "priceChanges": 0,
+   "firstPrice": 287440,
+   "firstPriceText": "$287,440",
+   "cutTotal": null,
+   "cutTotalText": null,
+   "builderUrl": "https://www.ryanhomes.com/new-homes/communities/10222120152604/specs/32550/tennessee/goodlettsville/bethelridgetownhomes",
+   "builderUrlExact": true,
+   "lastChangeText": null,
+   "community": "Bethel Ridge Townhomes",
+   "communitySlug": "bethel-ridge-townhomes",
+   "builder": "Ryan Homes",
+   "builderSlug": "ryan-homes",
+   "local": false,
+   "city": "Goodlettsville"
   },
   {
    "address": "Odessa plan (address not posted)",
@@ -7391,7 +7033,7 @@
    "firstSeen": "2026-11-04",
    "firstSeenText": "Nov 4, 2026",
    "sinceTrackingStart": false,
-   "daysTracked": 40,
+   "daysTracked": 54,
    "priceChanges": 1,
    "firstPrice": 286990,
    "firstPriceText": "$286,990",
@@ -7425,7 +7067,7 @@
    "firstSeen": "2026-10-17",
    "firstSeenText": "Oct 17, 2026",
    "sinceTrackingStart": false,
-   "daysTracked": 58,
+   "daysTracked": 72,
    "priceChanges": 0,
    "firstPrice": 299990,
    "firstPriceText": "$299,990",
@@ -7459,7 +7101,7 @@
    "firstSeen": "2026-10-17",
    "firstSeenText": "Oct 17, 2026",
    "sinceTrackingStart": false,
-   "daysTracked": 58,
+   "daysTracked": 72,
    "priceChanges": 0,
    "firstPrice": 299990,
    "firstPriceText": "$299,990",
@@ -7478,13 +7120,13 @@
   {
    "address": "Rosecliff plan (address not posted)",
    "plan": "Rosecliff",
-   "price": 321000,
-   "priceText": "$321,000",
-   "sqft": 1775,
-   "sqftText": "1,775",
+   "price": 334000,
+   "priceText": "$334,000",
+   "sqft": 1831,
+   "sqftText": "1,831",
    "beds": 3,
    "baths": 2,
-   "ppsf": 181,
+   "ppsf": 182,
    "ready": false,
    "moveIn": "2027-03",
    "moveInText": "Mar 2027",
@@ -7493,15 +7135,15 @@
    "firstSeen": "2026-11-21",
    "firstSeenText": "Nov 21, 2026",
    "sinceTrackingStart": false,
-   "daysTracked": 23,
-   "priceChanges": 0,
+   "daysTracked": 37,
+   "priceChanges": 1,
    "firstPrice": 321000,
    "firstPriceText": "$321,000",
    "cutTotal": null,
    "cutTotalText": null,
    "builderUrl": "https://www.ryanhomes.com/new-homes/communities/10222120151921/specs/32211/tennessee/gallatin/windsong",
    "builderUrlExact": true,
-   "lastChangeText": null,
+   "lastChangeText": "Raised $13,000 on Dec 16, 2026",
    "community": "Windsong Townhomes",
    "communitySlug": "windsong-townhomes",
    "builder": "Ryan Homes",
@@ -7527,7 +7169,7 @@
    "firstSeen": "2026-07-29",
    "firstSeenText": "Jul 29, 2026",
    "sinceTrackingStart": false,
-   "daysTracked": 138,
+   "daysTracked": 152,
    "priceChanges": 1,
    "firstPrice": 344265,
    "firstPriceText": "$344,265",
@@ -7561,7 +7203,7 @@
    "firstSeen": "2026-07-29",
    "firstSeenText": "Jul 29, 2026",
    "sinceTrackingStart": false,
-   "daysTracked": 138,
+   "daysTracked": 152,
    "priceChanges": 1,
    "firstPrice": 344265,
    "firstPriceText": "$344,265",
@@ -7595,7 +7237,7 @@
    "firstSeen": "2026-07-21",
    "firstSeenText": "Jul 21, 2026",
    "sinceTrackingStart": false,
-   "daysTracked": 146,
+   "daysTracked": 160,
    "priceChanges": 4,
    "firstPrice": 359990,
    "firstPriceText": "$359,990",
@@ -7629,7 +7271,7 @@
    "firstSeen": "2026-07-01",
    "firstSeenText": "Jul 1, 2026",
    "sinceTrackingStart": false,
-   "daysTracked": 166,
+   "daysTracked": 180,
    "priceChanges": 4,
    "firstPrice": 359990,
    "firstPriceText": "$359,990",
@@ -7663,7 +7305,7 @@
    "firstSeen": "2026-09-22",
    "firstSeenText": "Sep 22, 2026",
    "sinceTrackingStart": false,
-   "daysTracked": 83,
+   "daysTracked": 97,
    "priceChanges": 2,
    "firstPrice": 359990,
    "firstPriceText": "$359,990",
@@ -7697,7 +7339,7 @@
    "firstSeen": "2026-09-22",
    "firstSeenText": "Sep 22, 2026",
    "sinceTrackingStart": false,
-   "daysTracked": 83,
+   "daysTracked": 97,
    "priceChanges": 2,
    "firstPrice": 359990,
    "firstPriceText": "$359,990",
@@ -7724,14 +7366,14 @@
    "baths": 2,
    "ppsf": 169,
    "ready": false,
-   "moveIn": "2027-03",
-   "moveInText": "Mar 2027",
+   "moveIn": "2027-04",
+   "moveInText": "Apr 2027",
    "reduction": null,
    "reductionText": null,
    "firstSeen": "2026-11-06",
    "firstSeenText": "Nov 6, 2026",
    "sinceTrackingStart": false,
-   "daysTracked": 38,
+   "daysTracked": 52,
    "priceChanges": 0,
    "firstPrice": 368000,
    "firstPriceText": "$368,000",
@@ -7765,7 +7407,7 @@
    "firstSeen": "2026-11-10",
    "firstSeenText": "Nov 10, 2026",
    "sinceTrackingStart": false,
-   "daysTracked": 34,
+   "daysTracked": 48,
    "priceChanges": 0,
    "firstPrice": 424900,
    "firstPriceText": "$424,900",
@@ -7799,15 +7441,15 @@
    "firstSeen": "2026-08-22",
    "firstSeenText": "Aug 22, 2026",
    "sinceTrackingStart": false,
-   "daysTracked": 114,
-   "priceChanges": 2,
+   "daysTracked": 128,
+   "priceChanges": 3,
    "firstPrice": 476908,
    "firstPriceText": "$476,908",
-   "cutTotal": 25000,
-   "cutTotalText": "$25,000",
+   "cutTotal": 29000,
+   "cutTotalText": "$29,000",
    "builderUrl": "https://www.goodallhomes.com/homes/nashville-area/white-house-tn/dorris-farm-at-willow-springs/509-charlie-place",
    "builderUrlExact": true,
-   "lastChangeText": "Raised $1,295 on Nov 19, 2026",
+   "lastChangeText": "Cut $4,000 on Dec 24, 2026",
    "community": "Dorris Farm at Willow Springs",
    "communitySlug": "dorris-farm-at-willow-springs",
    "builder": "Goodall Homes",
@@ -7833,7 +7475,7 @@
    "firstSeen": "2026-12-09",
    "firstSeenText": "Dec 9, 2026",
    "sinceTrackingStart": false,
-   "daysTracked": 5,
+   "daysTracked": 19,
    "priceChanges": 0,
    "firstPrice": 469015,
    "firstPriceText": "$469,015",
@@ -7867,7 +7509,7 @@
    "firstSeen": "2026-08-20",
    "firstSeenText": "Aug 20, 2026",
    "sinceTrackingStart": true,
-   "daysTracked": 116,
+   "daysTracked": 130,
    "priceChanges": 1,
    "firstPrice": 495602,
    "firstPriceText": "$495,602",
@@ -7901,14 +7543,14 @@
    "firstSeen": "2026-12-10",
    "firstSeenText": "Dec 10, 2026",
    "sinceTrackingStart": true,
-   "daysTracked": 4,
+   "daysTracked": 18,
    "priceChanges": 0,
    "firstPrice": 679990,
    "firstPriceText": "$679,990",
    "cutTotal": null,
    "cutTotalText": null,
-   "builderUrl": "https://www.buildnorfleet.com/homes/springfield-tn/chapel-farms/green-rd",
-   "builderUrlExact": true,
+   "builderUrl": "https://www.buildnorfleet.com/communities/springfield-tn/chapel-farms",
+   "builderUrlExact": false,
    "lastChangeText": null,
    "community": "Chapel Farms",
    "communitySlug": "chapel-farms",
@@ -7935,7 +7577,7 @@
    "firstSeen": "2026-12-10",
    "firstSeenText": "Dec 10, 2026",
    "sinceTrackingStart": true,
-   "daysTracked": 4,
+   "daysTracked": 18,
    "priceChanges": 0,
    "firstPrice": 899990,
    "firstPriceText": "$899,990",
@@ -7969,7 +7611,7 @@
    "firstSeen": "2026-12-10",
    "firstSeenText": "Dec 10, 2026",
    "sinceTrackingStart": true,
-   "daysTracked": 4,
+   "daysTracked": 18,
    "priceChanges": 0,
    "firstPrice": 899990,
    "firstPriceText": "$899,990",
@@ -8003,7 +7645,7 @@
    "firstSeen": "2026-10-17",
    "firstSeenText": "Oct 17, 2026",
    "sinceTrackingStart": false,
-   "daysTracked": 58,
+   "daysTracked": 72,
    "priceChanges": 0,
    "firstPrice": null,
    "firstPriceText": null,
@@ -8037,7 +7679,7 @@
    "firstSeen": "2026-10-17",
    "firstSeenText": "Oct 17, 2026",
    "sinceTrackingStart": false,
-   "daysTracked": 58,
+   "daysTracked": 72,
    "priceChanges": 0,
    "firstPrice": null,
    "firstPriceText": null,
