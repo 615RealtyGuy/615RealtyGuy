@@ -33,3 +33,9 @@
 - date: 2026-12-10
   label: "November CPI: prices fall 0.1% on the month as gasoline drops; inflation holds at 3.7% over 12 months"
   source: "https://www.bls.gov/news.release/archives/cpi_12102026.htm"
+- date: 2026-12-16
+  label: "Builder confidence (NAHB HMI) slips to 24 in December, its lowest since April 2012"
+  source: "https://www.nahb.org/news-and-economics/housing-economics/indices/housing-market-index"
+- date: 2026-12-23
+  label: "New-home sales fall to a 562,000 annual pace in November, the lowest since September 2022 (Census Bureau)"
+  source: "https://www.census.gov/newhomesales"
