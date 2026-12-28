@@ -20,8 +20,36 @@ async function start(code){
  const url=async(f,t)=>URL.createObjectURL(new Blob([await open_(f)],{type:t}));
  for(const a of d.querySelectorAll('nav a'))a.onclick=e=>{e.preventDefault();document.getElementById(a.hash.slice(1)).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
  const dl=d.querySelector('#dl');for(const f of m.files){const r=document.createElement('div');r.className='dl';const s=document.createElement('span'),a=document.createElement('a');s.textContent=f.label;a.textContent='Download';a.href='#';a.onclick=async e=>{if(a.dataset.ok)return;e.preventDefault();a.textContent='Loading…';try{a.href=await url(f.id,f.type);a.download=f.name;a.dataset.ok=1;a.textContent='Download';a.click()}catch{a.textContent='Try again'}};r.append(s,a);dl.append(r)}
- const g=d.querySelector('dialog');g.querySelector('button').onclick=()=>g.close();
- for(const b of d.querySelectorAll('.im'))b.onclick=()=>{const i=b.querySelector('img');g.querySelector('img').src=i.src;g.querySelector('img').alt=i.alt;g.showModal()};
+ // Larger view: the real PDF on computers, otherwise the whole picture fitted to the screen with pinch, wheel, double tap or button zoom
+ const g=d.querySelector('dialog'),st=g.querySelector('.stage'),pl=g.querySelector('.bar a'),zm=g.querySelector('.zm'),docs={};
+ const pdf=n=>docs[n]||=url(m.files.find(f=>f.name===n).id,'application/pdf').catch(e=>{delete docs[n];throw e});
+ const native=()=>navigator.pdfViewerEnabled&&matchMedia('(hover:hover) and (pointer:fine)').matches;
+ let im=null,z=1,x=0,y=0,job=0;const pt=new Map();
+ const put=()=>{const w=st.clientWidth,h=st.clientHeight;x=Math.min(0,Math.max(w*(1-z),x));y=Math.min(0,Math.max(h*(1-z),y));if(im)im.style.transform=`translate(${x}px,${y}px) scale(${z})`};
+ const zoom=(n,cx=st.clientWidth/2,cy=st.clientHeight/2)=>{n=Math.min(8,Math.max(1,n));x=cx-(cx-x)*n/z;y=cy-(cy-y)*n/z;z=n;put()};
+ const at=e=>{const r=st.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]};
+ const pic=i=>{im=new Image;im.src=i.src;im.alt=i.alt;im.draggable=false;z=1;x=y=0;zm.style.visibility='visible';st.replaceChildren(im)};
+ st.addEventListener('wheel',e=>{if(!im)return;e.preventDefault();zoom(z*Math.exp(-e.deltaY*.0015),...at(e))},{passive:false});
+ st.addEventListener('dblclick',e=>{if(im)zoom(z>1?1:3,...at(e))});
+ st.addEventListener('pointerdown',e=>{if(!im)return;st.setPointerCapture(e.pointerId);pt.set(e.pointerId,at(e))});
+ st.addEventListener('pointermove',e=>{const o=pt.get(e.pointerId);if(!o)return;const n=at(e);
+  if(pt.size===1){x+=n[0]-o[0];y+=n[1]-o[1];put()}
+  else if(pt.size===2){const q=[...pt].find(([k])=>k!==e.pointerId)[1],D=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1])||1;x+=(n[0]-o[0])/2;y+=(n[1]-o[1])/2;zoom(z*D(n,q)/D(o,q),(n[0]+q[0])/2,(n[1]+q[1])/2)}
+  pt.set(e.pointerId,n)});
+ for(const k of['pointerup','pointercancel'])st.addEventListener(k,e=>pt.delete(e.pointerId));
+ addEventListener('resize',put);
+ const act={in:()=>zoom(z*1.6),out:()=>zoom(z/1.6),fit:()=>zoom(1),close:()=>g.close()};
+ for(const b of g.querySelectorAll('[data-z]'))b.onclick=act[b.dataset.z];
+ g.addEventListener('keydown',e=>{const k={'+':'in','=':'in','-':'out','0':'fit'}[e.key];if(im&&k&&!e.ctrlKey&&!e.metaKey){e.preventDefault();act[k]()}});
+ g.addEventListener('close',()=>{job++;im=null;pt.clear();st.replaceChildren();document.documentElement.style.overflow=''});
+ for(const b of d.querySelectorAll('.im'))b.onclick=async()=>{const i=b.querySelector('img'),{pdf:n,page:p}=b.dataset,my=++job;
+  pl.hidden=true;im=null;document.documentElement.style.overflow='hidden';
+  if(!n){pic(i);g.showModal();return}
+  if(native()){zm.style.visibility='hidden';const w=document.createElement('p');w.className='wait';w.textContent='Opening the PDF…';st.replaceChildren(w)}else pic(i);
+  g.showModal();
+  try{const u=await pdf(n)+'#page='+p;if(my!==job)return;pl.href=u;pl.hidden=false;
+   if(native()){const f=document.createElement('iframe');f.title=i.alt;f.src=u+'&view=Fit';st.replaceChildren(f)}}
+  catch{if(my===job&&!im)pic(i)}};
  const fr=d.querySelector('iframe');url(m.pages.view,'text/html').then(u=>fr.src=u);
  for(const i of d.querySelectorAll('img[data-img]'))url(m.images[i.dataset.img],'image/jpeg').then(u=>i.src=u);
 }
